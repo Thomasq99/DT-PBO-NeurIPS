@@ -1,0 +1,505 @@
+
+Started 2026-10-28T02:16:41.154737+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Holder2D --noise-ratio 0.05 --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Holder2D (noise=0.06, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 15] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 10] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 14] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 12] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 9] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 19] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 10] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 1] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 13] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 8] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 11] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 16] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 4] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 2] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 17] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 3] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 15] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 13] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 7] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 14] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 18] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 12] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 0] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 2] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 1] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 5] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 16] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 10] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 8] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 11] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 6] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 19] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 4] Holder2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 9] Holder2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 17] Holder2D: comparison 30/220 elapsed=25s rss=0.32GB
+[seed 0] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 3] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 11] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 15] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 14] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 7] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 1] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 13] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 18] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 8] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 2] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 10] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 19] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 6] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 4] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 12] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 9] Holder2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 5] Holder2D: comparison 40/220 elapsed=46s rss=0.32GB
+[seed 16] Holder2D: comparison 40/220 elapsed=46s rss=0.32GB
+[seed 17] Holder2D: comparison 40/220 elapsed=47s rss=0.32GB
+[seed 0] Holder2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 15] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 11] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 3] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 14] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 2] Holder2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 19] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 13] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 1] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 8] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 7] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 12] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 4] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 10] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 9] Holder2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 18] Holder2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 16] Holder2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 6] Holder2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 5] Holder2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 17] Holder2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 15] Holder2D: comparison 60/220 elapsed=133s rss=0.53GB
+[seed 19] Holder2D: comparison 60/220 elapsed=134s rss=0.53GB
+[seed 14] Holder2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 11] Holder2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 13] Holder2D: comparison 60/220 elapsed=135s rss=0.45GB
+[seed 1] Holder2D: comparison 60/220 elapsed=137s rss=0.45GB
+[seed 0] Holder2D: comparison 60/220 elapsed=137s rss=0.45GB
+[seed 3] Holder2D: comparison 60/220 elapsed=137s rss=0.53GB
+[seed 10] Holder2D: comparison 60/220 elapsed=138s rss=0.53GB
+[seed 16] Holder2D: comparison 60/220 elapsed=139s rss=0.53GB
+[seed 7] Holder2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 12] Holder2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 2] Holder2D: comparison 60/220 elapsed=140s rss=0.53GB
+[seed 4] Holder2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 8] Holder2D: comparison 60/220 elapsed=141s rss=0.45GB
+[seed 18] Holder2D: comparison 60/220 elapsed=142s rss=0.45GB
+[seed 5] Holder2D: comparison 60/220 elapsed=146s rss=0.45GB
+[seed 9] Holder2D: comparison 60/220 elapsed=146s rss=0.45GB
+[seed 17] Holder2D: comparison 60/220 elapsed=148s rss=0.45GB
+[seed 6] Holder2D: comparison 60/220 elapsed=152s rss=0.45GB
+[seed 14] Holder2D: comparison 70/220 elapsed=213s rss=0.45GB
+[seed 13] Holder2D: comparison 70/220 elapsed=218s rss=0.45GB
+[seed 12] Holder2D: comparison 70/220 elapsed=219s rss=0.45GB
+[seed 11] Holder2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 19] Holder2D: comparison 70/220 elapsed=221s rss=0.53GB
+[seed 0] Holder2D: comparison 70/220 elapsed=222s rss=0.45GB
+[seed 1] Holder2D: comparison 70/220 elapsed=222s rss=0.45GB
+[seed 15] Holder2D: comparison 70/220 elapsed=222s rss=0.53GB
+[seed 7] Holder2D: comparison 70/220 elapsed=224s rss=0.45GB
+[seed 10] Holder2D: comparison 70/220 elapsed=227s rss=0.53GB
+[seed 16] Holder2D: comparison 70/220 elapsed=228s rss=0.53GB
+[seed 18] Holder2D: comparison 70/220 elapsed=228s rss=0.45GB
+[seed 3] Holder2D: comparison 70/220 elapsed=230s rss=0.53GB
+[seed 2] Holder2D: comparison 70/220 elapsed=230s rss=0.53GB
+[seed 8] Holder2D: comparison 70/220 elapsed=231s rss=0.45GB
+[seed 5] Holder2D: comparison 70/220 elapsed=231s rss=0.45GB
+[seed 4] Holder2D: comparison 70/220 elapsed=235s rss=0.45GB
+[seed 9] Holder2D: comparison 70/220 elapsed=243s rss=0.45GB
+[seed 17] Holder2D: comparison 70/220 elapsed=244s rss=0.45GB
+[seed 6] Holder2D: comparison 70/220 elapsed=251s rss=0.45GB
+[seed 14] Holder2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 13] Holder2D: comparison 80/220 elapsed=340s rss=0.45GB
+[seed 12] Holder2D: comparison 80/220 elapsed=347s rss=0.45GB
+[seed 0] Holder2D: comparison 80/220 elapsed=350s rss=0.45GB
+[seed 7] Holder2D: comparison 80/220 elapsed=351s rss=0.45GB
+[seed 1] Holder2D: comparison 80/220 elapsed=354s rss=0.45GB
+[seed 19] Holder2D: comparison 80/220 elapsed=354s rss=0.53GB
+[seed 2] Holder2D: comparison 80/220 elapsed=361s rss=0.53GB
+[seed 10] Holder2D: comparison 80/220 elapsed=361s rss=0.45GB
+[seed 15] Holder2D: comparison 80/220 elapsed=361s rss=0.45GB
+[seed 5] Holder2D: comparison 80/220 elapsed=362s rss=0.45GB
+[seed 8] Holder2D: comparison 80/220 elapsed=363s rss=0.45GB
+[seed 11] Holder2D: comparison 80/220 elapsed=363s rss=0.45GB
+[seed 3] Holder2D: comparison 80/220 elapsed=365s rss=0.45GB
+[seed 4] Holder2D: comparison 80/220 elapsed=369s rss=0.45GB
+[seed 18] Holder2D: comparison 80/220 elapsed=372s rss=0.45GB
+[seed 16] Holder2D: comparison 80/220 elapsed=373s rss=0.45GB
+[seed 17] Holder2D: comparison 80/220 elapsed=379s rss=0.45GB
+[seed 6] Holder2D: comparison 80/220 elapsed=394s rss=0.45GB
+[seed 9] Holder2D: comparison 80/220 elapsed=400s rss=0.45GB
+[seed 13] Holder2D: comparison 90/220 elapsed=523s rss=1.00GB
+[seed 14] Holder2D: comparison 90/220 elapsed=526s rss=1.00GB
+[seed 0] Holder2D: comparison 90/220 elapsed=543s rss=1.00GB
+[seed 7] Holder2D: comparison 90/220 elapsed=544s rss=1.00GB
+[seed 15] Holder2D: comparison 90/220 elapsed=547s rss=1.00GB
+[seed 5] Holder2D: comparison 90/220 elapsed=548s rss=1.00GB
+[seed 12] Holder2D: comparison 90/220 elapsed=549s rss=1.00GB
+[seed 10] Holder2D: comparison 90/220 elapsed=550s rss=1.00GB
+[seed 8] Holder2D: comparison 90/220 elapsed=552s rss=1.00GB
+[seed 2] Holder2D: comparison 90/220 elapsed=554s rss=1.00GB
+[seed 4] Holder2D: comparison 90/220 elapsed=560s rss=1.00GB
+[seed 3] Holder2D: comparison 90/220 elapsed=561s rss=1.00GB
+[seed 19] Holder2D: comparison 90/220 elapsed=562s rss=1.00GB
+[seed 17] Holder2D: comparison 90/220 elapsed=564s rss=1.00GB
+[seed 1] Holder2D: comparison 90/220 elapsed=571s rss=1.00GB
+[seed 16] Holder2D: comparison 90/220 elapsed=572s rss=1.00GB
+[seed 11] Holder2D: comparison 90/220 elapsed=572s rss=1.00GB
+[seed 18] Holder2D: comparison 90/220 elapsed=580s rss=1.00GB
+[seed 6] Holder2D: comparison 90/220 elapsed=593s rss=1.00GB
+[seed 9] Holder2D: comparison 90/220 elapsed=612s rss=1.00GB
+[seed 13] Holder2D: comparison 100/220 elapsed=755s rss=1.00GB
+[seed 15] Holder2D: comparison 100/220 elapsed=768s rss=1.00GB
+[seed 14] Holder2D: comparison 100/220 elapsed=769s rss=1.00GB
+[seed 10] Holder2D: comparison 100/220 elapsed=781s rss=1.00GB
+[seed 7] Holder2D: comparison 100/220 elapsed=784s rss=1.00GB
+[seed 0] Holder2D: comparison 100/220 elapsed=784s rss=1.00GB
+[seed 5] Holder2D: comparison 100/220 elapsed=785s rss=1.00GB
+[seed 17] Holder2D: comparison 100/220 elapsed=794s rss=1.00GB
+[seed 4] Holder2D: comparison 100/220 elapsed=796s rss=1.00GB
+[seed 8] Holder2D: comparison 100/220 elapsed=797s rss=1.00GB
+[seed 3] Holder2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 16] Holder2D: comparison 100/220 elapsed=800s rss=1.00GB
+[seed 2] Holder2D: comparison 100/220 elapsed=802s rss=1.00GB
+[seed 11] Holder2D: comparison 100/220 elapsed=805s rss=1.00GB
+[seed 12] Holder2D: comparison 100/220 elapsed=806s rss=1.00GB
+[seed 19] Holder2D: comparison 100/220 elapsed=819s rss=1.00GB
+[seed 18] Holder2D: comparison 100/220 elapsed=822s rss=1.00GB
+[seed 6] Holder2D: comparison 100/220 elapsed=828s rss=1.00GB
+[seed 1] Holder2D: comparison 100/220 elapsed=835s rss=1.00GB
+[seed 9] Holder2D: comparison 100/220 elapsed=857s rss=1.00GB
+[seed 13] Holder2D: comparison 110/220 elapsed=1044s rss=1.00GB
+[seed 15] Holder2D: comparison 110/220 elapsed=1054s rss=1.00GB
+[seed 14] Holder2D: comparison 110/220 elapsed=1077s rss=1.00GB
+[seed 7] Holder2D: comparison 110/220 elapsed=1088s rss=1.00GB
+[seed 5] Holder2D: comparison 110/220 elapsed=1091s rss=1.00GB
+[seed 0] Holder2D: comparison 110/220 elapsed=1094s rss=1.00GB
+[seed 8] Holder2D: comparison 110/220 elapsed=1094s rss=1.00GB
+[seed 3] Holder2D: comparison 110/220 elapsed=1096s rss=1.00GB
+[seed 17] Holder2D: comparison 110/220 elapsed=1098s rss=1.00GB
+[seed 16] Holder2D: comparison 110/220 elapsed=1100s rss=1.00GB
+[seed 2] Holder2D: comparison 110/220 elapsed=1103s rss=1.00GB
+[seed 10] Holder2D: comparison 110/220 elapsed=1105s rss=1.00GB
+[seed 4] Holder2D: comparison 110/220 elapsed=1107s rss=1.00GB
+[seed 11] Holder2D: comparison 110/220 elapsed=1107s rss=1.00GB
+[seed 12] Holder2D: comparison 110/220 elapsed=1112s rss=1.00GB
+[seed 19] Holder2D: comparison 110/220 elapsed=1116s rss=1.00GB
+[seed 6] Holder2D: comparison 110/220 elapsed=1128s rss=1.00GB
+[seed 18] Holder2D: comparison 110/220 elapsed=1130s rss=1.00GB
+[seed 1] Holder2D: comparison 110/220 elapsed=1150s rss=1.00GB
+[seed 9] Holder2D: comparison 110/220 elapsed=1160s rss=1.00GB
+[seed 13] Holder2D: comparison 120/220 elapsed=1449s rss=1.91GB
+[seed 15] Holder2D: comparison 120/220 elapsed=1462s rss=1.91GB
+[seed 14] Holder2D: comparison 120/220 elapsed=1490s rss=1.91GB
+[seed 0] Holder2D: comparison 120/220 elapsed=1495s rss=1.91GB
+[seed 7] Holder2D: comparison 120/220 elapsed=1499s rss=1.91GB
+[seed 8] Holder2D: comparison 120/220 elapsed=1506s rss=1.91GB
+[seed 16] Holder2D: comparison 120/220 elapsed=1509s rss=1.91GB
+[seed 3] Holder2D: comparison 120/220 elapsed=1515s rss=1.91GB
+[seed 11] Holder2D: comparison 120/220 elapsed=1515s rss=1.91GB
+[seed 5] Holder2D: comparison 120/220 elapsed=1515s rss=1.91GB
+[seed 10] Holder2D: comparison 120/220 elapsed=1517s rss=1.91GB
+[seed 2] Holder2D: comparison 120/220 elapsed=1518s rss=1.91GB
+[seed 17] Holder2D: comparison 120/220 elapsed=1520s rss=1.91GB
+[seed 4] Holder2D: comparison 120/220 elapsed=1522s rss=1.91GB
+[seed 19] Holder2D: comparison 120/220 elapsed=1524s rss=1.91GB
+[seed 12] Holder2D: comparison 120/220 elapsed=1533s rss=1.91GB
+[seed 6] Holder2D: comparison 120/220 elapsed=1538s rss=1.91GB
+[seed 18] Holder2D: comparison 120/220 elapsed=1549s rss=1.91GB
+[seed 9] Holder2D: comparison 120/220 elapsed=1570s rss=1.91GB
+[seed 1] Holder2D: comparison 120/220 elapsed=1577s rss=1.91GB
+[seed 15] Holder2D: comparison 130/220 elapsed=1917s rss=1.91GB
+[seed 13] Holder2D: comparison 130/220 elapsed=1918s rss=1.91GB
+[seed 0] Holder2D: comparison 130/220 elapsed=1946s rss=1.91GB
+[seed 7] Holder2D: comparison 130/220 elapsed=1950s rss=1.91GB
+[seed 14] Holder2D: comparison 130/220 elapsed=1959s rss=1.91GB
+[seed 16] Holder2D: comparison 130/220 elapsed=1969s rss=1.91GB
+[seed 5] Holder2D: comparison 130/220 elapsed=1976s rss=1.91GB
+[seed 8] Holder2D: comparison 130/220 elapsed=1980s rss=1.91GB
+[seed 3] Holder2D: comparison 130/220 elapsed=1983s rss=1.91GB
+[seed 19] Holder2D: comparison 130/220 elapsed=1983s rss=1.91GB
+[seed 11] Holder2D: comparison 130/220 elapsed=1988s rss=1.91GB
+[seed 2] Holder2D: comparison 130/220 elapsed=1994s rss=1.91GB
+[seed 4] Holder2D: comparison 130/220 elapsed=1995s rss=1.91GB
+[seed 17] Holder2D: comparison 130/220 elapsed=1997s rss=1.91GB
+[seed 10] Holder2D: comparison 130/220 elapsed=1999s rss=1.91GB
+[seed 6] Holder2D: comparison 130/220 elapsed=2002s rss=1.91GB
+[seed 12] Holder2D: comparison 130/220 elapsed=2002s rss=1.91GB
+[seed 18] Holder2D: comparison 130/220 elapsed=2026s rss=1.91GB
+[seed 9] Holder2D: comparison 130/220 elapsed=2027s rss=1.91GB
+[seed 1] Holder2D: comparison 130/220 elapsed=2044s rss=1.91GB
+[seed 15] Holder2D: comparison 140/220 elapsed=2547s rss=3.36GB
+[seed 13] Holder2D: comparison 140/220 elapsed=2562s rss=3.36GB
+[seed 0] Holder2D: comparison 140/220 elapsed=2582s rss=3.36GB
+[seed 7] Holder2D: comparison 140/220 elapsed=2598s rss=3.36GB
+[seed 16] Holder2D: comparison 140/220 elapsed=2610s rss=3.36GB
+[seed 14] Holder2D: comparison 140/220 elapsed=2615s rss=3.36GB
+[seed 19] Holder2D: comparison 140/220 elapsed=2623s rss=3.36GB
+[seed 8] Holder2D: comparison 140/220 elapsed=2632s rss=3.36GB
+[seed 2] Holder2D: comparison 140/220 elapsed=2637s rss=3.36GB
+[seed 17] Holder2D: comparison 140/220 elapsed=2640s rss=3.36GB
+[seed 11] Holder2D: comparison 140/220 elapsed=2642s rss=3.36GB
+[seed 3] Holder2D: comparison 140/220 elapsed=2643s rss=3.36GB
+[seed 10] Holder2D: comparison 140/220 elapsed=2646s rss=3.36GB
+[seed 5] Holder2D: comparison 140/220 elapsed=2647s rss=3.36GB
+[seed 4] Holder2D: comparison 140/220 elapsed=2653s rss=3.36GB
+[seed 6] Holder2D: comparison 140/220 elapsed=2659s rss=3.36GB
+[seed 12] Holder2D: comparison 140/220 elapsed=2663s rss=3.36GB
+[seed 18] Holder2D: comparison 140/220 elapsed=2672s rss=3.36GB
+[seed 9] Holder2D: comparison 140/220 elapsed=2674s rss=3.36GB
+[seed 1] Holder2D: comparison 140/220 elapsed=2710s rss=3.36GB
+[seed 15] Holder2D: comparison 150/220 elapsed=3219s rss=2.27GB
+[seed 13] Holder2D: comparison 150/220 elapsed=3243s rss=2.27GB
+[seed 0] Holder2D: comparison 150/220 elapsed=3259s rss=2.27GB
+[seed 16] Holder2D: comparison 150/220 elapsed=3302s rss=2.27GB
+[seed 19] Holder2D: comparison 150/220 elapsed=3305s rss=2.27GB
+[seed 7] Holder2D: comparison 150/220 elapsed=3305s rss=2.27GB
+[seed 8] Holder2D: comparison 150/220 elapsed=3312s rss=3.36GB
+[seed 14] Holder2D: comparison 150/220 elapsed=3322s rss=2.27GB
+[seed 2] Holder2D: comparison 150/220 elapsed=3322s rss=2.27GB
+[seed 11] Holder2D: comparison 150/220 elapsed=3324s rss=2.27GB
+[seed 5] Holder2D: comparison 150/220 elapsed=3329s rss=3.36GB
+[seed 17] Holder2D: comparison 150/220 elapsed=3334s rss=2.27GB
+[seed 10] Holder2D: comparison 150/220 elapsed=3337s rss=2.27GB
+[seed 3] Holder2D: comparison 150/220 elapsed=3348s rss=2.27GB
+[seed 4] Holder2D: comparison 150/220 elapsed=3361s rss=2.27GB
+[seed 6] Holder2D: comparison 150/220 elapsed=3364s rss=2.27GB
+[seed 12] Holder2D: comparison 150/220 elapsed=3368s rss=2.27GB
+[seed 18] Holder2D: comparison 150/220 elapsed=3371s rss=2.27GB
+[seed 9] Holder2D: comparison 150/220 elapsed=3375s rss=3.36GB
+[seed 1] Holder2D: comparison 150/220 elapsed=3413s rss=3.36GB
+[seed 15] Holder2D: comparison 160/220 elapsed=4030s rss=2.27GB
+[seed 13] Holder2D: comparison 160/220 elapsed=4045s rss=2.27GB
+[seed 0] Holder2D: comparison 160/220 elapsed=4080s rss=2.27GB
+[seed 19] Holder2D: comparison 160/220 elapsed=4127s rss=2.27GB
+[seed 16] Holder2D: comparison 160/220 elapsed=4128s rss=2.27GB
+[seed 2] Holder2D: comparison 160/220 elapsed=4132s rss=2.27GB
+[seed 8] Holder2D: comparison 160/220 elapsed=4133s rss=3.36GB
+[seed 14] Holder2D: comparison 160/220 elapsed=4141s rss=2.27GB
+[seed 11] Holder2D: comparison 160/220 elapsed=4141s rss=2.27GB
+[seed 7] Holder2D: comparison 160/220 elapsed=4142s rss=2.27GB
+[seed 5] Holder2D: comparison 160/220 elapsed=4147s rss=3.36GB
+[seed 10] Holder2D: comparison 160/220 elapsed=4171s rss=2.27GB
+[seed 17] Holder2D: comparison 160/220 elapsed=4174s rss=2.27GB
+[seed 3] Holder2D: comparison 160/220 elapsed=4180s rss=2.27GB
+[seed 4] Holder2D: comparison 160/220 elapsed=4186s rss=2.27GB
+[seed 12] Holder2D: comparison 160/220 elapsed=4204s rss=2.27GB
+[seed 6] Holder2D: comparison 160/220 elapsed=4204s rss=2.27GB
+[seed 18] Holder2D: comparison 160/220 elapsed=4205s rss=2.27GB
+[seed 9] Holder2D: comparison 160/220 elapsed=4206s rss=3.36GB
+[seed 1] Holder2D: comparison 160/220 elapsed=4244s rss=3.36GB
+[seed 15] Holder2D: comparison 170/220 elapsed=5113s rss=5.48GB
+[seed 13] Holder2D: comparison 170/220 elapsed=5133s rss=5.48GB
+[seed 0] Holder2D: comparison 170/220 elapsed=5163s rss=3.27GB
+[seed 2] Holder2D: comparison 170/220 elapsed=5206s rss=1.99GB
+[seed 19] Holder2D: comparison 170/220 elapsed=5208s rss=5.48GB
+[seed 8] Holder2D: comparison 170/220 elapsed=5217s rss=5.48GB
+[seed 16] Holder2D: comparison 170/220 elapsed=5232s rss=5.48GB
+[seed 11] Holder2D: comparison 170/220 elapsed=5235s rss=3.27GB
+[seed 14] Holder2D: comparison 170/220 elapsed=5252s rss=5.48GB
+[seed 7] Holder2D: comparison 170/220 elapsed=5254s rss=5.48GB
+[seed 5] Holder2D: comparison 170/220 elapsed=5264s rss=5.48GB
+[seed 10] Holder2D: comparison 170/220 elapsed=5268s rss=5.48GB
+[seed 17] Holder2D: comparison 170/220 elapsed=5273s rss=5.48GB
+[seed 3] Holder2D: comparison 170/220 elapsed=5281s rss=5.48GB
+[seed 4] Holder2D: comparison 170/220 elapsed=5292s rss=5.49GB
+[seed 18] Holder2D: comparison 170/220 elapsed=5301s rss=5.49GB
+[seed 6] Holder2D: comparison 170/220 elapsed=5301s rss=5.48GB
+[seed 12] Holder2D: comparison 170/220 elapsed=5312s rss=5.49GB
+[seed 9] Holder2D: comparison 170/220 elapsed=5316s rss=3.27GB
+[seed 1] Holder2D: comparison 170/220 elapsed=5354s rss=5.48GB
+[seed 15] Holder2D: comparison 180/220 elapsed=6255s rss=3.27GB
+[seed 13] Holder2D: comparison 180/220 elapsed=6265s rss=5.48GB
+[seed 0] Holder2D: comparison 180/220 elapsed=6306s rss=3.27GB
+[seed 2] Holder2D: comparison 180/220 elapsed=6336s rss=1.91GB
+[seed 19] Holder2D: comparison 180/220 elapsed=6341s rss=3.27GB
+[seed 8] Holder2D: comparison 180/220 elapsed=6349s rss=5.48GB
+[seed 16] Holder2D: comparison 180/220 elapsed=6371s rss=5.48GB
+[seed 11] Holder2D: comparison 180/220 elapsed=6373s rss=3.27GB
+[seed 7] Holder2D: comparison 180/220 elapsed=6389s rss=5.48GB
+[seed 10] Holder2D: comparison 180/220 elapsed=6404s rss=3.27GB
+[seed 14] Holder2D: comparison 180/220 elapsed=6405s rss=5.48GB
+[seed 3] Holder2D: comparison 180/220 elapsed=6411s rss=5.48GB
+[seed 5] Holder2D: comparison 180/220 elapsed=6416s rss=3.26GB
+[seed 17] Holder2D: comparison 180/220 elapsed=6425s rss=3.27GB
+[seed 18] Holder2D: comparison 180/220 elapsed=6436s rss=5.49GB
+[seed 6] Holder2D: comparison 180/220 elapsed=6437s rss=3.27GB
+[seed 4] Holder2D: comparison 180/220 elapsed=6449s rss=5.49GB
+[seed 9] Holder2D: comparison 180/220 elapsed=6451s rss=3.27GB
+[seed 12] Holder2D: comparison 180/220 elapsed=6451s rss=5.49GB
+[seed 1] Holder2D: comparison 180/220 elapsed=6504s rss=5.48GB
+[seed 15] Holder2D: comparison 190/220 elapsed=7556s rss=3.27GB
+[seed 13] Holder2D: comparison 190/220 elapsed=7581s rss=5.48GB
+[seed 2] Holder2D: comparison 190/220 elapsed=7624s rss=1.91GB
+[seed 19] Holder2D: comparison 190/220 elapsed=7630s rss=3.27GB
+[seed 0] Holder2D: comparison 190/220 elapsed=7633s rss=3.27GB
+[seed 8] Holder2D: comparison 190/220 elapsed=7669s rss=5.48GB
+[seed 16] Holder2D: comparison 190/220 elapsed=7688s rss=5.48GB
+[seed 11] Holder2D: comparison 190/220 elapsed=7701s rss=3.27GB
+[seed 7] Holder2D: comparison 190/220 elapsed=7709s rss=5.48GB
+[seed 10] Holder2D: comparison 190/220 elapsed=7716s rss=3.27GB
+[seed 14] Holder2D: comparison 190/220 elapsed=7722s rss=5.48GB
+[seed 3] Holder2D: comparison 190/220 elapsed=7732s rss=3.27GB
+[seed 18] Holder2D: comparison 190/220 elapsed=7733s rss=5.49GB
+[seed 6] Holder2D: comparison 190/220 elapsed=7736s rss=3.27GB
+[seed 17] Holder2D: comparison 190/220 elapsed=7749s rss=3.27GB
+[seed 12] Holder2D: comparison 190/220 elapsed=7754s rss=5.49GB
+[seed 5] Holder2D: comparison 190/220 elapsed=7759s rss=1.91GB
+[seed 9] Holder2D: comparison 190/220 elapsed=7772s rss=3.27GB
+[seed 4] Holder2D: comparison 190/220 elapsed=7782s rss=5.49GB
+[seed 1] Holder2D: comparison 190/220 elapsed=7829s rss=5.48GB
+[seed 15] Holder2D: comparison 200/220 elapsed=9268s rss=5.78GB
+[seed 13] Holder2D: comparison 200/220 elapsed=9315s rss=8.41GB
+[seed 19] Holder2D: comparison 200/220 elapsed=9336s rss=5.78GB
+[seed 2] Holder2D: comparison 200/220 elapsed=9337s rss=5.78GB
+[seed 0] Holder2D: comparison 200/220 elapsed=9340s rss=5.78GB
+[seed 8] Holder2D: comparison 200/220 elapsed=9381s rss=5.78GB
+[seed 11] Holder2D: comparison 200/220 elapsed=9438s rss=5.78GB
+[seed 16] Holder2D: comparison 200/220 elapsed=9440s rss=5.78GB
+[seed 18] Holder2D: comparison 200/220 elapsed=9442s rss=5.78GB
+[seed 7] Holder2D: comparison 200/220 elapsed=9446s rss=5.78GB
+[seed 6] Holder2D: comparison 200/220 elapsed=9447s rss=5.78GB
+[seed 14] Holder2D: comparison 200/220 elapsed=9449s rss=8.41GB
+[seed 10] Holder2D: comparison 200/220 elapsed=9451s rss=8.41GB
+[seed 3] Holder2D: comparison 200/220 elapsed=9470s rss=8.41GB
+[seed 17] Holder2D: comparison 200/220 elapsed=9501s rss=5.78GB
+[seed 12] Holder2D: comparison 200/220 elapsed=9501s rss=5.78GB
+[seed 9] Holder2D: comparison 200/220 elapsed=9505s rss=5.78GB
+[seed 5] Holder2D: comparison 200/220 elapsed=9519s rss=5.78GB
+[seed 4] Holder2D: comparison 200/220 elapsed=9528s rss=5.78GB
+[seed 1] Holder2D: comparison 200/220 elapsed=9567s rss=5.78GB
+[seed 15] Holder2D: comparison 210/220 elapsed=11006s rss=5.78GB
+[seed 13] Holder2D: comparison 210/220 elapsed=11059s rss=8.41GB
+[seed 2] Holder2D: comparison 210/220 elapsed=11077s rss=5.78GB
+[seed 19] Holder2D: comparison 210/220 elapsed=11114s rss=5.78GB
+[seed 8] Holder2D: comparison 210/220 elapsed=11118s rss=5.78GB
+[seed 0] Holder2D: comparison 210/220 elapsed=11129s rss=5.78GB
+[seed 11] Holder2D: comparison 210/220 elapsed=11188s rss=5.78GB
+[seed 18] Holder2D: comparison 210/220 elapsed=11189s rss=5.78GB
+[seed 10] Holder2D: comparison 210/220 elapsed=11189s rss=8.41GB
+[seed 7] Holder2D: comparison 210/220 elapsed=11211s rss=5.78GB
+[seed 16] Holder2D: comparison 210/220 elapsed=11219s rss=5.78GB
+[seed 14] Holder2D: comparison 210/220 elapsed=11222s rss=8.41GB
+[seed 6] Holder2D: comparison 210/220 elapsed=11225s rss=5.78GB
+[seed 3] Holder2D: comparison 210/220 elapsed=11240s rss=8.41GB
+[seed 12] Holder2D: comparison 210/220 elapsed=11278s rss=5.78GB
+[seed 17] Holder2D: comparison 210/220 elapsed=11286s rss=5.78GB
+[seed 9] Holder2D: comparison 210/220 elapsed=11299s rss=5.78GB
+[seed 5] Holder2D: comparison 210/220 elapsed=11304s rss=5.78GB
+[seed 4] Holder2D: comparison 210/220 elapsed=11312s rss=5.78GB
+[seed 1] Holder2D: comparison 210/220 elapsed=11313s rss=5.78GB
+[seed 15] Holder2D: comparison 220/220 elapsed=13009s rss=5.78GB
+  [Holder2D] seed 15 done (1/20)
+[seed 13] Holder2D: comparison 220/220 elapsed=13057s rss=8.41GB
+  [Holder2D] seed 13 done (2/20)
+[seed 2] Holder2D: comparison 220/220 elapsed=13078s rss=5.78GB
+  [Holder2D] seed 2 done (3/20)
+[seed 8] Holder2D: comparison 220/220 elapsed=13100s rss=5.78GB
+  [Holder2D] seed 8 done (4/20)
+[seed 19] Holder2D: comparison 220/220 elapsed=13105s rss=5.78GB
+  [Holder2D] seed 19 done (5/20)
+[seed 0] Holder2D: comparison 220/220 elapsed=13128s rss=5.78GB
+  [Holder2D] seed 0 done (6/20)
+[seed 18] Holder2D: comparison 220/220 elapsed=13173s rss=5.78GB
+  [Holder2D] seed 18 done (7/20)
+[seed 11] Holder2D: comparison 220/220 elapsed=13179s rss=5.78GB
+  [Holder2D] seed 11 done (8/20)
+[seed 10] Holder2D: comparison 220/220 elapsed=13191s rss=8.41GB
+  [Holder2D] seed 10 done (9/20)
+[seed 7] Holder2D: comparison 220/220 elapsed=13238s rss=5.78GB
+  [Holder2D] seed 7 done (10/20)
+[seed 14] Holder2D: comparison 220/220 elapsed=13242s rss=8.41GB
+  [Holder2D] seed 14 done (11/20)
+[seed 16] Holder2D: comparison 220/220 elapsed=13245s rss=5.78GB
+  [Holder2D] seed 16 done (12/20)
+[seed 3] Holder2D: comparison 220/220 elapsed=13255s rss=8.41GB
+  [Holder2D] seed 3 done (13/20)
+[seed 6] Holder2D: comparison 220/220 elapsed=13257s rss=5.78GB
+  [Holder2D] seed 6 done (14/20)
+[seed 17] Holder2D: comparison 220/220 elapsed=13301s rss=5.78GB
+  [Holder2D] seed 17 done (15/20)
+[seed 1] Holder2D: comparison 220/220 elapsed=13313s rss=5.78GB
+  [Holder2D] seed 1 done (16/20)
+[seed 9] Holder2D: comparison 220/220 elapsed=13318s rss=5.78GB
+  [Holder2D] seed 9 done (17/20)
+[seed 12] Holder2D: comparison 220/220 elapsed=13319s rss=5.78GB
+  [Holder2D] seed 12 done (18/20)
+[seed 4] Holder2D: comparison 220/220 elapsed=13326s rss=5.78GB
+  [Holder2D] seed 4 done (19/20)
+[seed 5] Holder2D: comparison 220/220 elapsed=13347s rss=5.78GB
+  [Holder2D] seed 5 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_Holder2D_noise=0.06.csv

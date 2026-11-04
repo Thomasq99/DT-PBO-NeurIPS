@@ -1,0 +1,31 @@
+{
+  "supervisor_pid": 3639233,
+  "started_utc": "2026-10-27T09:58:44.811494+00:00",
+  "jobs": 20,
+  "kernels": {
+    "rbf": "complete",
+    "matern32": "complete",
+    "matern12": "complete"
+  },
+  "active_kernel": null,
+  "command": [
+    "~/miniconda3/envs/popbo_cmp/bin/python",
+    "experimental_results/POPBO_kernel_sweep/source_snapshot/baselines_comparison/run_popbo.py",
+    "--kernel",
+    "matern12",
+    "--seeds",
+    "20",
+    "--iters",
+    "200",
+    "--n-initial",
+    "20",
+    "--jobs",
+    "20",
+    "--out-dir",
+    "experimental_results/POPBO_kernel_sweep/matern12"
+  ],
+  "updated_utc": "2026-10-30T12:03:26.215692+00:00",
+  "runner_pid": null,
+  "returncode": 0,
+  "finished_utc": "2026-10-30T12:03:26.216361+00:00"
+}

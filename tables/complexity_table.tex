@@ -1,0 +1,61 @@
+% Requires \usepackage{booktabs}
+\begin{table*}[t]
+\centering
+\caption{DT-PBO model complexity at the final optimization iteration (mean $\pm$ standard deviation over runs). The decision-path length is weighted by domain volume for continuous benchmarks and by the empirical item distribution for discrete data.}
+\label{tab:complexity}
+\begin{tabular}{lrrrrrr}
+\toprule
+Problem & $d$ & Leaves & Internal nodes & Depth & Features used / $d$ & Path length \\
+\midrule
+Branin 2D & 2 & $11.95 \pm 4.72$ & $10.95 \pm 4.72$ & $4.85 \pm 1.15$ & $1.00 \pm 0.00$ & $3.69 \pm 0.71$ \\
+De Jong N.5 2D & 2 & $19.80 \pm 3.17$ & $18.80 \pm 3.17$ & $7.35 \pm 0.91$ & $0.97 \pm 0.11$ & $4.50 \pm 0.33$ \\
+Holder 2D & 2 & $13.65 \pm 4.26$ & $12.65 \pm 4.26$ & $5.85 \pm 0.79$ & $1.00 \pm 0.00$ & $4.39 \pm 0.56$ \\
+Levy 2D & 2 & $16.50 \pm 4.02$ & $15.50 \pm 4.02$ & $5.65 \pm 0.85$ & $1.00 \pm 0.00$ & $3.99 \pm 0.37$ \\
+Michalewicz 5D & 5 & $18.80 \pm 3.06$ & $17.80 \pm 3.06$ & $6.05 \pm 0.67$ & $0.77 \pm 0.13$ & $4.10 \pm 0.33$ \\
+Rosenbrock 5D & 5 & $20.80 \pm 1.96$ & $19.80 \pm 1.96$ & $7.30 \pm 1.27$ & $0.95 \pm 0.09$ & $4.12 \pm 0.27$ \\
+Schwefel 5D & 5 & $16.50 \pm 6.94$ & $15.50 \pm 6.94$ & $6.10 \pm 1.30$ & $0.80 \pm 0.17$ & $4.31 \pm 0.75$ \\
+Hartmann 6D & 6 & $20.45 \pm 2.42$ & $19.45 \pm 2.42$ & $6.45 \pm 0.74$ & $0.90 \pm 0.12$ & $4.26 \pm 0.18$ \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\caption{Per-feature DT-PBO split counts (mean $\pm$ standard deviation). Feature indices follow the input ordering documented with each benchmark.}
+\label{tab:complexity_feature_splits}
+\begin{tabular}{llr}
+\toprule
+Problem & Feature & Split count \\
+\midrule
+Branin 2D & 1 & $7.85 \pm 3.42$ \\
+Branin 2D & 2 & $3.10 \pm 1.89$ \\
+De Jong N.5 2D & 1 & $13.05 \pm 3.04$ \\
+De Jong N.5 2D & 2 & $5.75 \pm 2.64$ \\
+Holder 2D & 1 & $9.40 \pm 3.38$ \\
+Holder 2D & 2 & $3.25 \pm 1.51$ \\
+Levy 2D & 1 & $11.50 \pm 3.17$ \\
+Levy 2D & 2 & $4.00 \pm 1.97$ \\
+Michalewicz 5D & 1 & $9.90 \pm 3.00$ \\
+Michalewicz 5D & 2 & $3.55 \pm 1.28$ \\
+Michalewicz 5D & 3 & $1.50 \pm 1.63$ \\
+Michalewicz 5D & 4 & $1.45 \pm 1.43$ \\
+Michalewicz 5D & 5 & $1.40 \pm 1.24$ \\
+Rosenbrock 5D & 1 & $9.50 \pm 2.64$ \\
+Rosenbrock 5D & 2 & $3.40 \pm 1.50$ \\
+Rosenbrock 5D & 3 & $2.90 \pm 1.04$ \\
+Rosenbrock 5D & 4 & $2.70 \pm 1.76$ \\
+Rosenbrock 5D & 5 & $1.30 \pm 0.84$ \\
+Schwefel 5D & 1 & $8.35 \pm 4.26$ \\
+Schwefel 5D & 2 & $2.50 \pm 1.80$ \\
+Schwefel 5D & 3 & $2.05 \pm 1.47$ \\
+Schwefel 5D & 4 & $1.45 \pm 1.36$ \\
+Schwefel 5D & 5 & $1.15 \pm 1.06$ \\
+Hartmann 6D & 1 & $8.85 \pm 2.48$ \\
+Hartmann 6D & 2 & $2.95 \pm 0.86$ \\
+Hartmann 6D & 3 & $2.15 \pm 1.85$ \\
+Hartmann 6D & 4 & $2.30 \pm 1.19$ \\
+Hartmann 6D & 5 & $2.00 \pm 1.38$ \\
+Hartmann 6D & 6 & $1.20 \pm 0.93$ \\
+\bottomrule
+\end{tabular}
+\end{table}

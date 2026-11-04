@@ -1,0 +1,8 @@
+{
+  "problem": "Schwefel5D",
+  "noise_level": 29.63,
+  "n_initial": 20,
+  "num_iterations": 200,
+  "hparams": "default",
+  "kernel": "matern52"
+}

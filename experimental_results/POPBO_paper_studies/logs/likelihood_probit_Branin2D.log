@@ -1,0 +1,539 @@
+
+Started 2026-10-27T17:02:40.944159+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Branin2D --likelihood probit --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Branin2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 19] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Branin2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 16] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+CasADi - 2026-10-27 18:02:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 33, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:02:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 33, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:02:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 33, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:02:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 33, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:02:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 33, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 5] Branin2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 10] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 2] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 16] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 8] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 13] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 17] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 18] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 5] Branin2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 11] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 15] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 3] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 1] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 12] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 10] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 6] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 4] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 0] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 19] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 2] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 16] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 8] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 14] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 7] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 9] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 13] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 17] Branin2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 18] Branin2D: comparison 30/220 elapsed=25s rss=0.32GB
+[seed 11] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 3] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 5] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 1] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 10] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 14] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 15] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 4] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 0] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 16] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 12] Branin2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 19] Branin2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 6] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 13] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 8] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 9] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 7] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 2] Branin2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 18] Branin2D: comparison 40/220 elapsed=47s rss=0.32GB
+[seed 17] Branin2D: comparison 40/220 elapsed=47s rss=0.32GB
+[seed 11] Branin2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 14] Branin2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 3] Branin2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 13] Branin2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 19] Branin2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 16] Branin2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 10] Branin2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 4] Branin2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 12] Branin2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 5] Branin2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 8] Branin2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 6] Branin2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 15] Branin2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 9] Branin2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 0] Branin2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 1] Branin2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 2] Branin2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 18] Branin2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 17] Branin2D: comparison 50/220 elapsed=85s rss=0.32GB
+[seed 7] Branin2D: comparison 50/220 elapsed=86s rss=0.32GB
+[seed 11] Branin2D: comparison 60/220 elapsed=128s rss=0.45GB
+[seed 10] Branin2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 3] Branin2D: comparison 60/220 elapsed=134s rss=0.53GB
+[seed 19] Branin2D: comparison 60/220 elapsed=136s rss=0.45GB
+[seed 14] Branin2D: comparison 60/220 elapsed=137s rss=0.45GB
+[seed 13] Branin2D: comparison 60/220 elapsed=138s rss=0.45GB
+[seed 9] Branin2D: comparison 60/220 elapsed=139s rss=0.53GB
+[seed 5] Branin2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 12] Branin2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 0] Branin2D: comparison 60/220 elapsed=141s rss=0.53GB
+[seed 18] Branin2D: comparison 60/220 elapsed=142s rss=0.45GB
+[seed 4] Branin2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 2] Branin2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 16] Branin2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 8] Branin2D: comparison 60/220 elapsed=146s rss=0.45GB
+[seed 7] Branin2D: comparison 60/220 elapsed=146s rss=0.53GB
+[seed 15] Branin2D: comparison 60/220 elapsed=146s rss=0.53GB
+[seed 17] Branin2D: comparison 60/220 elapsed=149s rss=0.45GB
+[seed 1] Branin2D: comparison 60/220 elapsed=150s rss=0.53GB
+[seed 6] Branin2D: comparison 60/220 elapsed=155s rss=0.53GB
+CasADi - 2026-10-27 18:05:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 143, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:05:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 143, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:05:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 143, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 11] Branin2D: comparison 70/220 elapsed=210s rss=0.45GB
+CasADi - 2026-10-27 18:06:12 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 143, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 19] Branin2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 13] Branin2D: comparison 70/220 elapsed=221s rss=0.45GB
+[seed 10] Branin2D: comparison 70/220 elapsed=221s rss=0.45GB
+[seed 3] Branin2D: comparison 70/220 elapsed=225s rss=0.53GB
+[seed 18] Branin2D: comparison 70/220 elapsed=229s rss=0.45GB
+[seed 14] Branin2D: comparison 70/220 elapsed=230s rss=0.45GB
+[seed 1] Branin2D: comparison 70/220 elapsed=231s rss=0.53GB
+[seed 5] Branin2D: comparison 70/220 elapsed=232s rss=0.45GB
+[seed 12] Branin2D: comparison 70/220 elapsed=233s rss=0.45GB
+[seed 0] Branin2D: comparison 70/220 elapsed=235s rss=0.53GB
+[seed 9] Branin2D: comparison 70/220 elapsed=235s rss=0.53GB
+[seed 2] Branin2D: comparison 70/220 elapsed=236s rss=0.45GB
+[seed 17] Branin2D: comparison 70/220 elapsed=236s rss=0.45GB
+[seed 7] Branin2D: comparison 70/220 elapsed=238s rss=0.45GB
+[seed 16] Branin2D: comparison 70/220 elapsed=239s rss=0.45GB
+[seed 4] Branin2D: comparison 70/220 elapsed=245s rss=0.45GB
+[seed 8] Branin2D: comparison 70/220 elapsed=247s rss=0.45GB
+[seed 15] Branin2D: comparison 70/220 elapsed=251s rss=0.53GB
+[seed 6] Branin2D: comparison 70/220 elapsed=261s rss=0.53GB
+[seed 13] Branin2D: comparison 80/220 elapsed=332s rss=0.45GB
+[seed 19] Branin2D: comparison 80/220 elapsed=340s rss=0.45GB
+[seed 5] Branin2D: comparison 80/220 elapsed=347s rss=0.45GB
+[seed 18] Branin2D: comparison 80/220 elapsed=349s rss=0.45GB
+[seed 14] Branin2D: comparison 80/220 elapsed=350s rss=0.45GB
+[seed 11] Branin2D: comparison 80/220 elapsed=351s rss=0.45GB
+[seed 10] Branin2D: comparison 80/220 elapsed=352s rss=0.45GB
+[seed 3] Branin2D: comparison 80/220 elapsed=357s rss=0.53GB
+[seed 12] Branin2D: comparison 80/220 elapsed=359s rss=0.45GB
+[seed 17] Branin2D: comparison 80/220 elapsed=360s rss=0.45GB
+[seed 16] Branin2D: comparison 80/220 elapsed=361s rss=0.45GB
+[seed 0] Branin2D: comparison 80/220 elapsed=363s rss=0.53GB
+[seed 1] Branin2D: comparison 80/220 elapsed=366s rss=0.53GB
+[seed 9] Branin2D: comparison 80/220 elapsed=366s rss=0.53GB
+[seed 7] Branin2D: comparison 80/220 elapsed=368s rss=0.45GB
+[seed 2] Branin2D: comparison 80/220 elapsed=374s rss=0.45GB
+[seed 8] Branin2D: comparison 80/220 elapsed=377s rss=0.45GB
+[seed 4] Branin2D: comparison 80/220 elapsed=382s rss=0.45GB
+[seed 6] Branin2D: comparison 80/220 elapsed=383s rss=0.53GB
+[seed 15] Branin2D: comparison 80/220 elapsed=384s rss=0.53GB
+[seed 5] Branin2D: comparison 90/220 elapsed=511s rss=1.00GB
+[seed 13] Branin2D: comparison 90/220 elapsed=515s rss=1.00GB
+[seed 19] Branin2D: comparison 90/220 elapsed=516s rss=1.00GB
+[seed 11] Branin2D: comparison 90/220 elapsed=537s rss=1.00GB
+[seed 18] Branin2D: comparison 90/220 elapsed=538s rss=1.00GB
+[seed 14] Branin2D: comparison 90/220 elapsed=540s rss=1.00GB
+[seed 3] Branin2D: comparison 90/220 elapsed=543s rss=1.00GB
+[seed 0] Branin2D: comparison 90/220 elapsed=543s rss=1.00GB
+[seed 10] Branin2D: comparison 90/220 elapsed=548s rss=1.00GB
+[seed 12] Branin2D: comparison 90/220 elapsed=550s rss=1.00GB
+[seed 16] Branin2D: comparison 90/220 elapsed=551s rss=1.00GB
+[seed 7] Branin2D: comparison 90/220 elapsed=553s rss=1.00GB
+[seed 2] Branin2D: comparison 90/220 elapsed=554s rss=1.00GB
+[seed 17] Branin2D: comparison 90/220 elapsed=556s rss=1.00GB
+[seed 9] Branin2D: comparison 90/220 elapsed=558s rss=1.00GB
+[seed 1] Branin2D: comparison 90/220 elapsed=559s rss=1.00GB
+[seed 6] Branin2D: comparison 90/220 elapsed=573s rss=1.00GB
+[seed 8] Branin2D: comparison 90/220 elapsed=582s rss=1.00GB
+[seed 4] Branin2D: comparison 90/220 elapsed=584s rss=1.00GB
+[seed 15] Branin2D: comparison 90/220 elapsed=601s rss=1.00GB
+[seed 5] Branin2D: comparison 100/220 elapsed=708s rss=1.00GB
+[seed 13] Branin2D: comparison 100/220 elapsed=721s rss=1.00GB
+[seed 19] Branin2D: comparison 100/220 elapsed=732s rss=1.00GB
+[seed 11] Branin2D: comparison 100/220 elapsed=753s rss=1.00GB
+[seed 18] Branin2D: comparison 100/220 elapsed=755s rss=1.00GB
+[seed 3] Branin2D: comparison 100/220 elapsed=759s rss=1.00GB
+[seed 16] Branin2D: comparison 100/220 elapsed=766s rss=1.00GB
+[seed 0] Branin2D: comparison 100/220 elapsed=770s rss=1.00GB
+[seed 14] Branin2D: comparison 100/220 elapsed=772s rss=1.00GB
+[seed 1] Branin2D: comparison 100/220 elapsed=776s rss=1.00GB
+[seed 10] Branin2D: comparison 100/220 elapsed=779s rss=1.00GB
+[seed 2] Branin2D: comparison 100/220 elapsed=785s rss=1.00GB
+[seed 7] Branin2D: comparison 100/220 elapsed=786s rss=1.00GB
+[seed 12] Branin2D: comparison 100/220 elapsed=790s rss=1.00GB
+CasADi - 2026-10-27 18:15:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 203, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:15:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 203, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 9] Branin2D: comparison 100/220 elapsed=795s rss=1.00GB
+[seed 6] Branin2D: comparison 100/220 elapsed=800s rss=1.00GB
+[seed 17] Branin2D: comparison 100/220 elapsed=802s rss=1.00GB
+[seed 8] Branin2D: comparison 100/220 elapsed=805s rss=1.00GB
+[seed 4] Branin2D: comparison 100/220 elapsed=808s rss=1.00GB
+[seed 15] Branin2D: comparison 100/220 elapsed=861s rss=1.00GB
+[seed 5] Branin2D: comparison 110/220 elapsed=984s rss=1.00GB
+[seed 13] Branin2D: comparison 110/220 elapsed=1001s rss=1.00GB
+[seed 19] Branin2D: comparison 110/220 elapsed=1022s rss=1.00GB
+[seed 11] Branin2D: comparison 110/220 elapsed=1026s rss=1.00GB
+[seed 18] Branin2D: comparison 110/220 elapsed=1035s rss=1.00GB
+[seed 16] Branin2D: comparison 110/220 elapsed=1039s rss=1.00GB
+[seed 14] Branin2D: comparison 110/220 elapsed=1044s rss=1.00GB
+[seed 3] Branin2D: comparison 110/220 elapsed=1050s rss=1.00GB
+[seed 0] Branin2D: comparison 110/220 elapsed=1052s rss=1.00GB
+[seed 1] Branin2D: comparison 110/220 elapsed=1065s rss=1.00GB
+[seed 7] Branin2D: comparison 110/220 elapsed=1075s rss=1.00GB
+[seed 10] Branin2D: comparison 110/220 elapsed=1078s rss=1.00GB
+[seed 2] Branin2D: comparison 110/220 elapsed=1085s rss=1.00GB
+[seed 12] Branin2D: comparison 110/220 elapsed=1092s rss=1.00GB
+[seed 17] Branin2D: comparison 110/220 elapsed=1094s rss=1.00GB
+[seed 9] Branin2D: comparison 110/220 elapsed=1102s rss=1.00GB
+[seed 8] Branin2D: comparison 110/220 elapsed=1103s rss=1.00GB
+[seed 6] Branin2D: comparison 110/220 elapsed=1105s rss=1.00GB
+[seed 4] Branin2D: comparison 110/220 elapsed=1107s rss=1.00GB
+[seed 15] Branin2D: comparison 110/220 elapsed=1135s rss=1.00GB
+[seed 5] Branin2D: comparison 120/220 elapsed=1370s rss=1.91GB
+[seed 19] Branin2D: comparison 120/220 elapsed=1414s rss=1.91GB
+[seed 13] Branin2D: comparison 120/220 elapsed=1415s rss=1.91GB
+[seed 14] Branin2D: comparison 120/220 elapsed=1425s rss=1.91GB
+[seed 11] Branin2D: comparison 120/220 elapsed=1428s rss=1.91GB
+[seed 16] Branin2D: comparison 120/220 elapsed=1435s rss=1.91GB
+[seed 18] Branin2D: comparison 120/220 elapsed=1443s rss=1.91GB
+[seed 3] Branin2D: comparison 120/220 elapsed=1452s rss=1.91GB
+[seed 0] Branin2D: comparison 120/220 elapsed=1466s rss=1.91GB
+[seed 10] Branin2D: comparison 120/220 elapsed=1483s rss=1.91GB
+[seed 7] Branin2D: comparison 120/220 elapsed=1488s rss=1.91GB
+[seed 1] Branin2D: comparison 120/220 elapsed=1488s rss=1.91GB
+[seed 2] Branin2D: comparison 120/220 elapsed=1503s rss=1.91GB
+CasADi - 2026-10-27 18:27:53 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 247, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 17] Branin2D: comparison 120/220 elapsed=1515s rss=1.91GB
+[seed 9] Branin2D: comparison 120/220 elapsed=1518s rss=1.91GB
+[seed 12] Branin2D: comparison 120/220 elapsed=1522s rss=1.91GB
+[seed 6] Branin2D: comparison 120/220 elapsed=1527s rss=1.91GB
+[seed 15] Branin2D: comparison 120/220 elapsed=1537s rss=1.91GB
+[seed 8] Branin2D: comparison 120/220 elapsed=1538s rss=1.91GB
+[seed 4] Branin2D: comparison 120/220 elapsed=1544s rss=1.91GB
+[seed 5] Branin2D: comparison 130/220 elapsed=1831s rss=1.91GB
+[seed 13] Branin2D: comparison 130/220 elapsed=1869s rss=1.91GB
+[seed 19] Branin2D: comparison 130/220 elapsed=1876s rss=1.91GB
+[seed 14] Branin2D: comparison 130/220 elapsed=1887s rss=1.91GB
+[seed 16] Branin2D: comparison 130/220 elapsed=1893s rss=1.91GB
+[seed 11] Branin2D: comparison 130/220 elapsed=1893s rss=1.91GB
+[seed 18] Branin2D: comparison 130/220 elapsed=1904s rss=1.91GB
+[seed 3] Branin2D: comparison 130/220 elapsed=1928s rss=1.91GB
+[seed 0] Branin2D: comparison 130/220 elapsed=1931s rss=1.91GB
+[seed 9] Branin2D: comparison 130/220 elapsed=1945s rss=1.91GB
+[seed 1] Branin2D: comparison 130/220 elapsed=1957s rss=1.91GB
+[seed 7] Branin2D: comparison 130/220 elapsed=1959s rss=1.91GB
+[seed 2] Branin2D: comparison 130/220 elapsed=1966s rss=1.91GB
+[seed 10] Branin2D: comparison 130/220 elapsed=1974s rss=1.91GB
+[seed 17] Branin2D: comparison 130/220 elapsed=1992s rss=1.91GB
+[seed 15] Branin2D: comparison 130/220 elapsed=2010s rss=1.91GB
+[seed 12] Branin2D: comparison 130/220 elapsed=2012s rss=1.91GB
+[seed 8] Branin2D: comparison 130/220 elapsed=2015s rss=1.91GB
+[seed 6] Branin2D: comparison 130/220 elapsed=2020s rss=1.91GB
+[seed 4] Branin2D: comparison 130/220 elapsed=2032s rss=1.91GB
+[seed 5] Branin2D: comparison 140/220 elapsed=2443s rss=3.36GB
+[seed 13] Branin2D: comparison 140/220 elapsed=2457s rss=3.36GB
+[seed 0] Branin2D: comparison 140/220 elapsed=2483s rss=3.36GB
+[seed 11] Branin2D: comparison 140/220 elapsed=2490s rss=3.36GB
+[seed 19] Branin2D: comparison 140/220 elapsed=2498s rss=3.36GB
+[seed 14] Branin2D: comparison 140/220 elapsed=2522s rss=3.36GB
+[seed 16] Branin2D: comparison 140/220 elapsed=2533s rss=3.36GB
+[seed 9] Branin2D: comparison 140/220 elapsed=2535s rss=3.36GB
+[seed 1] Branin2D: comparison 140/220 elapsed=2536s rss=3.36GB
+[seed 18] Branin2D: comparison 140/220 elapsed=2547s rss=3.36GB
+[seed 3] Branin2D: comparison 140/220 elapsed=2567s rss=3.36GB
+[seed 7] Branin2D: comparison 140/220 elapsed=2584s rss=3.36GB
+[seed 17] Branin2D: comparison 140/220 elapsed=2596s rss=3.36GB
+[seed 2] Branin2D: comparison 140/220 elapsed=2603s rss=3.36GB
+[seed 12] Branin2D: comparison 140/220 elapsed=2611s rss=3.36GB
+[seed 15] Branin2D: comparison 140/220 elapsed=2620s rss=3.36GB
+[seed 10] Branin2D: comparison 140/220 elapsed=2627s rss=3.36GB
+[seed 8] Branin2D: comparison 140/220 elapsed=2643s rss=3.36GB
+[seed 4] Branin2D: comparison 140/220 elapsed=2656s rss=3.36GB
+[seed 6] Branin2D: comparison 140/220 elapsed=2658s rss=3.36GB
+[seed 5] Branin2D: comparison 150/220 elapsed=3067s rss=3.36GB
+[seed 13] Branin2D: comparison 150/220 elapsed=3082s rss=3.36GB
+[seed 0] Branin2D: comparison 150/220 elapsed=3090s rss=3.36GB
+[seed 11] Branin2D: comparison 150/220 elapsed=3106s rss=2.27GB
+[seed 1] Branin2D: comparison 150/220 elapsed=3108s rss=3.36GB
+[seed 9] Branin2D: comparison 150/220 elapsed=3132s rss=2.27GB
+[seed 19] Branin2D: comparison 150/220 elapsed=3145s rss=2.27GB
+[seed 14] Branin2D: comparison 150/220 elapsed=3167s rss=2.27GB
+[seed 18] Branin2D: comparison 150/220 elapsed=3176s rss=3.36GB
+[seed 16] Branin2D: comparison 150/220 elapsed=3211s rss=3.36GB
+[seed 3] Branin2D: comparison 150/220 elapsed=3221s rss=3.36GB
+[seed 7] Branin2D: comparison 150/220 elapsed=3231s rss=3.36GB
+[seed 17] Branin2D: comparison 150/220 elapsed=3239s rss=2.27GB
+[seed 2] Branin2D: comparison 150/220 elapsed=3250s rss=3.36GB
+[seed 15] Branin2D: comparison 150/220 elapsed=3259s rss=3.36GB
+[seed 12] Branin2D: comparison 150/220 elapsed=3274s rss=3.36GB
+[seed 8] Branin2D: comparison 150/220 elapsed=3275s rss=2.27GB
+[seed 10] Branin2D: comparison 150/220 elapsed=3321s rss=2.27GB
+[seed 4] Branin2D: comparison 150/220 elapsed=3324s rss=2.27GB
+[seed 6] Branin2D: comparison 150/220 elapsed=3326s rss=3.36GB
+[seed 5] Branin2D: comparison 160/220 elapsed=3830s rss=3.36GB
+[seed 13] Branin2D: comparison 160/220 elapsed=3882s rss=3.36GB
+[seed 1] Branin2D: comparison 160/220 elapsed=3910s rss=3.36GB
+[seed 11] Branin2D: comparison 160/220 elapsed=3919s rss=2.27GB
+[seed 19] Branin2D: comparison 160/220 elapsed=3927s rss=2.27GB
+[seed 9] Branin2D: comparison 160/220 elapsed=3928s rss=2.27GB
+[seed 0] Branin2D: comparison 160/220 elapsed=3944s rss=3.36GB
+[seed 14] Branin2D: comparison 160/220 elapsed=3946s rss=2.27GB
+[seed 18] Branin2D: comparison 160/220 elapsed=3974s rss=3.36GB
+[seed 7] Branin2D: comparison 160/220 elapsed=3994s rss=3.36GB
+[seed 16] Branin2D: comparison 160/220 elapsed=3997s rss=3.36GB
+[seed 2] Branin2D: comparison 160/220 elapsed=4046s rss=3.36GB
+[seed 3] Branin2D: comparison 160/220 elapsed=4049s rss=3.36GB
+[seed 15] Branin2D: comparison 160/220 elapsed=4056s rss=3.36GB
+[seed 17] Branin2D: comparison 160/220 elapsed=4062s rss=2.27GB
+[seed 8] Branin2D: comparison 160/220 elapsed=4112s rss=2.27GB
+[seed 12] Branin2D: comparison 160/220 elapsed=4116s rss=3.36GB
+[seed 6] Branin2D: comparison 160/220 elapsed=4155s rss=3.36GB
+[seed 10] Branin2D: comparison 160/220 elapsed=4181s rss=2.27GB
+[seed 4] Branin2D: comparison 160/220 elapsed=4216s rss=2.27GB
+[seed 5] Branin2D: comparison 170/220 elapsed=4860s rss=5.49GB
+[seed 9] Branin2D: comparison 170/220 elapsed=4939s rss=3.27GB
+[seed 19] Branin2D: comparison 170/220 elapsed=4975s rss=5.49GB
+[seed 1] Branin2D: comparison 170/220 elapsed=5007s rss=5.49GB
+[seed 14] Branin2D: comparison 170/220 elapsed=5026s rss=5.49GB
+[seed 13] Branin2D: comparison 170/220 elapsed=5036s rss=5.49GB
+[seed 18] Branin2D: comparison 170/220 elapsed=5071s rss=5.49GB
+[seed 11] Branin2D: comparison 170/220 elapsed=5075s rss=5.49GB
+[seed 7] Branin2D: comparison 170/220 elapsed=5079s rss=5.49GB
+[seed 0] Branin2D: comparison 170/220 elapsed=5105s rss=5.49GB
+[seed 16] Branin2D: comparison 170/220 elapsed=5118s rss=5.49GB
+[seed 15] Branin2D: comparison 170/220 elapsed=5119s rss=5.49GB
+[seed 17] Branin2D: comparison 170/220 elapsed=5123s rss=5.49GB
+[seed 3] Branin2D: comparison 170/220 elapsed=5153s rss=5.48GB
+[seed 2] Branin2D: comparison 170/220 elapsed=5167s rss=3.35GB
+CasADi - 2026-10-27 19:28:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 351, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 12] Branin2D: comparison 170/220 elapsed=5209s rss=5.49GB
+[seed 8] Branin2D: comparison 170/220 elapsed=5262s rss=5.49GB
+[seed 6] Branin2D: comparison 170/220 elapsed=5265s rss=5.48GB
+[seed 10] Branin2D: comparison 170/220 elapsed=5335s rss=5.49GB
+[seed 4] Branin2D: comparison 170/220 elapsed=5381s rss=5.49GB
+CasADi - 2026-10-27 19:36:39 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 359, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 5] Branin2D: comparison 180/220 elapsed=5975s rss=3.35GB
+[seed 9] Branin2D: comparison 180/220 elapsed=6010s rss=3.27GB
+[seed 19] Branin2D: comparison 180/220 elapsed=6090s rss=5.49GB
+[seed 14] Branin2D: comparison 180/220 elapsed=6103s rss=3.27GB
+[seed 7] Branin2D: comparison 180/220 elapsed=6127s rss=5.49GB
+[seed 1] Branin2D: comparison 180/220 elapsed=6141s rss=5.49GB
+[seed 13] Branin2D: comparison 180/220 elapsed=6157s rss=3.35GB
+[seed 18] Branin2D: comparison 180/220 elapsed=6166s rss=5.49GB
+[seed 0] Branin2D: comparison 180/220 elapsed=6221s rss=5.49GB
+[seed 16] Branin2D: comparison 180/220 elapsed=6225s rss=5.49GB
+[seed 11] Branin2D: comparison 180/220 elapsed=6227s rss=3.27GB
+[seed 15] Branin2D: comparison 180/220 elapsed=6245s rss=5.49GB
+[seed 17] Branin2D: comparison 180/220 elapsed=6269s rss=5.49GB
+[seed 3] Branin2D: comparison 180/220 elapsed=6323s rss=5.48GB
+[seed 2] Branin2D: comparison 180/220 elapsed=6339s rss=3.35GB
+[seed 12] Branin2D: comparison 180/220 elapsed=6372s rss=5.49GB
+[seed 6] Branin2D: comparison 180/220 elapsed=6407s rss=5.48GB
+[seed 8] Branin2D: comparison 180/220 elapsed=6434s rss=5.49GB
+[seed 10] Branin2D: comparison 180/220 elapsed=6485s rss=5.49GB
+[seed 4] Branin2D: comparison 180/220 elapsed=6545s rss=5.49GB
+CasADi - 2026-10-27 19:55:15 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:55:15 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:00:18 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:00:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:00:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:00:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 381, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 9] Branin2D: comparison 190/220 elapsed=7227s rss=2.26GB
+[seed 5] Branin2D: comparison 190/220 elapsed=7338s rss=3.35GB
+[seed 19] Branin2D: comparison 190/220 elapsed=7349s rss=5.49GB
+[seed 7] Branin2D: comparison 190/220 elapsed=7398s rss=5.49GB
+[seed 14] Branin2D: comparison 190/220 elapsed=7410s rss=2.26GB
+[seed 13] Branin2D: comparison 190/220 elapsed=7451s rss=1.90GB
+[seed 18] Branin2D: comparison 190/220 elapsed=7468s rss=3.27GB
+[seed 1] Branin2D: comparison 190/220 elapsed=7478s rss=3.27GB
+[seed 11] Branin2D: comparison 190/220 elapsed=7495s rss=3.27GB
+[seed 16] Branin2D: comparison 190/220 elapsed=7500s rss=5.49GB
+[seed 15] Branin2D: comparison 190/220 elapsed=7565s rss=3.35GB
+[seed 0] Branin2D: comparison 190/220 elapsed=7584s rss=5.49GB
+[seed 3] Branin2D: comparison 190/220 elapsed=7611s rss=3.27GB
+[seed 2] Branin2D: comparison 190/220 elapsed=7645s rss=3.35GB
+[seed 17] Branin2D: comparison 190/220 elapsed=7645s rss=5.49GB
+[seed 12] Branin2D: comparison 190/220 elapsed=7700s rss=2.26GB
+[seed 6] Branin2D: comparison 190/220 elapsed=7729s rss=5.49GB
+[seed 8] Branin2D: comparison 190/220 elapsed=7784s rss=5.49GB
+[seed 10] Branin2D: comparison 190/220 elapsed=7820s rss=2.12GB
+[seed 4] Branin2D: comparison 190/220 elapsed=7923s rss=2.24GB
+CasADi - 2026-10-27 20:24:07 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:29:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:29:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:29:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:29:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 9] Branin2D: comparison 200/220 elapsed=8909s rss=8.41GB
+CasADi - 2026-10-27 20:31:39 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 403, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 7] Branin2D: comparison 200/220 elapsed=9078s rss=5.78GB
+[seed 5] Branin2D: comparison 200/220 elapsed=9096s rss=8.41GB
+[seed 19] Branin2D: comparison 200/220 elapsed=9106s rss=5.78GB
+[seed 18] Branin2D: comparison 200/220 elapsed=9173s rss=5.78GB
+[seed 14] Branin2D: comparison 200/220 elapsed=9175s rss=8.41GB
+[seed 11] Branin2D: comparison 200/220 elapsed=9218s rss=5.78GB
+[seed 13] Branin2D: comparison 200/220 elapsed=9226s rss=5.78GB
+[seed 1] Branin2D: comparison 200/220 elapsed=9276s rss=8.42GB
+[seed 16] Branin2D: comparison 200/220 elapsed=9302s rss=5.78GB
+[seed 0] Branin2D: comparison 200/220 elapsed=9317s rss=8.41GB
+[seed 15] Branin2D: comparison 200/220 elapsed=9370s rss=8.42GB
+[seed 2] Branin2D: comparison 200/220 elapsed=9391s rss=8.42GB
+[seed 3] Branin2D: comparison 200/220 elapsed=9408s rss=8.41GB
+[seed 17] Branin2D: comparison 200/220 elapsed=9458s rss=8.41GB
+[seed 12] Branin2D: comparison 200/220 elapsed=9460s rss=5.78GB
+[seed 6] Branin2D: comparison 200/220 elapsed=9477s rss=5.78GB
+CasADi - 2026-10-27 20:40:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 411, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:40:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 411, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 8] Branin2D: comparison 200/220 elapsed=9569s rss=8.42GB
+[seed 10] Branin2D: comparison 200/220 elapsed=9624s rss=5.78GB
+[seed 4] Branin2D: comparison 200/220 elapsed=9688s rss=5.78GB
+CasADi - 2026-10-27 20:45:40 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 415, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:59:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 423, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:59:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 423, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 9] Branin2D: comparison 210/220 elapsed=10614s rss=8.41GB
+[seed 7] Branin2D: comparison 210/220 elapsed=10791s rss=5.78GB
+CasADi - 2026-10-27 21:03:31 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 431, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:03:31 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 431, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 18] Branin2D: comparison 210/220 elapsed=10880s rss=5.78GB
+[seed 5] Branin2D: comparison 210/220 elapsed=10880s rss=8.41GB
+[seed 19] Branin2D: comparison 210/220 elapsed=10954s rss=5.78GB
+[seed 13] Branin2D: comparison 210/220 elapsed=10995s rss=5.78GB
+[seed 14] Branin2D: comparison 210/220 elapsed=11031s rss=8.41GB
+[seed 11] Branin2D: comparison 210/220 elapsed=11037s rss=5.78GB
+[seed 0] Branin2D: comparison 210/220 elapsed=11064s rss=8.41GB
+[seed 16] Branin2D: comparison 210/220 elapsed=11092s rss=5.78GB
+[seed 1] Branin2D: comparison 210/220 elapsed=11126s rss=8.42GB
+[seed 3] Branin2D: comparison 210/220 elapsed=11201s rss=5.78GB
+[seed 15] Branin2D: comparison 210/220 elapsed=11208s rss=8.42GB
+[seed 2] Branin2D: comparison 210/220 elapsed=11273s rss=8.42GB
+[seed 6] Branin2D: comparison 210/220 elapsed=11300s rss=5.78GB
+[seed 12] Branin2D: comparison 210/220 elapsed=11307s rss=5.78GB
+[seed 17] Branin2D: comparison 210/220 elapsed=11344s rss=8.41GB
+[seed 8] Branin2D: comparison 210/220 elapsed=11379s rss=8.42GB
+[seed 10] Branin2D: comparison 210/220 elapsed=11444s rss=5.78GB
+[seed 4] Branin2D: comparison 210/220 elapsed=11498s rss=5.78GB
+[seed 9] Branin2D: comparison 220/220 elapsed=12543s rss=8.41GB
+  [Branin2D] seed 9 done (1/20)
+[seed 7] Branin2D: comparison 220/220 elapsed=12775s rss=5.78GB
+  [Branin2D] seed 7 done (2/20)
+[seed 18] Branin2D: comparison 220/220 elapsed=12827s rss=5.78GB
+  [Branin2D] seed 18 done (3/20)
+[seed 5] Branin2D: comparison 220/220 elapsed=12946s rss=8.41GB
+  [Branin2D] seed 5 done (4/20)
+[seed 19] Branin2D: comparison 220/220 elapsed=12960s rss=5.78GB
+  [Branin2D] seed 19 done (5/20)
+[seed 13] Branin2D: comparison 220/220 elapsed=13024s rss=5.78GB
+  [Branin2D] seed 13 done (6/20)
+[seed 11] Branin2D: comparison 220/220 elapsed=13030s rss=5.78GB
+  [Branin2D] seed 11 done (7/20)
+[seed 16] Branin2D: comparison 220/220 elapsed=13060s rss=5.78GB
+  [Branin2D] seed 16 done (8/20)
+CasADi - 2026-10-27 21:40:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 445, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] Branin2D: comparison 220/220 elapsed=13074s rss=8.41GB
+  [Branin2D] seed 0 done (9/20)
+[seed 14] Branin2D: comparison 220/220 elapsed=13120s rss=8.41GB
+  [Branin2D] seed 14 done (10/20)
+[seed 1] Branin2D: comparison 220/220 elapsed=13198s rss=8.42GB
+  [Branin2D] seed 1 done (11/20)
+[seed 3] Branin2D: comparison 220/220 elapsed=13265s rss=5.78GB
+  [Branin2D] seed 3 done (12/20)
+[seed 6] Branin2D: comparison 220/220 elapsed=13276s rss=5.78GB
+  [Branin2D] seed 6 done (13/20)
+[seed 12] Branin2D: comparison 220/220 elapsed=13293s rss=5.78GB
+  [Branin2D] seed 12 done (14/20)
+[seed 15] Branin2D: comparison 220/220 elapsed=13303s rss=8.42GB
+  [Branin2D] seed 15 done (15/20)
+[seed 8] Branin2D: comparison 220/220 elapsed=13351s rss=8.42GB
+  [Branin2D] seed 8 done (16/20)
+[seed 2] Branin2D: comparison 220/220 elapsed=13370s rss=5.78GB
+  [Branin2D] seed 2 done (17/20)
+[seed 17] Branin2D: comparison 220/220 elapsed=13394s rss=8.41GB
+  [Branin2D] seed 17 done (18/20)
+[seed 10] Branin2D: comparison 220/220 elapsed=13435s rss=5.78GB
+  [Branin2D] seed 10 done (19/20)
+[seed 4] Branin2D: comparison 220/220 elapsed=13512s rss=5.78GB
+  [Branin2D] seed 4 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_lik=probit_Branin2D_noise=0.0.csv

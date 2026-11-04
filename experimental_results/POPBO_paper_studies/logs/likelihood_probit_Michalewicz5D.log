@@ -1,0 +1,495 @@
+
+Started 2026-10-27T13:11:10.868386+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Michalewicz5D --likelihood probit --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Michalewicz5D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+[seed 0] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 3] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 1] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 12] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 2] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 5] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 18] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 9] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 17] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 7] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 13] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 4] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 15] Michalewicz5D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Michalewicz5D: comparison 10/220 elapsed=4s rss=0.27GB
+[seed 6] Michalewicz5D: comparison 10/220 elapsed=4s rss=0.28GB
+[seed 16] Michalewicz5D: comparison 10/220 elapsed=4s rss=0.27GB
+[seed 19] Michalewicz5D: comparison 10/220 elapsed=4s rss=0.28GB
+[seed 0] Michalewicz5D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 12] Michalewicz5D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 18] Michalewicz5D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 5] Michalewicz5D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 2] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] Michalewicz5D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Michalewicz5D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 19] Michalewicz5D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 0] Michalewicz5D: comparison 30/220 elapsed=16s rss=0.33GB
+[seed 18] Michalewicz5D: comparison 30/220 elapsed=17s rss=0.33GB
+[seed 12] Michalewicz5D: comparison 30/220 elapsed=17s rss=0.33GB
+[seed 2] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 10] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 1] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 9] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 6] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 13] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 17] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 3] Michalewicz5D: comparison 30/220 elapsed=18s rss=0.33GB
+[seed 4] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 11] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 15] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 5] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 8] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 16] Michalewicz5D: comparison 30/220 elapsed=19s rss=0.33GB
+[seed 7] Michalewicz5D: comparison 30/220 elapsed=20s rss=0.33GB
+[seed 14] Michalewicz5D: comparison 30/220 elapsed=20s rss=0.33GB
+[seed 19] Michalewicz5D: comparison 30/220 elapsed=20s rss=0.33GB
+[seed 0] Michalewicz5D: comparison 40/220 elapsed=28s rss=0.33GB
+[seed 12] Michalewicz5D: comparison 40/220 elapsed=30s rss=0.33GB
+[seed 18] Michalewicz5D: comparison 40/220 elapsed=30s rss=0.33GB
+[seed 10] Michalewicz5D: comparison 40/220 elapsed=30s rss=0.33GB
+[seed 9] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 11] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 13] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 17] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 6] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 3] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 1] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 5] Michalewicz5D: comparison 40/220 elapsed=31s rss=0.33GB
+[seed 4] Michalewicz5D: comparison 40/220 elapsed=32s rss=0.33GB
+[seed 15] Michalewicz5D: comparison 40/220 elapsed=32s rss=0.33GB
+[seed 16] Michalewicz5D: comparison 40/220 elapsed=32s rss=0.33GB
+[seed 2] Michalewicz5D: comparison 40/220 elapsed=32s rss=0.33GB
+[seed 8] Michalewicz5D: comparison 40/220 elapsed=33s rss=0.33GB
+[seed 7] Michalewicz5D: comparison 40/220 elapsed=33s rss=0.33GB
+[seed 19] Michalewicz5D: comparison 40/220 elapsed=33s rss=0.33GB
+[seed 14] Michalewicz5D: comparison 40/220 elapsed=34s rss=0.33GB
+[seed 0] Michalewicz5D: comparison 50/220 elapsed=46s rss=0.33GB
+[seed 10] Michalewicz5D: comparison 50/220 elapsed=49s rss=0.33GB
+[seed 18] Michalewicz5D: comparison 50/220 elapsed=49s rss=0.33GB
+[seed 12] Michalewicz5D: comparison 50/220 elapsed=49s rss=0.33GB
+[seed 13] Michalewicz5D: comparison 50/220 elapsed=49s rss=0.33GB
+[seed 6] Michalewicz5D: comparison 50/220 elapsed=50s rss=0.33GB
+[seed 9] Michalewicz5D: comparison 50/220 elapsed=51s rss=0.33GB
+[seed 11] Michalewicz5D: comparison 50/220 elapsed=51s rss=0.33GB
+[seed 5] Michalewicz5D: comparison 50/220 elapsed=51s rss=0.33GB
+[seed 17] Michalewicz5D: comparison 50/220 elapsed=51s rss=0.33GB
+[seed 3] Michalewicz5D: comparison 50/220 elapsed=52s rss=0.33GB
+[seed 15] Michalewicz5D: comparison 50/220 elapsed=52s rss=0.33GB
+[seed 4] Michalewicz5D: comparison 50/220 elapsed=52s rss=0.33GB
+[seed 7] Michalewicz5D: comparison 50/220 elapsed=52s rss=0.33GB
+[seed 16] Michalewicz5D: comparison 50/220 elapsed=53s rss=0.33GB
+[seed 1] Michalewicz5D: comparison 50/220 elapsed=53s rss=0.33GB
+[seed 19] Michalewicz5D: comparison 50/220 elapsed=53s rss=0.33GB
+[seed 2] Michalewicz5D: comparison 50/220 elapsed=54s rss=0.33GB
+[seed 8] Michalewicz5D: comparison 50/220 elapsed=55s rss=0.33GB
+[seed 14] Michalewicz5D: comparison 50/220 elapsed=55s rss=0.33GB
+CasADi - 2026-10-27 14:12:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 115, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:12:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 115, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:12:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 115, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:12:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 115, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:12:22 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 115, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] Michalewicz5D: comparison 60/220 elapsed=77s rss=0.57GB
+[seed 12] Michalewicz5D: comparison 60/220 elapsed=82s rss=0.57GB
+[seed 13] Michalewicz5D: comparison 60/220 elapsed=83s rss=0.57GB
+[seed 10] Michalewicz5D: comparison 60/220 elapsed=83s rss=0.57GB
+[seed 18] Michalewicz5D: comparison 60/220 elapsed=83s rss=0.57GB
+[seed 6] Michalewicz5D: comparison 60/220 elapsed=84s rss=0.57GB
+[seed 9] Michalewicz5D: comparison 60/220 elapsed=85s rss=0.57GB
+[seed 3] Michalewicz5D: comparison 60/220 elapsed=85s rss=0.57GB
+[seed 11] Michalewicz5D: comparison 60/220 elapsed=86s rss=0.57GB
+[seed 5] Michalewicz5D: comparison 60/220 elapsed=86s rss=0.57GB
+[seed 4] Michalewicz5D: comparison 60/220 elapsed=86s rss=0.57GB
+[seed 17] Michalewicz5D: comparison 60/220 elapsed=87s rss=0.57GB
+[seed 19] Michalewicz5D: comparison 60/220 elapsed=87s rss=0.57GB
+[seed 16] Michalewicz5D: comparison 60/220 elapsed=87s rss=0.57GB
+[seed 7] Michalewicz5D: comparison 60/220 elapsed=90s rss=0.57GB
+[seed 8] Michalewicz5D: comparison 60/220 elapsed=90s rss=0.57GB
+[seed 2] Michalewicz5D: comparison 60/220 elapsed=90s rss=0.57GB
+[seed 14] Michalewicz5D: comparison 60/220 elapsed=90s rss=0.57GB
+[seed 15] Michalewicz5D: comparison 60/220 elapsed=91s rss=0.57GB
+[seed 1] Michalewicz5D: comparison 60/220 elapsed=94s rss=0.57GB
+[seed 0] Michalewicz5D: comparison 70/220 elapsed=116s rss=0.48GB
+[seed 13] Michalewicz5D: comparison 70/220 elapsed=123s rss=0.57GB
+[seed 6] Michalewicz5D: comparison 70/220 elapsed=123s rss=0.57GB
+[seed 10] Michalewicz5D: comparison 70/220 elapsed=124s rss=0.57GB
+[seed 11] Michalewicz5D: comparison 70/220 elapsed=126s rss=0.57GB
+[seed 9] Michalewicz5D: comparison 70/220 elapsed=126s rss=0.57GB
+[seed 19] Michalewicz5D: comparison 70/220 elapsed=127s rss=0.57GB
+[seed 17] Michalewicz5D: comparison 70/220 elapsed=128s rss=0.57GB
+[seed 5] Michalewicz5D: comparison 70/220 elapsed=128s rss=0.57GB
+[seed 18] Michalewicz5D: comparison 70/220 elapsed=128s rss=0.48GB
+[seed 4] Michalewicz5D: comparison 70/220 elapsed=130s rss=0.57GB
+[seed 16] Michalewicz5D: comparison 70/220 elapsed=132s rss=0.57GB
+[seed 3] Michalewicz5D: comparison 70/220 elapsed=133s rss=0.57GB
+[seed 8] Michalewicz5D: comparison 70/220 elapsed=133s rss=0.57GB
+[seed 12] Michalewicz5D: comparison 70/220 elapsed=134s rss=0.57GB
+[seed 2] Michalewicz5D: comparison 70/220 elapsed=136s rss=0.57GB
+[seed 15] Michalewicz5D: comparison 70/220 elapsed=138s rss=0.57GB
+[seed 7] Michalewicz5D: comparison 70/220 elapsed=138s rss=0.57GB
+[seed 14] Michalewicz5D: comparison 70/220 elapsed=138s rss=0.57GB
+[seed 1] Michalewicz5D: comparison 70/220 elapsed=143s rss=0.57GB
+[seed 0] Michalewicz5D: comparison 80/220 elapsed=172s rss=0.48GB
+[seed 13] Michalewicz5D: comparison 80/220 elapsed=179s rss=0.57GB
+[seed 6] Michalewicz5D: comparison 80/220 elapsed=181s rss=0.57GB
+[seed 19] Michalewicz5D: comparison 80/220 elapsed=182s rss=0.57GB
+[seed 10] Michalewicz5D: comparison 80/220 elapsed=182s rss=0.57GB
+[seed 11] Michalewicz5D: comparison 80/220 elapsed=185s rss=0.57GB
+[seed 9] Michalewicz5D: comparison 80/220 elapsed=185s rss=0.57GB
+[seed 17] Michalewicz5D: comparison 80/220 elapsed=185s rss=0.57GB
+[seed 5] Michalewicz5D: comparison 80/220 elapsed=188s rss=0.57GB
+[seed 4] Michalewicz5D: comparison 80/220 elapsed=189s rss=0.57GB
+[seed 18] Michalewicz5D: comparison 80/220 elapsed=190s rss=0.48GB
+[seed 16] Michalewicz5D: comparison 80/220 elapsed=194s rss=0.57GB
+[seed 3] Michalewicz5D: comparison 80/220 elapsed=196s rss=0.57GB
+[seed 8] Michalewicz5D: comparison 80/220 elapsed=197s rss=0.57GB
+[seed 7] Michalewicz5D: comparison 80/220 elapsed=200s rss=0.57GB
+[seed 2] Michalewicz5D: comparison 80/220 elapsed=200s rss=0.57GB
+[seed 15] Michalewicz5D: comparison 80/220 elapsed=202s rss=0.57GB
+[seed 12] Michalewicz5D: comparison 80/220 elapsed=203s rss=0.57GB
+[seed 14] Michalewicz5D: comparison 80/220 elapsed=208s rss=0.57GB
+[seed 1] Michalewicz5D: comparison 80/220 elapsed=213s rss=0.57GB
+[seed 0] Michalewicz5D: comparison 90/220 elapsed=262s rss=1.08GB
+[seed 19] Michalewicz5D: comparison 90/220 elapsed=277s rss=1.08GB
+[seed 5] Michalewicz5D: comparison 90/220 elapsed=284s rss=1.08GB
+[seed 13] Michalewicz5D: comparison 90/220 elapsed=284s rss=1.08GB
+[seed 6] Michalewicz5D: comparison 90/220 elapsed=285s rss=1.08GB
+[seed 18] Michalewicz5D: comparison 90/220 elapsed=291s rss=1.08GB
+[seed 11] Michalewicz5D: comparison 90/220 elapsed=291s rss=1.08GB
+[seed 4] Michalewicz5D: comparison 90/220 elapsed=294s rss=1.08GB
+[seed 9] Michalewicz5D: comparison 90/220 elapsed=294s rss=1.08GB
+[seed 17] Michalewicz5D: comparison 90/220 elapsed=296s rss=1.08GB
+[seed 10] Michalewicz5D: comparison 90/220 elapsed=298s rss=1.08GB
+[seed 16] Michalewicz5D: comparison 90/220 elapsed=298s rss=1.08GB
+[seed 8] Michalewicz5D: comparison 90/220 elapsed=299s rss=1.08GB
+[seed 15] Michalewicz5D: comparison 90/220 elapsed=302s rss=1.08GB
+[seed 7] Michalewicz5D: comparison 90/220 elapsed=305s rss=1.08GB
+[seed 3] Michalewicz5D: comparison 90/220 elapsed=305s rss=1.08GB
+[seed 12] Michalewicz5D: comparison 90/220 elapsed=307s rss=1.08GB
+[seed 2] Michalewicz5D: comparison 90/220 elapsed=318s rss=1.08GB
+[seed 14] Michalewicz5D: comparison 90/220 elapsed=324s rss=1.08GB
+[seed 1] Michalewicz5D: comparison 90/220 elapsed=329s rss=1.08GB
+[seed 0] Michalewicz5D: comparison 100/220 elapsed=356s rss=1.08GB
+[seed 19] Michalewicz5D: comparison 100/220 elapsed=386s rss=1.08GB
+[seed 5] Michalewicz5D: comparison 100/220 elapsed=390s rss=1.08GB
+[seed 6] Michalewicz5D: comparison 100/220 elapsed=391s rss=1.08GB
+[seed 18] Michalewicz5D: comparison 100/220 elapsed=393s rss=1.08GB
+[seed 13] Michalewicz5D: comparison 100/220 elapsed=400s rss=1.08GB
+[seed 11] Michalewicz5D: comparison 100/220 elapsed=400s rss=1.08GB
+[seed 15] Michalewicz5D: comparison 100/220 elapsed=405s rss=1.08GB
+[seed 17] Michalewicz5D: comparison 100/220 elapsed=408s rss=1.08GB
+[seed 9] Michalewicz5D: comparison 100/220 elapsed=411s rss=1.08GB
+[seed 8] Michalewicz5D: comparison 100/220 elapsed=412s rss=1.08GB
+[seed 7] Michalewicz5D: comparison 100/220 elapsed=417s rss=1.08GB
+[seed 16] Michalewicz5D: comparison 100/220 elapsed=420s rss=1.08GB
+[seed 12] Michalewicz5D: comparison 100/220 elapsed=420s rss=1.08GB
+[seed 3] Michalewicz5D: comparison 100/220 elapsed=428s rss=1.08GB
+[seed 10] Michalewicz5D: comparison 100/220 elapsed=428s rss=1.08GB
+[seed 4] Michalewicz5D: comparison 100/220 elapsed=429s rss=1.08GB
+[seed 14] Michalewicz5D: comparison 100/220 elapsed=441s rss=1.08GB
+[seed 2] Michalewicz5D: comparison 100/220 elapsed=448s rss=1.08GB
+[seed 1] Michalewicz5D: comparison 100/220 elapsed=464s rss=1.08GB
+[seed 0] Michalewicz5D: comparison 110/220 elapsed=491s rss=1.08GB
+[seed 5] Michalewicz5D: comparison 110/220 elapsed=521s rss=1.08GB
+CasADi - 2026-10-27 14:19:56 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:56 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:56 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:19:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 18] Michalewicz5D: comparison 110/220 elapsed=527s rss=1.08GB
+[seed 11] Michalewicz5D: comparison 110/220 elapsed=536s rss=1.08GB
+[seed 19] Michalewicz5D: comparison 110/220 elapsed=537s rss=1.08GB
+[seed 13] Michalewicz5D: comparison 110/220 elapsed=545s rss=1.08GB
+[seed 17] Michalewicz5D: comparison 110/220 elapsed=546s rss=1.08GB
+[seed 12] Michalewicz5D: comparison 110/220 elapsed=548s rss=1.08GB
+[seed 15] Michalewicz5D: comparison 110/220 elapsed=548s rss=1.08GB
+[seed 6] Michalewicz5D: comparison 110/220 elapsed=561s rss=1.08GB
+[seed 8] Michalewicz5D: comparison 110/220 elapsed=562s rss=1.08GB
+[seed 10] Michalewicz5D: comparison 110/220 elapsed=565s rss=1.08GB
+[seed 9] Michalewicz5D: comparison 110/220 elapsed=571s rss=1.08GB
+[seed 16] Michalewicz5D: comparison 110/220 elapsed=571s rss=1.08GB
+[seed 7] Michalewicz5D: comparison 110/220 elapsed=577s rss=1.08GB
+[seed 14] Michalewicz5D: comparison 110/220 elapsed=580s rss=1.08GB
+[seed 4] Michalewicz5D: comparison 110/220 elapsed=596s rss=1.08GB
+[seed 2] Michalewicz5D: comparison 110/220 elapsed=600s rss=1.08GB
+[seed 3] Michalewicz5D: comparison 110/220 elapsed=605s rss=1.08GB
+[seed 1] Michalewicz5D: comparison 110/220 elapsed=637s rss=1.08GB
+[seed 0] Michalewicz5D: comparison 120/220 elapsed=711s rss=2.04GB
+[seed 5] Michalewicz5D: comparison 120/220 elapsed=727s rss=2.04GB
+[seed 17] Michalewicz5D: comparison 120/220 elapsed=741s rss=2.04GB
+[seed 18] Michalewicz5D: comparison 120/220 elapsed=757s rss=2.04GB
+[seed 11] Michalewicz5D: comparison 120/220 elapsed=758s rss=2.05GB
+[seed 12] Michalewicz5D: comparison 120/220 elapsed=765s rss=2.04GB
+[seed 19] Michalewicz5D: comparison 120/220 elapsed=775s rss=2.04GB
+[seed 8] Michalewicz5D: comparison 120/220 elapsed=781s rss=2.04GB
+[seed 9] Michalewicz5D: comparison 120/220 elapsed=786s rss=2.04GB
+[seed 13] Michalewicz5D: comparison 120/220 elapsed=787s rss=2.04GB
+[seed 10] Michalewicz5D: comparison 120/220 elapsed=800s rss=2.04GB
+[seed 15] Michalewicz5D: comparison 120/220 elapsed=810s rss=2.04GB
+[seed 6] Michalewicz5D: comparison 120/220 elapsed=821s rss=2.04GB
+[seed 7] Michalewicz5D: comparison 120/220 elapsed=822s rss=2.04GB
+[seed 14] Michalewicz5D: comparison 120/220 elapsed=823s rss=2.05GB
+[seed 2] Michalewicz5D: comparison 120/220 elapsed=838s rss=2.04GB
+[seed 4] Michalewicz5D: comparison 120/220 elapsed=839s rss=2.04GB
+[seed 16] Michalewicz5D: comparison 120/220 elapsed=843s rss=2.04GB
+[seed 3] Michalewicz5D: comparison 120/220 elapsed=846s rss=2.04GB
+[seed 1] Michalewicz5D: comparison 120/220 elapsed=884s rss=2.04GB
+[seed 0] Michalewicz5D: comparison 130/220 elapsed=922s rss=2.04GB
+[seed 5] Michalewicz5D: comparison 130/220 elapsed=935s rss=2.04GB
+[seed 17] Michalewicz5D: comparison 130/220 elapsed=960s rss=2.04GB
+[seed 12] Michalewicz5D: comparison 130/220 elapsed=975s rss=2.04GB
+[seed 11] Michalewicz5D: comparison 130/220 elapsed=983s rss=2.05GB
+[seed 9] Michalewicz5D: comparison 130/220 elapsed=996s rss=2.04GB
+[seed 18] Michalewicz5D: comparison 130/220 elapsed=997s rss=2.04GB
+[seed 8] Michalewicz5D: comparison 130/220 elapsed=998s rss=2.04GB
+[seed 19] Michalewicz5D: comparison 130/220 elapsed=1010s rss=2.04GB
+[seed 10] Michalewicz5D: comparison 130/220 elapsed=1029s rss=2.04GB
+[seed 13] Michalewicz5D: comparison 130/220 elapsed=1044s rss=2.04GB
+[seed 14] Michalewicz5D: comparison 130/220 elapsed=1058s rss=2.05GB
+[seed 15] Michalewicz5D: comparison 130/220 elapsed=1069s rss=2.04GB
+[seed 4] Michalewicz5D: comparison 130/220 elapsed=1081s rss=2.04GB
+[seed 6] Michalewicz5D: comparison 130/220 elapsed=1085s rss=2.04GB
+[seed 7] Michalewicz5D: comparison 130/220 elapsed=1091s rss=2.04GB
+[seed 2] Michalewicz5D: comparison 130/220 elapsed=1096s rss=2.04GB
+[seed 3] Michalewicz5D: comparison 130/220 elapsed=1105s rss=2.04GB
+[seed 16] Michalewicz5D: comparison 130/220 elapsed=1112s rss=2.04GB
+[seed 1] Michalewicz5D: comparison 130/220 elapsed=1140s rss=2.04GB
+[seed 0] Michalewicz5D: comparison 140/220 elapsed=1271s rss=3.57GB
+[seed 5] Michalewicz5D: comparison 140/220 elapsed=1271s rss=3.57GB
+[seed 17] Michalewicz5D: comparison 140/220 elapsed=1320s rss=3.57GB
+[seed 12] Michalewicz5D: comparison 140/220 elapsed=1320s rss=3.57GB
+[seed 11] Michalewicz5D: comparison 140/220 elapsed=1340s rss=3.57GB
+[seed 8] Michalewicz5D: comparison 140/220 elapsed=1349s rss=3.57GB
+[seed 9] Michalewicz5D: comparison 140/220 elapsed=1361s rss=3.57GB
+[seed 19] Michalewicz5D: comparison 140/220 elapsed=1371s rss=3.57GB
+[seed 18] Michalewicz5D: comparison 140/220 elapsed=1385s rss=3.58GB
+[seed 10] Michalewicz5D: comparison 140/220 elapsed=1415s rss=3.57GB
+[seed 4] Michalewicz5D: comparison 140/220 elapsed=1440s rss=3.57GB
+[seed 14] Michalewicz5D: comparison 140/220 elapsed=1443s rss=3.57GB
+[seed 15] Michalewicz5D: comparison 140/220 elapsed=1459s rss=3.57GB
+[seed 13] Michalewicz5D: comparison 140/220 elapsed=1459s rss=3.57GB
+[seed 6] Michalewicz5D: comparison 140/220 elapsed=1484s rss=3.57GB
+[seed 2] Michalewicz5D: comparison 140/220 elapsed=1486s rss=3.57GB
+[seed 7] Michalewicz5D: comparison 140/220 elapsed=1488s rss=3.58GB
+[seed 3] Michalewicz5D: comparison 140/220 elapsed=1490s rss=3.58GB
+[seed 16] Michalewicz5D: comparison 140/220 elapsed=1508s rss=3.57GB
+[seed 1] Michalewicz5D: comparison 140/220 elapsed=1572s rss=3.57GB
+[seed 5] Michalewicz5D: comparison 150/220 elapsed=1598s rss=2.32GB
+[seed 0] Michalewicz5D: comparison 150/220 elapsed=1610s rss=2.32GB
+[seed 17] Michalewicz5D: comparison 150/220 elapsed=1655s rss=2.32GB
+[seed 12] Michalewicz5D: comparison 150/220 elapsed=1657s rss=2.32GB
+[seed 8] Michalewicz5D: comparison 150/220 elapsed=1688s rss=3.57GB
+[seed 9] Michalewicz5D: comparison 150/220 elapsed=1700s rss=3.57GB
+[seed 19] Michalewicz5D: comparison 150/220 elapsed=1726s rss=3.57GB
+[seed 11] Michalewicz5D: comparison 150/220 elapsed=1748s rss=2.32GB
+[seed 4] Michalewicz5D: comparison 150/220 elapsed=1771s rss=2.32GB
+[seed 10] Michalewicz5D: comparison 150/220 elapsed=1772s rss=3.57GB
+[seed 18] Michalewicz5D: comparison 150/220 elapsed=1780s rss=2.32GB
+[seed 14] Michalewicz5D: comparison 150/220 elapsed=1804s rss=2.32GB
+[seed 15] Michalewicz5D: comparison 150/220 elapsed=1847s rss=2.32GB
+[seed 3] Michalewicz5D: comparison 150/220 elapsed=1881s rss=2.32GB
+[seed 13] Michalewicz5D: comparison 150/220 elapsed=1888s rss=2.32GB
+[seed 6] Michalewicz5D: comparison 150/220 elapsed=1893s rss=2.32GB
+[seed 2] Michalewicz5D: comparison 150/220 elapsed=1895s rss=3.57GB
+[seed 16] Michalewicz5D: comparison 150/220 elapsed=1901s rss=2.32GB
+[seed 7] Michalewicz5D: comparison 150/220 elapsed=1924s rss=2.32GB
+CasADi - 2026-10-27 14:44:03 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:44:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:44:05 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:44:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:44:07 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] Michalewicz5D: comparison 160/220 elapsed=2018s rss=2.32GB
+[seed 5] Michalewicz5D: comparison 160/220 elapsed=2028s rss=2.32GB
+[seed 12] Michalewicz5D: comparison 160/220 elapsed=2035s rss=2.32GB
+[seed 1] Michalewicz5D: comparison 150/220 elapsed=2036s rss=2.32GB
+[seed 8] Michalewicz5D: comparison 160/220 elapsed=2066s rss=3.57GB
+[seed 17] Michalewicz5D: comparison 160/220 elapsed=2083s rss=2.32GB
+[seed 19] Michalewicz5D: comparison 160/220 elapsed=2140s rss=3.57GB
+[seed 9] Michalewicz5D: comparison 160/220 elapsed=2164s rss=3.57GB
+[seed 4] Michalewicz5D: comparison 160/220 elapsed=2205s rss=2.32GB
+[seed 10] Michalewicz5D: comparison 160/220 elapsed=2226s rss=3.57GB
+[seed 18] Michalewicz5D: comparison 160/220 elapsed=2255s rss=2.32GB
+[seed 14] Michalewicz5D: comparison 160/220 elapsed=2274s rss=2.32GB
+[seed 11] Michalewicz5D: comparison 160/220 elapsed=2282s rss=2.32GB
+[seed 16] Michalewicz5D: comparison 160/220 elapsed=2306s rss=2.32GB
+[seed 15] Michalewicz5D: comparison 160/220 elapsed=2337s rss=2.32GB
+[seed 3] Michalewicz5D: comparison 160/220 elapsed=2346s rss=2.32GB
+[seed 6] Michalewicz5D: comparison 160/220 elapsed=2391s rss=2.32GB
+[seed 13] Michalewicz5D: comparison 160/220 elapsed=2418s rss=2.32GB
+[seed 7] Michalewicz5D: comparison 160/220 elapsed=2433s rss=2.32GB
+[seed 2] Michalewicz5D: comparison 160/220 elapsed=2437s rss=3.57GB
+CasADi - 2026-10-27 14:52:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 331, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:52:15 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 331, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:52:16 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 331, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:52:17 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 331, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:52:17 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 331, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 12] Michalewicz5D: comparison 170/220 elapsed=2614s rss=5.77GB
+[seed 1] Michalewicz5D: comparison 160/220 elapsed=2617s rss=2.32GB
+[seed 8] Michalewicz5D: comparison 170/220 elapsed=2650s rss=5.77GB
+[seed 5] Michalewicz5D: comparison 170/220 elapsed=2658s rss=5.77GB
+[seed 0] Michalewicz5D: comparison 170/220 elapsed=2678s rss=5.77GB
+[seed 17] Michalewicz5D: comparison 170/220 elapsed=2712s rss=5.77GB
+[seed 19] Michalewicz5D: comparison 170/220 elapsed=2781s rss=5.77GB
+[seed 10] Michalewicz5D: comparison 170/220 elapsed=2850s rss=5.77GB
+[seed 4] Michalewicz5D: comparison 170/220 elapsed=2860s rss=5.77GB
+[seed 9] Michalewicz5D: comparison 170/220 elapsed=2907s rss=5.77GB
+[seed 16] Michalewicz5D: comparison 170/220 elapsed=2922s rss=5.77GB
+[seed 14] Michalewicz5D: comparison 170/220 elapsed=2961s rss=5.77GB
+[seed 11] Michalewicz5D: comparison 170/220 elapsed=2987s rss=5.77GB
+[seed 18] Michalewicz5D: comparison 170/220 elapsed=2991s rss=5.77GB
+[seed 15] Michalewicz5D: comparison 170/220 elapsed=3076s rss=5.77GB
+[seed 3] Michalewicz5D: comparison 170/220 elapsed=3090s rss=5.77GB
+[seed 6] Michalewicz5D: comparison 170/220 elapsed=3147s rss=5.77GB
+[seed 12] Michalewicz5D: comparison 180/220 elapsed=3162s rss=5.77GB
+[seed 7] Michalewicz5D: comparison 170/220 elapsed=3180s rss=5.77GB
+[seed 8] Michalewicz5D: comparison 180/220 elapsed=3235s rss=3.55GB
+[seed 13] Michalewicz5D: comparison 170/220 elapsed=3247s rss=5.77GB
+[seed 2] Michalewicz5D: comparison 170/220 elapsed=3268s rss=5.77GB
+[seed 17] Michalewicz5D: comparison 180/220 elapsed=3298s rss=5.77GB
+[seed 0] Michalewicz5D: comparison 180/220 elapsed=3329s rss=5.77GB
+[seed 5] Michalewicz5D: comparison 180/220 elapsed=3378s rss=3.34GB
+[seed 19] Michalewicz5D: comparison 180/220 elapsed=3447s rss=3.55GB
+[seed 10] Michalewicz5D: comparison 180/220 elapsed=3474s rss=5.77GB
+[seed 1] Michalewicz5D: comparison 170/220 elapsed=3480s rss=5.78GB
+[seed 4] Michalewicz5D: comparison 180/220 elapsed=3495s rss=5.77GB
+[seed 14] Michalewicz5D: comparison 180/220 elapsed=3541s rss=5.77GB
+[seed 16] Michalewicz5D: comparison 180/220 elapsed=3608s rss=5.77GB
+[seed 9] Michalewicz5D: comparison 180/220 elapsed=3638s rss=3.55GB
+[seed 11] Michalewicz5D: comparison 180/220 elapsed=3708s rss=5.77GB
+[seed 12] Michalewicz5D: comparison 190/220 elapsed=3745s rss=3.34GB
+[seed 15] Michalewicz5D: comparison 180/220 elapsed=3752s rss=5.77GB
+[seed 3] Michalewicz5D: comparison 180/220 elapsed=3836s rss=5.77GB
+[seed 18] Michalewicz5D: comparison 180/220 elapsed=3846s rss=5.77GB
+[seed 6] Michalewicz5D: comparison 180/220 elapsed=3918s rss=5.77GB
+[seed 8] Michalewicz5D: comparison 190/220 elapsed=3929s rss=3.34GB
+[seed 17] Michalewicz5D: comparison 190/220 elapsed=3941s rss=3.34GB
+[seed 2] Michalewicz5D: comparison 180/220 elapsed=3951s rss=5.77GB
+[seed 7] Michalewicz5D: comparison 180/220 elapsed=3959s rss=5.77GB
+[seed 0] Michalewicz5D: comparison 190/220 elapsed=3999s rss=3.34GB
+[seed 13] Michalewicz5D: comparison 180/220 elapsed=4020s rss=5.77GB
+[seed 5] Michalewicz5D: comparison 190/220 elapsed=4075s rss=2.32GB
+[seed 4] Michalewicz5D: comparison 190/220 elapsed=4146s rss=3.34GB
+[seed 10] Michalewicz5D: comparison 190/220 elapsed=4175s rss=2.32GB
+[seed 19] Michalewicz5D: comparison 190/220 elapsed=4241s rss=3.34GB
+[seed 14] Michalewicz5D: comparison 190/220 elapsed=4243s rss=2.22GB
+[seed 1] Michalewicz5D: comparison 180/220 elapsed=4258s rss=5.78GB
+[seed 16] Michalewicz5D: comparison 190/220 elapsed=4331s rss=3.34GB
+[seed 11] Michalewicz5D: comparison 190/220 elapsed=4497s rss=3.34GB
+[seed 9] Michalewicz5D: comparison 190/220 elapsed=4518s rss=3.55GB
+[seed 15] Michalewicz5D: comparison 190/220 elapsed=4566s rss=3.34GB
+[seed 12] Michalewicz5D: comparison 200/220 elapsed=4650s rss=8.80GB
+[seed 3] Michalewicz5D: comparison 190/220 elapsed=4684s rss=5.77GB
+[seed 6] Michalewicz5D: comparison 190/220 elapsed=4743s rss=2.32GB
+[seed 18] Michalewicz5D: comparison 190/220 elapsed=4743s rss=3.34GB
+[seed 2] Michalewicz5D: comparison 190/220 elapsed=4823s rss=5.77GB
+[seed 7] Michalewicz5D: comparison 190/220 elapsed=4825s rss=2.32GB
+[seed 17] Michalewicz5D: comparison 200/220 elapsed=4934s rss=8.80GB
+[seed 8] Michalewicz5D: comparison 200/220 elapsed=4965s rss=8.80GB
+[seed 13] Michalewicz5D: comparison 190/220 elapsed=4974s rss=2.32GB
+[seed 0] Michalewicz5D: comparison 200/220 elapsed=5008s rss=8.80GB
+[seed 1] Michalewicz5D: comparison 190/220 elapsed=5086s rss=3.34GB
+[seed 10] Michalewicz5D: comparison 200/220 elapsed=5179s rss=8.80GB
+[seed 4] Michalewicz5D: comparison 200/220 elapsed=5187s rss=8.80GB
+[seed 5] Michalewicz5D: comparison 200/220 elapsed=5256s rss=8.80GB
+[seed 14] Michalewicz5D: comparison 200/220 elapsed=5269s rss=8.80GB
+[seed 19] Michalewicz5D: comparison 200/220 elapsed=5323s rss=8.80GB
+[seed 16] Michalewicz5D: comparison 200/220 elapsed=5402s rss=8.80GB
+[seed 12] Michalewicz5D: comparison 210/220 elapsed=5564s rss=8.80GB
+[seed 11] Michalewicz5D: comparison 200/220 elapsed=5586s rss=8.80GB
+[seed 9] Michalewicz5D: comparison 200/220 elapsed=5643s rss=8.80GB
+[seed 15] Michalewicz5D: comparison 200/220 elapsed=5719s rss=8.80GB
+[seed 17] Michalewicz5D: comparison 210/220 elapsed=5851s rss=5.88GB
+[seed 8] Michalewicz5D: comparison 210/220 elapsed=5889s rss=5.88GB
+[seed 3] Michalewicz5D: comparison 200/220 elapsed=5916s rss=8.80GB
+[seed 6] Michalewicz5D: comparison 200/220 elapsed=5940s rss=8.80GB
+[seed 0] Michalewicz5D: comparison 210/220 elapsed=5954s rss=8.80GB
+[seed 2] Michalewicz5D: comparison 200/220 elapsed=6044s rss=8.80GB
+[seed 18] Michalewicz5D: comparison 200/220 elapsed=6106s rss=8.80GB
+[seed 7] Michalewicz5D: comparison 200/220 elapsed=6168s rss=8.80GB
+[seed 10] Michalewicz5D: comparison 210/220 elapsed=6194s rss=5.88GB
+[seed 4] Michalewicz5D: comparison 210/220 elapsed=6209s rss=5.88GB
+[seed 14] Michalewicz5D: comparison 210/220 elapsed=6263s rss=8.80GB
+[seed 19] Michalewicz5D: comparison 210/220 elapsed=6280s rss=5.88GB
+[seed 1] Michalewicz5D: comparison 200/220 elapsed=6296s rss=8.80GB
+[seed 5] Michalewicz5D: comparison 210/220 elapsed=6355s rss=8.80GB
+[seed 16] Michalewicz5D: comparison 210/220 elapsed=6382s rss=8.80GB
+[seed 13] Michalewicz5D: comparison 200/220 elapsed=6411s rss=8.80GB
+[seed 12] Michalewicz5D: comparison 220/220 elapsed=6726s rss=8.80GB
+  [Michalewicz5D] seed 12 done (1/20)
+[seed 11] Michalewicz5D: comparison 210/220 elapsed=6731s rss=5.88GB
+[seed 9] Michalewicz5D: comparison 210/220 elapsed=6736s rss=8.80GB
+[seed 15] Michalewicz5D: comparison 210/220 elapsed=6819s rss=5.88GB
+[seed 8] Michalewicz5D: comparison 220/220 elapsed=6879s rss=5.88GB
+  [Michalewicz5D] seed 8 done (2/20)
+[seed 17] Michalewicz5D: comparison 220/220 elapsed=6973s rss=5.88GB
+  [Michalewicz5D] seed 17 done (3/20)
+[seed 3] Michalewicz5D: comparison 210/220 elapsed=7037s rss=5.88GB
+[seed 0] Michalewicz5D: comparison 220/220 elapsed=7066s rss=8.80GB
+  [Michalewicz5D] seed 0 done (4/20)
+[seed 6] Michalewicz5D: comparison 210/220 elapsed=7145s rss=5.88GB
+[seed 2] Michalewicz5D: comparison 210/220 elapsed=7229s rss=8.80GB
+[seed 19] Michalewicz5D: comparison 220/220 elapsed=7316s rss=5.88GB
+  [Michalewicz5D] seed 19 done (5/20)
+[seed 18] Michalewicz5D: comparison 210/220 elapsed=7343s rss=8.80GB
+[seed 4] Michalewicz5D: comparison 220/220 elapsed=7351s rss=5.88GB
+  [Michalewicz5D] seed 4 done (6/20)
+[seed 10] Michalewicz5D: comparison 220/220 elapsed=7352s rss=5.88GB
+  [Michalewicz5D] seed 10 done (7/20)
+[seed 7] Michalewicz5D: comparison 210/220 elapsed=7402s rss=8.80GB
+[seed 14] Michalewicz5D: comparison 220/220 elapsed=7453s rss=8.80GB
+  [Michalewicz5D] seed 14 done (8/20)
+[seed 16] Michalewicz5D: comparison 220/220 elapsed=7489s rss=8.80GB
+  [Michalewicz5D] seed 16 done (9/20)
+[seed 1] Michalewicz5D: comparison 210/220 elapsed=7502s rss=8.80GB
+[seed 5] Michalewicz5D: comparison 220/220 elapsed=7590s rss=8.80GB
+  [Michalewicz5D] seed 5 done (10/20)
+[seed 13] Michalewicz5D: comparison 210/220 elapsed=7833s rss=8.80GB
+[seed 9] Michalewicz5D: comparison 220/220 elapsed=8007s rss=8.80GB
+  [Michalewicz5D] seed 9 done (11/20)
+[seed 11] Michalewicz5D: comparison 220/220 elapsed=8024s rss=5.88GB
+  [Michalewicz5D] seed 11 done (12/20)
+[seed 15] Michalewicz5D: comparison 220/220 elapsed=8094s rss=5.88GB
+  [Michalewicz5D] seed 15 done (13/20)
+[seed 3] Michalewicz5D: comparison 220/220 elapsed=8358s rss=5.88GB
+  [Michalewicz5D] seed 3 done (14/20)
+[seed 6] Michalewicz5D: comparison 220/220 elapsed=8464s rss=5.88GB
+  [Michalewicz5D] seed 6 done (15/20)
+[seed 2] Michalewicz5D: comparison 220/220 elapsed=8610s rss=8.80GB
+  [Michalewicz5D] seed 2 done (16/20)
+[seed 18] Michalewicz5D: comparison 220/220 elapsed=8804s rss=8.80GB
+  [Michalewicz5D] seed 18 done (17/20)
+[seed 1] Michalewicz5D: comparison 220/220 elapsed=8822s rss=8.80GB
+  [Michalewicz5D] seed 1 done (18/20)
+[seed 7] Michalewicz5D: comparison 220/220 elapsed=8918s rss=8.80GB
+  [Michalewicz5D] seed 7 done (19/20)
+[seed 13] Michalewicz5D: comparison 220/220 elapsed=9547s rss=8.80GB
+  [Michalewicz5D] seed 13 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_lik=probit_Michalewicz5D_noise=0.0.csv

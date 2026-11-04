@@ -1,0 +1,554 @@
+
+Started 2026-10-27T13:11:10.865872+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Levy2D --likelihood probit --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Levy2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 6] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Levy2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 15] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Levy2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 0] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Levy2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 4] Levy2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 15] Levy2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 3] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] Levy2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 6] Levy2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 1] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 13] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 15] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 5] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 16] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 14] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 8] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 3] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 7] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 12] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 10] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 9] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 17] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 11] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 0] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 2] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 18] Levy2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 6] Levy2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 1] Levy2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 4] Levy2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 16] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 8] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 9] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 13] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 12] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 11] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 17] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 0] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 7] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 15] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 3] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 10] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 5] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 2] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 14] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 18] Levy2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 19] Levy2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 6] Levy2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 1] Levy2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 11] Levy2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 17] Levy2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 7] Levy2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 3] Levy2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 12] Levy2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 9] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 5] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 13] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 16] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 0] Levy2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 18] Levy2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 15] Levy2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 8] Levy2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 2] Levy2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 10] Levy2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 4] Levy2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 14] Levy2D: comparison 50/220 elapsed=85s rss=0.32GB
+[seed 19] Levy2D: comparison 50/220 elapsed=88s rss=0.32GB
+[seed 6] Levy2D: comparison 60/220 elapsed=131s rss=0.45GB
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:13:28 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 12] Levy2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 1] Levy2D: comparison 60/220 elapsed=141s rss=0.53GB
+[seed 13] Levy2D: comparison 60/220 elapsed=143s rss=0.45GB
+[seed 2] Levy2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 16] Levy2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 15] Levy2D: comparison 60/220 elapsed=147s rss=0.45GB
+[seed 18] Levy2D: comparison 60/220 elapsed=147s rss=0.45GB
+[seed 17] Levy2D: comparison 60/220 elapsed=147s rss=0.53GB
+[seed 0] Levy2D: comparison 60/220 elapsed=147s rss=0.45GB
+[seed 10] Levy2D: comparison 60/220 elapsed=149s rss=0.45GB
+[seed 8] Levy2D: comparison 60/220 elapsed=149s rss=0.53GB
+[seed 11] Levy2D: comparison 60/220 elapsed=150s rss=0.45GB
+[seed 3] Levy2D: comparison 60/220 elapsed=151s rss=0.53GB
+[seed 5] Levy2D: comparison 60/220 elapsed=151s rss=0.45GB
+[seed 7] Levy2D: comparison 60/220 elapsed=153s rss=0.53GB
+[seed 14] Levy2D: comparison 60/220 elapsed=154s rss=0.45GB
+[seed 9] Levy2D: comparison 60/220 elapsed=154s rss=0.45GB
+[seed 19] Levy2D: comparison 60/220 elapsed=158s rss=0.53GB
+[seed 4] Levy2D: comparison 60/220 elapsed=167s rss=0.45GB
+[seed 6] Levy2D: comparison 70/220 elapsed=223s rss=0.45GB
+[seed 12] Levy2D: comparison 70/220 elapsed=230s rss=0.45GB
+[seed 1] Levy2D: comparison 70/220 elapsed=232s rss=0.53GB
+[seed 13] Levy2D: comparison 70/220 elapsed=233s rss=0.45GB
+[seed 16] Levy2D: comparison 70/220 elapsed=240s rss=0.45GB
+[seed 0] Levy2D: comparison 70/220 elapsed=242s rss=0.45GB
+[seed 15] Levy2D: comparison 70/220 elapsed=242s rss=0.45GB
+[seed 11] Levy2D: comparison 70/220 elapsed=243s rss=0.45GB
+[seed 2] Levy2D: comparison 70/220 elapsed=243s rss=0.45GB
+[seed 8] Levy2D: comparison 70/220 elapsed=244s rss=0.53GB
+[seed 10] Levy2D: comparison 70/220 elapsed=244s rss=0.45GB
+[seed 18] Levy2D: comparison 70/220 elapsed=245s rss=0.45GB
+[seed 17] Levy2D: comparison 70/220 elapsed=248s rss=0.45GB
+[seed 7] Levy2D: comparison 70/220 elapsed=250s rss=0.53GB
+[seed 14] Levy2D: comparison 70/220 elapsed=250s rss=0.45GB
+[seed 19] Levy2D: comparison 70/220 elapsed=250s rss=0.53GB
+[seed 9] Levy2D: comparison 70/220 elapsed=251s rss=0.45GB
+[seed 3] Levy2D: comparison 70/220 elapsed=252s rss=0.53GB
+[seed 5] Levy2D: comparison 70/220 elapsed=261s rss=0.45GB
+[seed 4] Levy2D: comparison 70/220 elapsed=277s rss=0.45GB
+CasADi - 2026-10-27 14:15:52 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 153, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Levy2D: comparison 80/220 elapsed=350s rss=0.45GB
+[seed 1] Levy2D: comparison 80/220 elapsed=362s rss=0.53GB
+[seed 13] Levy2D: comparison 80/220 elapsed=364s rss=0.45GB
+[seed 12] Levy2D: comparison 80/220 elapsed=367s rss=0.45GB
+[seed 2] Levy2D: comparison 80/220 elapsed=371s rss=0.45GB
+[seed 15] Levy2D: comparison 80/220 elapsed=372s rss=0.45GB
+[seed 0] Levy2D: comparison 80/220 elapsed=376s rss=0.45GB
+[seed 16] Levy2D: comparison 80/220 elapsed=377s rss=0.45GB
+[seed 10] Levy2D: comparison 80/220 elapsed=377s rss=0.45GB
+[seed 11] Levy2D: comparison 80/220 elapsed=378s rss=0.45GB
+[seed 18] Levy2D: comparison 80/220 elapsed=384s rss=0.45GB
+[seed 7] Levy2D: comparison 80/220 elapsed=387s rss=0.53GB
+[seed 14] Levy2D: comparison 80/220 elapsed=389s rss=0.45GB
+[seed 17] Levy2D: comparison 80/220 elapsed=392s rss=0.45GB
+[seed 19] Levy2D: comparison 80/220 elapsed=393s rss=0.53GB
+[seed 8] Levy2D: comparison 80/220 elapsed=393s rss=0.53GB
+[seed 9] Levy2D: comparison 80/220 elapsed=399s rss=0.45GB
+[seed 3] Levy2D: comparison 80/220 elapsed=407s rss=0.53GB
+[seed 5] Levy2D: comparison 80/220 elapsed=408s rss=0.45GB
+[seed 4] Levy2D: comparison 80/220 elapsed=418s rss=0.45GB
+[seed 6] Levy2D: comparison 90/220 elapsed=542s rss=1.00GB
+[seed 2] Levy2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 15] Levy2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 12] Levy2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 13] Levy2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 1] Levy2D: comparison 90/220 elapsed=571s rss=1.00GB
+[seed 0] Levy2D: comparison 90/220 elapsed=574s rss=1.00GB
+[seed 11] Levy2D: comparison 90/220 elapsed=575s rss=1.00GB
+[seed 10] Levy2D: comparison 90/220 elapsed=576s rss=1.00GB
+[seed 16] Levy2D: comparison 90/220 elapsed=578s rss=1.00GB
+[seed 18] Levy2D: comparison 90/220 elapsed=590s rss=1.00GB
+[seed 19] Levy2D: comparison 90/220 elapsed=591s rss=1.00GB
+[seed 14] Levy2D: comparison 90/220 elapsed=593s rss=1.00GB
+[seed 8] Levy2D: comparison 90/220 elapsed=593s rss=1.00GB
+[seed 9] Levy2D: comparison 90/220 elapsed=602s rss=1.00GB
+[seed 3] Levy2D: comparison 90/220 elapsed=604s rss=1.00GB
+[seed 7] Levy2D: comparison 90/220 elapsed=604s rss=1.00GB
+[seed 17] Levy2D: comparison 90/220 elapsed=621s rss=1.00GB
+[seed 4] Levy2D: comparison 90/220 elapsed=622s rss=1.00GB
+[seed 5] Levy2D: comparison 90/220 elapsed=624s rss=1.00GB
+[seed 6] Levy2D: comparison 100/220 elapsed=784s rss=1.00GB
+[seed 13] Levy2D: comparison 100/220 elapsed=808s rss=1.00GB
+[seed 2] Levy2D: comparison 100/220 elapsed=814s rss=1.00GB
+[seed 15] Levy2D: comparison 100/220 elapsed=818s rss=1.00GB
+[seed 10] Levy2D: comparison 100/220 elapsed=819s rss=1.00GB
+[seed 12] Levy2D: comparison 100/220 elapsed=821s rss=1.00GB
+[seed 16] Levy2D: comparison 100/220 elapsed=824s rss=1.00GB
+[seed 11] Levy2D: comparison 100/220 elapsed=824s rss=1.00GB
+[seed 1] Levy2D: comparison 100/220 elapsed=825s rss=1.00GB
+[seed 0] Levy2D: comparison 100/220 elapsed=828s rss=1.00GB
+[seed 19] Levy2D: comparison 100/220 elapsed=830s rss=1.00GB
+[seed 8] Levy2D: comparison 100/220 elapsed=838s rss=1.00GB
+[seed 3] Levy2D: comparison 100/220 elapsed=839s rss=1.00GB
+[seed 18] Levy2D: comparison 100/220 elapsed=841s rss=1.00GB
+[seed 14] Levy2D: comparison 100/220 elapsed=842s rss=1.00GB
+[seed 9] Levy2D: comparison 100/220 elapsed=846s rss=1.00GB
+[seed 7] Levy2D: comparison 100/220 elapsed=858s rss=1.00GB
+[seed 4] Levy2D: comparison 100/220 elapsed=864s rss=1.00GB
+[seed 5] Levy2D: comparison 100/220 elapsed=875s rss=1.00GB
+[seed 17] Levy2D: comparison 100/220 elapsed=883s rss=1.00GB
+[seed 6] Levy2D: comparison 110/220 elapsed=1110s rss=1.00GB
+[seed 2] Levy2D: comparison 110/220 elapsed=1118s rss=1.00GB
+[seed 13] Levy2D: comparison 110/220 elapsed=1120s rss=1.00GB
+[seed 10] Levy2D: comparison 110/220 elapsed=1124s rss=1.00GB
+[seed 15] Levy2D: comparison 110/220 elapsed=1130s rss=1.00GB
+[seed 0] Levy2D: comparison 110/220 elapsed=1133s rss=1.00GB
+[seed 1] Levy2D: comparison 110/220 elapsed=1134s rss=1.00GB
+[seed 11] Levy2D: comparison 110/220 elapsed=1135s rss=1.00GB
+[seed 3] Levy2D: comparison 110/220 elapsed=1137s rss=1.00GB
+[seed 12] Levy2D: comparison 110/220 elapsed=1139s rss=1.00GB
+[seed 16] Levy2D: comparison 110/220 elapsed=1139s rss=1.00GB
+[seed 8] Levy2D: comparison 110/220 elapsed=1141s rss=1.00GB
+[seed 19] Levy2D: comparison 110/220 elapsed=1142s rss=1.00GB
+[seed 14] Levy2D: comparison 110/220 elapsed=1154s rss=1.00GB
+[seed 9] Levy2D: comparison 110/220 elapsed=1154s rss=1.00GB
+[seed 18] Levy2D: comparison 110/220 elapsed=1158s rss=1.00GB
+[seed 7] Levy2D: comparison 110/220 elapsed=1162s rss=1.00GB
+[seed 4] Levy2D: comparison 110/220 elapsed=1173s rss=1.00GB
+[seed 17] Levy2D: comparison 110/220 elapsed=1187s rss=1.00GB
+[seed 5] Levy2D: comparison 110/220 elapsed=1188s rss=1.00GB
+CasADi - 2026-10-27 14:31:12 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 231, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:31:12 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 231, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:31:12 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 231, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:33:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 235, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:34:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Levy2D: comparison 120/220 elapsed=1537s rss=1.91GB
+[seed 13] Levy2D: comparison 120/220 elapsed=1552s rss=1.91GB
+[seed 2] Levy2D: comparison 120/220 elapsed=1556s rss=1.91GB
+[seed 3] Levy2D: comparison 120/220 elapsed=1560s rss=1.91GB
+[seed 0] Levy2D: comparison 120/220 elapsed=1561s rss=1.91GB
+[seed 16] Levy2D: comparison 120/220 elapsed=1562s rss=1.91GB
+[seed 10] Levy2D: comparison 120/220 elapsed=1563s rss=1.91GB
+[seed 1] Levy2D: comparison 120/220 elapsed=1569s rss=1.91GB
+[seed 15] Levy2D: comparison 120/220 elapsed=1570s rss=1.91GB
+[seed 8] Levy2D: comparison 120/220 elapsed=1571s rss=1.91GB
+[seed 11] Levy2D: comparison 120/220 elapsed=1574s rss=1.91GB
+[seed 9] Levy2D: comparison 120/220 elapsed=1578s rss=1.91GB
+[seed 12] Levy2D: comparison 120/220 elapsed=1578s rss=1.91GB
+[seed 19] Levy2D: comparison 120/220 elapsed=1581s rss=1.91GB
+[seed 14] Levy2D: comparison 120/220 elapsed=1584s rss=1.91GB
+[seed 7] Levy2D: comparison 120/220 elapsed=1587s rss=1.91GB
+[seed 18] Levy2D: comparison 120/220 elapsed=1587s rss=1.91GB
+[seed 4] Levy2D: comparison 120/220 elapsed=1607s rss=1.91GB
+[seed 5] Levy2D: comparison 120/220 elapsed=1612s rss=1.91GB
+[seed 17] Levy2D: comparison 120/220 elapsed=1616s rss=1.91GB
+CasADi - 2026-10-27 14:39:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 253, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:39:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 253, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 14:42:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Levy2D: comparison 130/220 elapsed=2026s rss=1.91GB
+[seed 2] Levy2D: comparison 130/220 elapsed=2035s rss=1.91GB
+[seed 10] Levy2D: comparison 130/220 elapsed=2041s rss=1.91GB
+[seed 0] Levy2D: comparison 130/220 elapsed=2047s rss=1.91GB
+[seed 13] Levy2D: comparison 130/220 elapsed=2048s rss=1.91GB
+[seed 3] Levy2D: comparison 130/220 elapsed=2055s rss=1.91GB
+[seed 16] Levy2D: comparison 130/220 elapsed=2058s rss=1.91GB
+[seed 1] Levy2D: comparison 130/220 elapsed=2059s rss=1.91GB
+[seed 8] Levy2D: comparison 130/220 elapsed=2061s rss=1.91GB
+[seed 15] Levy2D: comparison 130/220 elapsed=2063s rss=1.91GB
+[seed 18] Levy2D: comparison 130/220 elapsed=2075s rss=1.91GB
+[seed 12] Levy2D: comparison 130/220 elapsed=2075s rss=1.91GB
+[seed 14] Levy2D: comparison 130/220 elapsed=2076s rss=1.91GB
+[seed 11] Levy2D: comparison 130/220 elapsed=2080s rss=1.91GB
+[seed 19] Levy2D: comparison 130/220 elapsed=2082s rss=1.91GB
+[seed 9] Levy2D: comparison 130/220 elapsed=2083s rss=1.91GB
+[seed 7] Levy2D: comparison 130/220 elapsed=2092s rss=1.91GB
+[seed 5] Levy2D: comparison 130/220 elapsed=2099s rss=1.91GB
+[seed 4] Levy2D: comparison 130/220 elapsed=2099s rss=1.91GB
+[seed 17] Levy2D: comparison 130/220 elapsed=2106s rss=1.91GB
+CasADi - 2026-10-27 14:54:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 287, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Levy2D: comparison 140/220 elapsed=2699s rss=3.36GB
+[seed 10] Levy2D: comparison 140/220 elapsed=2715s rss=3.36GB
+[seed 13] Levy2D: comparison 140/220 elapsed=2720s rss=3.36GB
+[seed 2] Levy2D: comparison 140/220 elapsed=2723s rss=3.36GB
+[seed 3] Levy2D: comparison 140/220 elapsed=2735s rss=3.36GB
+[seed 16] Levy2D: comparison 140/220 elapsed=2736s rss=3.36GB
+[seed 15] Levy2D: comparison 140/220 elapsed=2740s rss=3.36GB
+[seed 8] Levy2D: comparison 140/220 elapsed=2741s rss=3.36GB
+[seed 1] Levy2D: comparison 140/220 elapsed=2744s rss=3.36GB
+[seed 12] Levy2D: comparison 140/220 elapsed=2746s rss=3.36GB
+[seed 0] Levy2D: comparison 140/220 elapsed=2747s rss=3.36GB
+[seed 14] Levy2D: comparison 140/220 elapsed=2750s rss=3.36GB
+[seed 4] Levy2D: comparison 140/220 elapsed=2757s rss=3.36GB
+[seed 9] Levy2D: comparison 140/220 elapsed=2766s rss=3.36GB
+[seed 5] Levy2D: comparison 140/220 elapsed=2768s rss=3.36GB
+[seed 7] Levy2D: comparison 140/220 elapsed=2773s rss=3.36GB
+[seed 11] Levy2D: comparison 140/220 elapsed=2775s rss=3.36GB
+[seed 19] Levy2D: comparison 140/220 elapsed=2779s rss=3.36GB
+[seed 18] Levy2D: comparison 140/220 elapsed=2781s rss=3.36GB
+[seed 17] Levy2D: comparison 140/220 elapsed=2794s rss=3.36GB
+CasADi - 2026-10-27 14:59:50 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 293, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Levy2D: comparison 150/220 elapsed=3426s rss=3.36GB
+[seed 3] Levy2D: comparison 150/220 elapsed=3447s rss=3.36GB
+[seed 16] Levy2D: comparison 150/220 elapsed=3454s rss=3.36GB
+[seed 10] Levy2D: comparison 150/220 elapsed=3455s rss=3.36GB
+[seed 1] Levy2D: comparison 150/220 elapsed=3461s rss=3.36GB
+[seed 2] Levy2D: comparison 150/220 elapsed=3461s rss=2.27GB
+[seed 13] Levy2D: comparison 150/220 elapsed=3471s rss=2.27GB
+[seed 8] Levy2D: comparison 150/220 elapsed=3477s rss=3.36GB
+[seed 15] Levy2D: comparison 150/220 elapsed=3479s rss=3.36GB
+[seed 12] Levy2D: comparison 150/220 elapsed=3481s rss=2.27GB
+[seed 14] Levy2D: comparison 150/220 elapsed=3487s rss=3.36GB
+[seed 0] Levy2D: comparison 150/220 elapsed=3489s rss=2.27GB
+[seed 4] Levy2D: comparison 150/220 elapsed=3489s rss=2.27GB
+[seed 9] Levy2D: comparison 150/220 elapsed=3503s rss=3.36GB
+[seed 5] Levy2D: comparison 150/220 elapsed=3507s rss=3.36GB
+[seed 17] Levy2D: comparison 150/220 elapsed=3514s rss=3.36GB
+[seed 7] Levy2D: comparison 150/220 elapsed=3518s rss=3.36GB
+[seed 11] Levy2D: comparison 150/220 elapsed=3518s rss=2.27GB
+[seed 18] Levy2D: comparison 150/220 elapsed=3519s rss=2.27GB
+[seed 19] Levy2D: comparison 150/220 elapsed=3521s rss=3.36GB
+[seed 6] Levy2D: comparison 160/220 elapsed=4283s rss=3.36GB
+[seed 3] Levy2D: comparison 160/220 elapsed=4311s rss=3.36GB
+[seed 10] Levy2D: comparison 160/220 elapsed=4316s rss=2.27GB
+[seed 16] Levy2D: comparison 160/220 elapsed=4328s rss=3.36GB
+[seed 1] Levy2D: comparison 160/220 elapsed=4328s rss=3.36GB
+[seed 2] Levy2D: comparison 160/220 elapsed=4332s rss=2.27GB
+[seed 0] Levy2D: comparison 160/220 elapsed=4332s rss=2.27GB
+[seed 13] Levy2D: comparison 160/220 elapsed=4333s rss=2.27GB
+[seed 12] Levy2D: comparison 160/220 elapsed=4344s rss=2.27GB
+[seed 8] Levy2D: comparison 160/220 elapsed=4348s rss=3.36GB
+[seed 15] Levy2D: comparison 160/220 elapsed=4350s rss=3.36GB
+[seed 4] Levy2D: comparison 160/220 elapsed=4355s rss=2.27GB
+[seed 14] Levy2D: comparison 160/220 elapsed=4356s rss=3.36GB
+[seed 9] Levy2D: comparison 160/220 elapsed=4372s rss=3.36GB
+[seed 5] Levy2D: comparison 160/220 elapsed=4378s rss=3.36GB
+[seed 19] Levy2D: comparison 160/220 elapsed=4380s rss=3.36GB
+[seed 7] Levy2D: comparison 160/220 elapsed=4385s rss=3.36GB
+[seed 11] Levy2D: comparison 160/220 elapsed=4388s rss=2.27GB
+[seed 18] Levy2D: comparison 160/220 elapsed=4402s rss=2.27GB
+[seed 17] Levy2D: comparison 160/220 elapsed=4407s rss=3.36GB
+[seed 2] Levy2D: comparison 170/220 elapsed=5457s rss=5.49GB
+[seed 0] Levy2D: comparison 170/220 elapsed=5458s rss=5.49GB
+[seed 10] Levy2D: comparison 170/220 elapsed=5462s rss=5.49GB
+[seed 1] Levy2D: comparison 170/220 elapsed=5462s rss=5.49GB
+[seed 12] Levy2D: comparison 170/220 elapsed=5489s rss=5.49GB
+[seed 3] Levy2D: comparison 170/220 elapsed=5490s rss=3.35GB
+[seed 14] Levy2D: comparison 170/220 elapsed=5497s rss=3.35GB
+[seed 13] Levy2D: comparison 170/220 elapsed=5498s rss=5.49GB
+[seed 5] Levy2D: comparison 170/220 elapsed=5501s rss=5.49GB
+[seed 6] Levy2D: comparison 170/220 elapsed=5504s rss=5.49GB
+[seed 9] Levy2D: comparison 170/220 elapsed=5505s rss=5.49GB
+[seed 16] Levy2D: comparison 170/220 elapsed=5511s rss=5.49GB
+[seed 4] Levy2D: comparison 170/220 elapsed=5521s rss=3.27GB
+[seed 8] Levy2D: comparison 170/220 elapsed=5530s rss=3.35GB
+[seed 15] Levy2D: comparison 170/220 elapsed=5530s rss=5.49GB
+[seed 19] Levy2D: comparison 170/220 elapsed=5532s rss=3.35GB
+[seed 7] Levy2D: comparison 170/220 elapsed=5535s rss=5.49GB
+[seed 11] Levy2D: comparison 170/220 elapsed=5561s rss=3.27GB
+[seed 18] Levy2D: comparison 170/220 elapsed=5568s rss=5.49GB
+[seed 17] Levy2D: comparison 170/220 elapsed=5595s rss=3.35GB
+CasADi - 2026-10-27 15:59:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 365, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 15:59:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 365, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 15:59:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 365, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 1] Levy2D: comparison 180/220 elapsed=6634s rss=5.49GB
+[seed 10] Levy2D: comparison 180/220 elapsed=6638s rss=5.49GB
+[seed 0] Levy2D: comparison 180/220 elapsed=6665s rss=5.49GB
+[seed 2] Levy2D: comparison 180/220 elapsed=6671s rss=5.49GB
+[seed 3] Levy2D: comparison 180/220 elapsed=6676s rss=3.35GB
+[seed 14] Levy2D: comparison 180/220 elapsed=6685s rss=3.35GB
+[seed 12] Levy2D: comparison 180/220 elapsed=6685s rss=5.49GB
+[seed 5] Levy2D: comparison 180/220 elapsed=6691s rss=5.49GB
+[seed 4] Levy2D: comparison 180/220 elapsed=6700s rss=3.27GB
+[seed 15] Levy2D: comparison 180/220 elapsed=6711s rss=3.35GB
+[seed 16] Levy2D: comparison 180/220 elapsed=6715s rss=5.49GB
+[seed 9] Levy2D: comparison 180/220 elapsed=6721s rss=5.49GB
+[seed 8] Levy2D: comparison 180/220 elapsed=6727s rss=3.35GB
+[seed 13] Levy2D: comparison 180/220 elapsed=6744s rss=5.49GB
+[seed 6] Levy2D: comparison 180/220 elapsed=6746s rss=5.49GB
+[seed 7] Levy2D: comparison 180/220 elapsed=6759s rss=3.35GB
+[seed 11] Levy2D: comparison 180/220 elapsed=6786s rss=3.27GB
+[seed 19] Levy2D: comparison 180/220 elapsed=6787s rss=3.35GB
+[seed 17] Levy2D: comparison 180/220 elapsed=6796s rss=3.35GB
+[seed 18] Levy2D: comparison 180/220 elapsed=6804s rss=5.49GB
+[seed 1] Levy2D: comparison 190/220 elapsed=7948s rss=5.49GB
+[seed 10] Levy2D: comparison 190/220 elapsed=7972s rss=5.49GB
+[seed 3] Levy2D: comparison 190/220 elapsed=8000s rss=3.27GB
+[seed 12] Levy2D: comparison 190/220 elapsed=8002s rss=5.49GB
+[seed 0] Levy2D: comparison 190/220 elapsed=8013s rss=2.26GB
+[seed 2] Levy2D: comparison 190/220 elapsed=8013s rss=2.12GB
+[seed 14] Levy2D: comparison 190/220 elapsed=8017s rss=2.26GB
+[seed 8] Levy2D: comparison 190/220 elapsed=8038s rss=2.27GB
+[seed 4] Levy2D: comparison 190/220 elapsed=8043s rss=2.27GB
+[seed 5] Levy2D: comparison 190/220 elapsed=8044s rss=1.90GB
+[seed 15] Levy2D: comparison 190/220 elapsed=8055s rss=2.27GB
+[seed 16] Levy2D: comparison 190/220 elapsed=8062s rss=5.49GB
+[seed 9] Levy2D: comparison 190/220 elapsed=8065s rss=3.27GB
+[seed 6] Levy2D: comparison 190/220 elapsed=8098s rss=5.49GB
+[seed 13] Levy2D: comparison 190/220 elapsed=8123s rss=2.12GB
+[seed 7] Levy2D: comparison 190/220 elapsed=8124s rss=2.22GB
+[seed 17] Levy2D: comparison 190/220 elapsed=8130s rss=3.35GB
+[seed 19] Levy2D: comparison 190/220 elapsed=8135s rss=2.26GB
+[seed 11] Levy2D: comparison 190/220 elapsed=8146s rss=2.21GB
+[seed 18] Levy2D: comparison 190/220 elapsed=8155s rss=3.27GB
+CasADi - 2026-10-27 16:31:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:32 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:31:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 393, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:36:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:36:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:09 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:09 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:11 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 16:48:11 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 1] Levy2D: comparison 200/220 elapsed=9639s rss=8.42GB
+[seed 12] Levy2D: comparison 200/220 elapsed=9683s rss=5.78GB
+[seed 10] Levy2D: comparison 200/220 elapsed=9711s rss=8.41GB
+[seed 15] Levy2D: comparison 200/220 elapsed=9752s rss=8.41GB
+[seed 14] Levy2D: comparison 200/220 elapsed=9767s rss=8.42GB
+[seed 3] Levy2D: comparison 200/220 elapsed=9768s rss=8.42GB
+[seed 8] Levy2D: comparison 200/220 elapsed=9769s rss=8.41GB
+[seed 4] Levy2D: comparison 200/220 elapsed=9782s rss=8.41GB
+[seed 2] Levy2D: comparison 200/220 elapsed=9788s rss=5.78GB
+[seed 5] Levy2D: comparison 200/220 elapsed=9799s rss=8.41GB
+[seed 0] Levy2D: comparison 200/220 elapsed=9803s rss=5.78GB
+[seed 16] Levy2D: comparison 200/220 elapsed=9846s rss=8.41GB
+[seed 9] Levy2D: comparison 200/220 elapsed=9854s rss=8.41GB
+[seed 17] Levy2D: comparison 200/220 elapsed=9868s rss=8.41GB
+[seed 7] Levy2D: comparison 200/220 elapsed=9892s rss=5.78GB
+[seed 6] Levy2D: comparison 200/220 elapsed=9911s rss=8.42GB
+[seed 19] Levy2D: comparison 200/220 elapsed=9943s rss=8.42GB
+[seed 13] Levy2D: comparison 200/220 elapsed=9947s rss=8.42GB
+[seed 18] Levy2D: comparison 200/220 elapsed=9950s rss=5.78GB
+[seed 11] Levy2D: comparison 200/220 elapsed=9951s rss=5.78GB
+[seed 1] Levy2D: comparison 210/220 elapsed=11452s rss=8.42GB
+[seed 12] Levy2D: comparison 210/220 elapsed=11461s rss=5.78GB
+[seed 10] Levy2D: comparison 210/220 elapsed=11500s rss=8.41GB
+[seed 15] Levy2D: comparison 210/220 elapsed=11535s rss=5.78GB
+[seed 3] Levy2D: comparison 210/220 elapsed=11561s rss=8.42GB
+[seed 8] Levy2D: comparison 210/220 elapsed=11570s rss=5.78GB
+[seed 4] Levy2D: comparison 210/220 elapsed=11573s rss=8.41GB
+[seed 14] Levy2D: comparison 210/220 elapsed=11582s rss=8.42GB
+[seed 0] Levy2D: comparison 210/220 elapsed=11614s rss=5.78GB
+[seed 2] Levy2D: comparison 210/220 elapsed=11620s rss=5.78GB
+[seed 5] Levy2D: comparison 210/220 elapsed=11629s rss=5.78GB
+[seed 17] Levy2D: comparison 210/220 elapsed=11649s rss=5.78GB
+[seed 16] Levy2D: comparison 210/220 elapsed=11671s rss=8.41GB
+[seed 7] Levy2D: comparison 210/220 elapsed=11683s rss=5.78GB
+[seed 9] Levy2D: comparison 210/220 elapsed=11708s rss=5.78GB
+[seed 6] Levy2D: comparison 210/220 elapsed=11708s rss=8.42GB
+[seed 13] Levy2D: comparison 210/220 elapsed=11755s rss=8.42GB
+[seed 11] Levy2D: comparison 210/220 elapsed=11756s rss=5.78GB
+[seed 19] Levy2D: comparison 210/220 elapsed=11757s rss=8.42GB
+[seed 18] Levy2D: comparison 210/220 elapsed=11760s rss=5.78GB
+[seed 12] Levy2D: comparison 220/220 elapsed=13513s rss=5.78GB
+  [Levy2D] seed 12 done (1/20)
+[seed 1] Levy2D: comparison 220/220 elapsed=13537s rss=8.42GB
+  [Levy2D] seed 1 done (2/20)
+[seed 10] Levy2D: comparison 220/220 elapsed=13566s rss=8.41GB
+  [Levy2D] seed 10 done (3/20)
+[seed 15] Levy2D: comparison 220/220 elapsed=13587s rss=5.78GB
+  [Levy2D] seed 15 done (4/20)
+[seed 3] Levy2D: comparison 220/220 elapsed=13609s rss=8.42GB
+  [Levy2D] seed 3 done (5/20)
+[seed 14] Levy2D: comparison 220/220 elapsed=13628s rss=8.42GB
+  [Levy2D] seed 14 done (6/20)
+[seed 8] Levy2D: comparison 220/220 elapsed=13630s rss=5.78GB
+  [Levy2D] seed 8 done (7/20)
+[seed 4] Levy2D: comparison 220/220 elapsed=13654s rss=8.41GB
+  [Levy2D] seed 4 done (8/20)
+[seed 0] Levy2D: comparison 220/220 elapsed=13705s rss=5.78GB
+  [Levy2D] seed 0 done (9/20)
+[seed 5] Levy2D: comparison 220/220 elapsed=13712s rss=5.78GB
+  [Levy2D] seed 5 done (10/20)
+[seed 17] Levy2D: comparison 220/220 elapsed=13718s rss=5.78GB
+  [Levy2D] seed 17 done (11/20)
+[seed 2] Levy2D: comparison 220/220 elapsed=13719s rss=5.78GB
+  [Levy2D] seed 2 done (12/20)
+[seed 16] Levy2D: comparison 220/220 elapsed=13754s rss=8.41GB
+  [Levy2D] seed 16 done (13/20)
+[seed 7] Levy2D: comparison 220/220 elapsed=13758s rss=5.78GB
+  [Levy2D] seed 7 done (14/20)
+[seed 6] Levy2D: comparison 220/220 elapsed=13784s rss=8.42GB
+  [Levy2D] seed 6 done (15/20)
+[seed 9] Levy2D: comparison 220/220 elapsed=13812s rss=5.78GB
+  [Levy2D] seed 9 done (16/20)
+[seed 13] Levy2D: comparison 220/220 elapsed=13830s rss=5.78GB
+  [Levy2D] seed 13 done (17/20)
+[seed 19] Levy2D: comparison 220/220 elapsed=13854s rss=8.42GB
+  [Levy2D] seed 19 done (18/20)
+[seed 18] Levy2D: comparison 220/220 elapsed=13868s rss=5.78GB
+  [Levy2D] seed 18 done (19/20)
+[seed 11] Levy2D: comparison 220/220 elapsed=13882s rss=5.78GB
+  [Levy2D] seed 11 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_lik=probit_Levy2D_noise=0.0.csv

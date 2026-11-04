@@ -1,0 +1,505 @@
+
+Started 2026-10-29T03:30:41.827681+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Levy2D --noise-ratio 1.0 --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Levy2D (noise=7.42, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 6] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Levy2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 4] Levy2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 7] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Levy2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Levy2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 4] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Levy2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Levy2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 6] Levy2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 4] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 15] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 12] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 2] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 8] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 5] Levy2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 11] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 10] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 16] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 13] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 7] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 18] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 14] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 1] Levy2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] Levy2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 9] Levy2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 3] Levy2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 0] Levy2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 17] Levy2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 6] Levy2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 8] Levy2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 12] Levy2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 4] Levy2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 15] Levy2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 5] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 16] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 7] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 10] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 13] Levy2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 2] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 11] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 18] Levy2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 19] Levy2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 1] Levy2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 14] Levy2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 9] Levy2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 0] Levy2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 17] Levy2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 3] Levy2D: comparison 40/220 elapsed=46s rss=0.32GB
+[seed 6] Levy2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 16] Levy2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 8] Levy2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 7] Levy2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 12] Levy2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 4] Levy2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 5] Levy2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 13] Levy2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 15] Levy2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 10] Levy2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 11] Levy2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 18] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 2] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 19] Levy2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 1] Levy2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 17] Levy2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 9] Levy2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 3] Levy2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 14] Levy2D: comparison 50/220 elapsed=85s rss=0.32GB
+[seed 0] Levy2D: comparison 50/220 elapsed=86s rss=0.32GB
+[seed 12] Levy2D: comparison 60/220 elapsed=130s rss=0.53GB
+[seed 8] Levy2D: comparison 60/220 elapsed=135s rss=0.45GB
+[seed 4] Levy2D: comparison 60/220 elapsed=139s rss=0.53GB
+[seed 6] Levy2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 2] Levy2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 16] Levy2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 13] Levy2D: comparison 60/220 elapsed=142s rss=0.45GB
+[seed 5] Levy2D: comparison 60/220 elapsed=143s rss=0.45GB
+[seed 17] Levy2D: comparison 60/220 elapsed=144s rss=0.45GB
+[seed 1] Levy2D: comparison 60/220 elapsed=144s rss=0.45GB
+[seed 19] Levy2D: comparison 60/220 elapsed=144s rss=0.45GB
+[seed 10] Levy2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 11] Levy2D: comparison 60/220 elapsed=146s rss=0.53GB
+[seed 15] Levy2D: comparison 60/220 elapsed=147s rss=0.45GB
+[seed 9] Levy2D: comparison 60/220 elapsed=147s rss=0.45GB
+[seed 7] Levy2D: comparison 60/220 elapsed=150s rss=0.53GB
+[seed 18] Levy2D: comparison 60/220 elapsed=151s rss=0.53GB
+[seed 14] Levy2D: comparison 60/220 elapsed=155s rss=0.45GB
+[seed 3] Levy2D: comparison 60/220 elapsed=156s rss=0.45GB
+[seed 0] Levy2D: comparison 60/220 elapsed=161s rss=0.45GB
+[seed 4] Levy2D: comparison 70/220 elapsed=225s rss=0.45GB
+[seed 12] Levy2D: comparison 70/220 elapsed=228s rss=0.53GB
+[seed 2] Levy2D: comparison 70/220 elapsed=232s rss=0.45GB
+[seed 8] Levy2D: comparison 70/220 elapsed=233s rss=0.45GB
+[seed 13] Levy2D: comparison 70/220 elapsed=234s rss=0.45GB
+[seed 17] Levy2D: comparison 70/220 elapsed=237s rss=0.45GB
+[seed 9] Levy2D: comparison 70/220 elapsed=238s rss=0.45GB
+[seed 16] Levy2D: comparison 70/220 elapsed=239s rss=0.45GB
+[seed 10] Levy2D: comparison 70/220 elapsed=240s rss=0.45GB
+[seed 5] Levy2D: comparison 70/220 elapsed=240s rss=0.45GB
+[seed 6] Levy2D: comparison 70/220 elapsed=241s rss=0.45GB
+[seed 1] Levy2D: comparison 70/220 elapsed=241s rss=0.45GB
+[seed 19] Levy2D: comparison 70/220 elapsed=245s rss=0.45GB
+[seed 18] Levy2D: comparison 70/220 elapsed=246s rss=0.45GB
+[seed 15] Levy2D: comparison 70/220 elapsed=246s rss=0.45GB
+[seed 11] Levy2D: comparison 70/220 elapsed=247s rss=0.53GB
+[seed 7] Levy2D: comparison 70/220 elapsed=253s rss=0.53GB
+[seed 14] Levy2D: comparison 70/220 elapsed=256s rss=0.45GB
+[seed 0] Levy2D: comparison 70/220 elapsed=257s rss=0.45GB
+[seed 3] Levy2D: comparison 70/220 elapsed=259s rss=0.45GB
+[seed 12] Levy2D: comparison 80/220 elapsed=357s rss=0.53GB
+[seed 8] Levy2D: comparison 80/220 elapsed=359s rss=0.45GB
+[seed 4] Levy2D: comparison 80/220 elapsed=360s rss=0.45GB
+[seed 2] Levy2D: comparison 80/220 elapsed=360s rss=0.45GB
+[seed 9] Levy2D: comparison 80/220 elapsed=368s rss=0.45GB
+[seed 1] Levy2D: comparison 80/220 elapsed=368s rss=0.45GB
+[seed 13] Levy2D: comparison 80/220 elapsed=368s rss=0.45GB
+[seed 17] Levy2D: comparison 80/220 elapsed=370s rss=0.45GB
+[seed 10] Levy2D: comparison 80/220 elapsed=371s rss=0.45GB
+[seed 6] Levy2D: comparison 80/220 elapsed=373s rss=0.45GB
+[seed 16] Levy2D: comparison 80/220 elapsed=373s rss=0.45GB
+[seed 5] Levy2D: comparison 80/220 elapsed=374s rss=0.45GB
+[seed 18] Levy2D: comparison 80/220 elapsed=374s rss=0.45GB
+[seed 11] Levy2D: comparison 80/220 elapsed=374s rss=0.53GB
+[seed 14] Levy2D: comparison 80/220 elapsed=377s rss=0.45GB
+[seed 19] Levy2D: comparison 80/220 elapsed=380s rss=0.45GB
+[seed 7] Levy2D: comparison 80/220 elapsed=383s rss=0.45GB
+[seed 15] Levy2D: comparison 80/220 elapsed=383s rss=0.45GB
+[seed 3] Levy2D: comparison 80/220 elapsed=393s rss=0.45GB
+[seed 0] Levy2D: comparison 80/220 elapsed=402s rss=0.45GB
+[seed 12] Levy2D: comparison 90/220 elapsed=548s rss=1.00GB
+[seed 8] Levy2D: comparison 90/220 elapsed=551s rss=1.00GB
+[seed 6] Levy2D: comparison 90/220 elapsed=553s rss=1.00GB
+[seed 2] Levy2D: comparison 90/220 elapsed=553s rss=1.00GB
+[seed 13] Levy2D: comparison 90/220 elapsed=554s rss=1.00GB
+[seed 4] Levy2D: comparison 90/220 elapsed=554s rss=1.00GB
+[seed 11] Levy2D: comparison 90/220 elapsed=557s rss=1.00GB
+[seed 1] Levy2D: comparison 90/220 elapsed=561s rss=1.00GB
+[seed 9] Levy2D: comparison 90/220 elapsed=563s rss=1.00GB
+[seed 17] Levy2D: comparison 90/220 elapsed=564s rss=1.00GB
+[seed 10] Levy2D: comparison 90/220 elapsed=565s rss=1.00GB
+[seed 16] Levy2D: comparison 90/220 elapsed=565s rss=1.00GB
+[seed 5] Levy2D: comparison 90/220 elapsed=565s rss=1.00GB
+[seed 14] Levy2D: comparison 90/220 elapsed=568s rss=1.00GB
+[seed 18] Levy2D: comparison 90/220 elapsed=568s rss=1.00GB
+[seed 19] Levy2D: comparison 90/220 elapsed=572s rss=1.00GB
+[seed 15] Levy2D: comparison 90/220 elapsed=581s rss=1.00GB
+[seed 3] Levy2D: comparison 90/220 elapsed=590s rss=1.00GB
+[seed 7] Levy2D: comparison 90/220 elapsed=595s rss=1.00GB
+[seed 0] Levy2D: comparison 90/220 elapsed=602s rss=1.00GB
+[seed 8] Levy2D: comparison 100/220 elapsed=771s rss=1.00GB
+[seed 6] Levy2D: comparison 100/220 elapsed=779s rss=1.00GB
+[seed 12] Levy2D: comparison 100/220 elapsed=784s rss=1.00GB
+[seed 13] Levy2D: comparison 100/220 elapsed=785s rss=1.00GB
+[seed 11] Levy2D: comparison 100/220 elapsed=787s rss=1.00GB
+[seed 2] Levy2D: comparison 100/220 elapsed=787s rss=1.00GB
+[seed 4] Levy2D: comparison 100/220 elapsed=790s rss=1.00GB
+[seed 5] Levy2D: comparison 100/220 elapsed=791s rss=1.00GB
+[seed 17] Levy2D: comparison 100/220 elapsed=795s rss=1.00GB
+[seed 9] Levy2D: comparison 100/220 elapsed=797s rss=1.00GB
+[seed 19] Levy2D: comparison 100/220 elapsed=798s rss=1.00GB
+[seed 18] Levy2D: comparison 100/220 elapsed=798s rss=1.00GB
+[seed 14] Levy2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 10] Levy2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 1] Levy2D: comparison 100/220 elapsed=802s rss=1.00GB
+[seed 16] Levy2D: comparison 100/220 elapsed=805s rss=1.00GB
+[seed 15] Levy2D: comparison 100/220 elapsed=812s rss=1.00GB
+[seed 0] Levy2D: comparison 100/220 elapsed=825s rss=1.00GB
+[seed 3] Levy2D: comparison 100/220 elapsed=827s rss=1.00GB
+[seed 7] Levy2D: comparison 100/220 elapsed=834s rss=1.00GB
+[seed 8] Levy2D: comparison 110/220 elapsed=1061s rss=1.00GB
+[seed 6] Levy2D: comparison 110/220 elapsed=1074s rss=1.00GB
+[seed 2] Levy2D: comparison 110/220 elapsed=1075s rss=1.00GB
+[seed 11] Levy2D: comparison 110/220 elapsed=1078s rss=1.00GB
+[seed 13] Levy2D: comparison 110/220 elapsed=1080s rss=1.00GB
+[seed 12] Levy2D: comparison 110/220 elapsed=1083s rss=1.00GB
+[seed 19] Levy2D: comparison 110/220 elapsed=1086s rss=1.00GB
+[seed 14] Levy2D: comparison 110/220 elapsed=1090s rss=1.00GB
+[seed 5] Levy2D: comparison 110/220 elapsed=1091s rss=1.00GB
+[seed 17] Levy2D: comparison 110/220 elapsed=1094s rss=1.00GB
+[seed 4] Levy2D: comparison 110/220 elapsed=1094s rss=1.00GB
+[seed 9] Levy2D: comparison 110/220 elapsed=1097s rss=1.00GB
+[seed 1] Levy2D: comparison 110/220 elapsed=1097s rss=1.00GB
+[seed 10] Levy2D: comparison 110/220 elapsed=1100s rss=1.00GB
+[seed 18] Levy2D: comparison 110/220 elapsed=1101s rss=1.00GB
+[seed 16] Levy2D: comparison 110/220 elapsed=1106s rss=1.00GB
+[seed 0] Levy2D: comparison 110/220 elapsed=1114s rss=1.00GB
+[seed 15] Levy2D: comparison 110/220 elapsed=1115s rss=1.00GB
+[seed 7] Levy2D: comparison 110/220 elapsed=1125s rss=1.00GB
+[seed 3] Levy2D: comparison 110/220 elapsed=1131s rss=1.00GB
+[seed 8] Levy2D: comparison 120/220 elapsed=1457s rss=1.91GB
+[seed 6] Levy2D: comparison 120/220 elapsed=1475s rss=1.91GB
+[seed 13] Levy2D: comparison 120/220 elapsed=1475s rss=1.91GB
+[seed 2] Levy2D: comparison 120/220 elapsed=1479s rss=1.90GB
+[seed 11] Levy2D: comparison 120/220 elapsed=1481s rss=1.91GB
+[seed 19] Levy2D: comparison 120/220 elapsed=1483s rss=1.91GB
+[seed 12] Levy2D: comparison 120/220 elapsed=1492s rss=1.91GB
+[seed 5] Levy2D: comparison 120/220 elapsed=1492s rss=1.91GB
+[seed 14] Levy2D: comparison 120/220 elapsed=1493s rss=1.91GB
+[seed 4] Levy2D: comparison 120/220 elapsed=1498s rss=1.91GB
+[seed 17] Levy2D: comparison 120/220 elapsed=1506s rss=1.91GB
+[seed 1] Levy2D: comparison 120/220 elapsed=1508s rss=1.91GB
+[seed 10] Levy2D: comparison 120/220 elapsed=1508s rss=1.90GB
+[seed 9] Levy2D: comparison 120/220 elapsed=1508s rss=1.90GB
+[seed 18] Levy2D: comparison 120/220 elapsed=1512s rss=1.91GB
+[seed 16] Levy2D: comparison 120/220 elapsed=1518s rss=1.91GB
+[seed 15] Levy2D: comparison 120/220 elapsed=1526s rss=1.91GB
+[seed 0] Levy2D: comparison 120/220 elapsed=1529s rss=1.91GB
+[seed 7] Levy2D: comparison 120/220 elapsed=1537s rss=1.91GB
+[seed 3] Levy2D: comparison 120/220 elapsed=1538s rss=1.91GB
+[seed 8] Levy2D: comparison 130/220 elapsed=1911s rss=1.91GB
+[seed 6] Levy2D: comparison 130/220 elapsed=1923s rss=1.91GB
+[seed 19] Levy2D: comparison 130/220 elapsed=1927s rss=1.91GB
+[seed 13] Levy2D: comparison 130/220 elapsed=1941s rss=1.91GB
+[seed 2] Levy2D: comparison 130/220 elapsed=1941s rss=1.90GB
+[seed 14] Levy2D: comparison 130/220 elapsed=1948s rss=1.91GB
+[seed 11] Levy2D: comparison 130/220 elapsed=1949s rss=1.91GB
+[seed 5] Levy2D: comparison 130/220 elapsed=1958s rss=1.91GB
+[seed 1] Levy2D: comparison 130/220 elapsed=1964s rss=1.91GB
+[seed 4] Levy2D: comparison 130/220 elapsed=1965s rss=1.91GB
+[seed 12] Levy2D: comparison 130/220 elapsed=1966s rss=1.91GB
+[seed 17] Levy2D: comparison 130/220 elapsed=1972s rss=1.91GB
+[seed 18] Levy2D: comparison 130/220 elapsed=1973s rss=1.91GB
+[seed 10] Levy2D: comparison 130/220 elapsed=1977s rss=1.90GB
+[seed 9] Levy2D: comparison 130/220 elapsed=1978s rss=1.91GB
+[seed 16] Levy2D: comparison 130/220 elapsed=1990s rss=1.91GB
+[seed 15] Levy2D: comparison 130/220 elapsed=1990s rss=1.91GB
+[seed 7] Levy2D: comparison 130/220 elapsed=2003s rss=1.91GB
+[seed 3] Levy2D: comparison 130/220 elapsed=2007s rss=1.91GB
+[seed 0] Levy2D: comparison 130/220 elapsed=2013s rss=1.91GB
+[seed 8] Levy2D: comparison 140/220 elapsed=2544s rss=3.36GB
+[seed 6] Levy2D: comparison 140/220 elapsed=2549s rss=3.36GB
+[seed 19] Levy2D: comparison 140/220 elapsed=2553s rss=3.36GB
+[seed 13] Levy2D: comparison 140/220 elapsed=2577s rss=3.36GB
+[seed 5] Levy2D: comparison 140/220 elapsed=2581s rss=3.36GB
+[seed 14] Levy2D: comparison 140/220 elapsed=2585s rss=3.36GB
+[seed 11] Levy2D: comparison 140/220 elapsed=2588s rss=3.36GB
+[seed 4] Levy2D: comparison 140/220 elapsed=2601s rss=3.36GB
+[seed 1] Levy2D: comparison 140/220 elapsed=2602s rss=3.36GB
+[seed 2] Levy2D: comparison 140/220 elapsed=2604s rss=3.36GB
+[seed 18] Levy2D: comparison 140/220 elapsed=2608s rss=3.36GB
+[seed 17] Levy2D: comparison 140/220 elapsed=2611s rss=3.36GB
+[seed 10] Levy2D: comparison 140/220 elapsed=2616s rss=3.36GB
+[seed 12] Levy2D: comparison 140/220 elapsed=2620s rss=3.36GB
+[seed 9] Levy2D: comparison 140/220 elapsed=2625s rss=3.36GB
+[seed 16] Levy2D: comparison 140/220 elapsed=2636s rss=3.36GB
+[seed 7] Levy2D: comparison 140/220 elapsed=2639s rss=3.36GB
+[seed 15] Levy2D: comparison 140/220 elapsed=2646s rss=3.36GB
+[seed 3] Levy2D: comparison 140/220 elapsed=2649s rss=3.36GB
+[seed 0] Levy2D: comparison 140/220 elapsed=2676s rss=3.36GB
+[seed 6] Levy2D: comparison 150/220 elapsed=3250s rss=2.27GB
+[seed 8] Levy2D: comparison 150/220 elapsed=3253s rss=2.27GB
+[seed 19] Levy2D: comparison 150/220 elapsed=3253s rss=2.27GB
+[seed 5] Levy2D: comparison 150/220 elapsed=3288s rss=3.36GB
+[seed 13] Levy2D: comparison 150/220 elapsed=3296s rss=2.27GB
+[seed 14] Levy2D: comparison 150/220 elapsed=3302s rss=2.27GB
+[seed 11] Levy2D: comparison 150/220 elapsed=3315s rss=2.27GB
+[seed 12] Levy2D: comparison 150/220 elapsed=3316s rss=3.36GB
+[seed 1] Levy2D: comparison 150/220 elapsed=3318s rss=3.36GB
+[seed 4] Levy2D: comparison 150/220 elapsed=3319s rss=3.36GB
+[seed 18] Levy2D: comparison 150/220 elapsed=3323s rss=2.27GB
+[seed 17] Levy2D: comparison 150/220 elapsed=3329s rss=2.27GB
+[seed 2] Levy2D: comparison 150/220 elapsed=3337s rss=2.27GB
+[seed 7] Levy2D: comparison 150/220 elapsed=3345s rss=3.36GB
+[seed 9] Levy2D: comparison 150/220 elapsed=3348s rss=2.27GB
+[seed 10] Levy2D: comparison 150/220 elapsed=3356s rss=2.27GB
+[seed 15] Levy2D: comparison 150/220 elapsed=3359s rss=2.27GB
+[seed 3] Levy2D: comparison 150/220 elapsed=3365s rss=2.27GB
+[seed 16] Levy2D: comparison 150/220 elapsed=3367s rss=2.27GB
+[seed 0] Levy2D: comparison 150/220 elapsed=3379s rss=2.27GB
+[seed 19] Levy2D: comparison 160/220 elapsed=4091s rss=2.27GB
+[seed 6] Levy2D: comparison 160/220 elapsed=4102s rss=2.27GB
+[seed 8] Levy2D: comparison 160/220 elapsed=4103s rss=2.27GB
+[seed 5] Levy2D: comparison 160/220 elapsed=4113s rss=3.36GB
+[seed 14] Levy2D: comparison 160/220 elapsed=4126s rss=2.27GB
+[seed 13] Levy2D: comparison 160/220 elapsed=4147s rss=2.27GB
+[seed 18] Levy2D: comparison 160/220 elapsed=4150s rss=2.27GB
+[seed 1] Levy2D: comparison 160/220 elapsed=4152s rss=3.36GB
+[seed 4] Levy2D: comparison 160/220 elapsed=4154s rss=3.36GB
+[seed 11] Levy2D: comparison 160/220 elapsed=4156s rss=2.27GB
+[seed 12] Levy2D: comparison 160/220 elapsed=4160s rss=3.36GB
+[seed 7] Levy2D: comparison 160/220 elapsed=4166s rss=3.36GB
+[seed 2] Levy2D: comparison 160/220 elapsed=4168s rss=2.27GB
+[seed 17] Levy2D: comparison 160/220 elapsed=4170s rss=2.27GB
+[seed 15] Levy2D: comparison 160/220 elapsed=4178s rss=2.27GB
+[seed 9] Levy2D: comparison 160/220 elapsed=4181s rss=2.27GB
+[seed 10] Levy2D: comparison 160/220 elapsed=4188s rss=2.27GB
+[seed 3] Levy2D: comparison 160/220 elapsed=4194s rss=2.27GB
+[seed 0] Levy2D: comparison 160/220 elapsed=4198s rss=2.27GB
+[seed 16] Levy2D: comparison 160/220 elapsed=4206s rss=2.27GB
+[seed 19] Levy2D: comparison 170/220 elapsed=5158s rss=5.48GB
+[seed 5] Levy2D: comparison 170/220 elapsed=5170s rss=1.91GB
+[seed 6] Levy2D: comparison 170/220 elapsed=5175s rss=5.48GB
+[seed 8] Levy2D: comparison 170/220 elapsed=5182s rss=5.48GB
+[seed 14] Levy2D: comparison 170/220 elapsed=5191s rss=5.48GB
+[seed 18] Levy2D: comparison 170/220 elapsed=5211s rss=5.48GB
+[seed 1] Levy2D: comparison 170/220 elapsed=5224s rss=5.48GB
+[seed 11] Levy2D: comparison 170/220 elapsed=5236s rss=3.27GB
+[seed 13] Levy2D: comparison 170/220 elapsed=5240s rss=5.49GB
+[seed 17] Levy2D: comparison 170/220 elapsed=5241s rss=5.49GB
+[seed 12] Levy2D: comparison 170/220 elapsed=5243s rss=1.91GB
+[seed 4] Levy2D: comparison 170/220 elapsed=5255s rss=1.91GB
+[seed 9] Levy2D: comparison 170/220 elapsed=5267s rss=5.48GB
+[seed 7] Levy2D: comparison 170/220 elapsed=5269s rss=5.49GB
+[seed 3] Levy2D: comparison 170/220 elapsed=5274s rss=5.48GB
+[seed 15] Levy2D: comparison 170/220 elapsed=5278s rss=5.48GB
+[seed 10] Levy2D: comparison 170/220 elapsed=5285s rss=5.49GB
+[seed 16] Levy2D: comparison 170/220 elapsed=5285s rss=5.48GB
+[seed 0] Levy2D: comparison 170/220 elapsed=5300s rss=5.48GB
+[seed 2] Levy2D: comparison 170/220 elapsed=5313s rss=5.48GB
+[seed 6] Levy2D: comparison 180/220 elapsed=6286s rss=5.48GB
+[seed 19] Levy2D: comparison 180/220 elapsed=6293s rss=1.91GB
+[seed 14] Levy2D: comparison 180/220 elapsed=6304s rss=1.91GB
+[seed 5] Levy2D: comparison 180/220 elapsed=6306s rss=1.91GB
+[seed 18] Levy2D: comparison 180/220 elapsed=6331s rss=5.48GB
+[seed 8] Levy2D: comparison 180/220 elapsed=6332s rss=5.48GB
+[seed 1] Levy2D: comparison 180/220 elapsed=6336s rss=3.27GB
+[seed 12] Levy2D: comparison 180/220 elapsed=6356s rss=1.91GB
+[seed 11] Levy2D: comparison 180/220 elapsed=6361s rss=3.27GB
+[seed 17] Levy2D: comparison 180/220 elapsed=6363s rss=5.49GB
+[seed 4] Levy2D: comparison 180/220 elapsed=6372s rss=1.91GB
+[seed 13] Levy2D: comparison 180/220 elapsed=6373s rss=5.49GB
+[seed 7] Levy2D: comparison 180/220 elapsed=6390s rss=5.49GB
+[seed 9] Levy2D: comparison 180/220 elapsed=6393s rss=3.27GB
+[seed 3] Levy2D: comparison 180/220 elapsed=6395s rss=3.27GB
+[seed 10] Levy2D: comparison 180/220 elapsed=6406s rss=5.49GB
+[seed 16] Levy2D: comparison 180/220 elapsed=6408s rss=5.48GB
+[seed 15] Levy2D: comparison 180/220 elapsed=6411s rss=5.48GB
+[seed 0] Levy2D: comparison 180/220 elapsed=6435s rss=3.27GB
+[seed 2] Levy2D: comparison 180/220 elapsed=6453s rss=5.48GB
+[seed 19] Levy2D: comparison 190/220 elapsed=7591s rss=1.91GB
+[seed 6] Levy2D: comparison 190/220 elapsed=7597s rss=5.48GB
+[seed 14] Levy2D: comparison 190/220 elapsed=7597s rss=1.91GB
+[seed 5] Levy2D: comparison 190/220 elapsed=7607s rss=1.91GB
+[seed 18] Levy2D: comparison 190/220 elapsed=7631s rss=5.48GB
+[seed 8] Levy2D: comparison 190/220 elapsed=7633s rss=3.27GB
+[seed 1] Levy2D: comparison 190/220 elapsed=7634s rss=3.27GB
+[seed 17] Levy2D: comparison 190/220 elapsed=7656s rss=5.49GB
+[seed 12] Levy2D: comparison 190/220 elapsed=7661s rss=1.91GB
+[seed 11] Levy2D: comparison 190/220 elapsed=7667s rss=3.27GB
+[seed 7] Levy2D: comparison 190/220 elapsed=7668s rss=5.49GB
+[seed 13] Levy2D: comparison 190/220 elapsed=7675s rss=5.49GB
+[seed 9] Levy2D: comparison 190/220 elapsed=7684s rss=3.27GB
+[seed 4] Levy2D: comparison 190/220 elapsed=7687s rss=1.91GB
+[seed 10] Levy2D: comparison 190/220 elapsed=7704s rss=5.49GB
+[seed 3] Levy2D: comparison 190/220 elapsed=7705s rss=3.27GB
+[seed 16] Levy2D: comparison 190/220 elapsed=7707s rss=3.27GB
+[seed 15] Levy2D: comparison 190/220 elapsed=7709s rss=3.27GB
+[seed 2] Levy2D: comparison 190/220 elapsed=7735s rss=5.48GB
+[seed 0] Levy2D: comparison 190/220 elapsed=7741s rss=3.27GB
+[seed 14] Levy2D: comparison 200/220 elapsed=9269s rss=8.41GB
+[seed 19] Levy2D: comparison 200/220 elapsed=9282s rss=5.78GB
+[seed 5] Levy2D: comparison 200/220 elapsed=9294s rss=5.78GB
+[seed 6] Levy2D: comparison 200/220 elapsed=9303s rss=5.78GB
+[seed 18] Levy2D: comparison 200/220 elapsed=9335s rss=5.78GB
+[seed 8] Levy2D: comparison 200/220 elapsed=9338s rss=5.78GB
+[seed 1] Levy2D: comparison 200/220 elapsed=9349s rss=5.78GB
+[seed 12] Levy2D: comparison 200/220 elapsed=9358s rss=5.78GB
+[seed 17] Levy2D: comparison 200/220 elapsed=9365s rss=5.78GB
+[seed 13] Levy2D: comparison 200/220 elapsed=9372s rss=5.78GB
+[seed 11] Levy2D: comparison 200/220 elapsed=9381s rss=5.78GB
+[seed 9] Levy2D: comparison 200/220 elapsed=9383s rss=8.41GB
+[seed 4] Levy2D: comparison 200/220 elapsed=9385s rss=5.78GB
+[seed 7] Levy2D: comparison 200/220 elapsed=9393s rss=8.41GB
+[seed 3] Levy2D: comparison 200/220 elapsed=9406s rss=5.78GB
+[seed 2] Levy2D: comparison 200/220 elapsed=9419s rss=5.78GB
+[seed 16] Levy2D: comparison 200/220 elapsed=9420s rss=5.78GB
+[seed 15] Levy2D: comparison 200/220 elapsed=9424s rss=5.78GB
+[seed 0] Levy2D: comparison 200/220 elapsed=9435s rss=5.78GB
+[seed 10] Levy2D: comparison 200/220 elapsed=9441s rss=5.78GB
+[seed 14] Levy2D: comparison 210/220 elapsed=10998s rss=8.41GB
+[seed 19] Levy2D: comparison 210/220 elapsed=11022s rss=5.78GB
+[seed 6] Levy2D: comparison 210/220 elapsed=11041s rss=5.78GB
+[seed 5] Levy2D: comparison 210/220 elapsed=11044s rss=5.78GB
+[seed 18] Levy2D: comparison 210/220 elapsed=11080s rss=5.78GB
+[seed 8] Levy2D: comparison 210/220 elapsed=11084s rss=5.78GB
+[seed 1] Levy2D: comparison 210/220 elapsed=11101s rss=5.78GB
+[seed 12] Levy2D: comparison 210/220 elapsed=11104s rss=5.78GB
+[seed 13] Levy2D: comparison 210/220 elapsed=11110s rss=5.78GB
+[seed 4] Levy2D: comparison 210/220 elapsed=11123s rss=5.78GB
+[seed 9] Levy2D: comparison 210/220 elapsed=11129s rss=8.41GB
+[seed 17] Levy2D: comparison 210/220 elapsed=11135s rss=5.78GB
+[seed 11] Levy2D: comparison 210/220 elapsed=11136s rss=5.78GB
+[seed 2] Levy2D: comparison 210/220 elapsed=11153s rss=5.78GB
+[seed 3] Levy2D: comparison 210/220 elapsed=11158s rss=5.78GB
+[seed 15] Levy2D: comparison 210/220 elapsed=11170s rss=5.78GB
+[seed 7] Levy2D: comparison 210/220 elapsed=11177s rss=8.41GB
+[seed 16] Levy2D: comparison 210/220 elapsed=11183s rss=5.78GB
+[seed 10] Levy2D: comparison 210/220 elapsed=11186s rss=5.78GB
+[seed 0] Levy2D: comparison 210/220 elapsed=11192s rss=5.78GB
+[seed 19] Levy2D: comparison 220/220 elapsed=13053s rss=5.78GB
+  [Levy2D] seed 19 done (1/20)
+[seed 14] Levy2D: comparison 220/220 elapsed=13071s rss=8.41GB
+  [Levy2D] seed 14 done (2/20)
+[seed 6] Levy2D: comparison 220/220 elapsed=13072s rss=5.78GB
+  [Levy2D] seed 6 done (3/20)
+[seed 5] Levy2D: comparison 220/220 elapsed=13091s rss=5.78GB
+  [Levy2D] seed 5 done (4/20)
+[seed 8] Levy2D: comparison 220/220 elapsed=13130s rss=5.78GB
+  [Levy2D] seed 8 done (5/20)
+[seed 18] Levy2D: comparison 220/220 elapsed=13147s rss=5.78GB
+  [Levy2D] seed 18 done (6/20)
+[seed 12] Levy2D: comparison 220/220 elapsed=13160s rss=5.78GB
+  [Levy2D] seed 12 done (7/20)
+[seed 9] Levy2D: comparison 220/220 elapsed=13162s rss=8.41GB
+  [Levy2D] seed 9 done (8/20)
+[seed 4] Levy2D: comparison 220/220 elapsed=13162s rss=5.78GB
+  [Levy2D] seed 4 done (9/20)
+[seed 1] Levy2D: comparison 220/220 elapsed=13166s rss=5.78GB
+  [Levy2D] seed 1 done (10/20)
+[seed 13] Levy2D: comparison 220/220 elapsed=13176s rss=5.78GB
+  [Levy2D] seed 13 done (11/20)
+[seed 11] Levy2D: comparison 220/220 elapsed=13189s rss=5.78GB
+  [Levy2D] seed 11 done (12/20)
+[seed 7] Levy2D: comparison 220/220 elapsed=13195s rss=8.41GB
+  [Levy2D] seed 7 done (13/20)
+[seed 17] Levy2D: comparison 220/220 elapsed=13196s rss=5.78GB
+  [Levy2D] seed 17 done (14/20)
+[seed 2] Levy2D: comparison 220/220 elapsed=13197s rss=5.78GB
+  [Levy2D] seed 2 done (15/20)
+[seed 15] Levy2D: comparison 220/220 elapsed=13198s rss=5.78GB
+  [Levy2D] seed 15 done (16/20)
+[seed 3] Levy2D: comparison 220/220 elapsed=13206s rss=5.78GB
+  [Levy2D] seed 3 done (17/20)
+[seed 0] Levy2D: comparison 220/220 elapsed=13210s rss=5.78GB
+  [Levy2D] seed 0 done (18/20)
+[seed 16] Levy2D: comparison 220/220 elapsed=13234s rss=5.78GB
+  [Levy2D] seed 16 done (19/20)
+[seed 10] Levy2D: comparison 220/220 elapsed=13243s rss=5.78GB
+  [Levy2D] seed 10 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_Levy2D_noise=7.42.csv

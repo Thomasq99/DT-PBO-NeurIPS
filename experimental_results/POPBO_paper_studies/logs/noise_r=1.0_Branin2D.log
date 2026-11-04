@@ -1,0 +1,505 @@
+
+Started 2026-10-29T07:47:11.932095+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Branin2D --noise-ratio 1.0 --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Branin2D (noise=28.92, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 12] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Branin2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 4] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Branin2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Branin2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 14] Branin2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 16] Branin2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 1] Branin2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 3] Branin2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 2] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] Branin2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 17] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 14] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 10] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 11] Branin2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 16] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 1] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 7] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 2] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 18] Branin2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 8] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 9] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 15] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 10] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 13] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] Branin2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 3] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 0] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 5] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 4] Branin2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 12] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 17] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 6] Branin2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 14] Branin2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 11] Branin2D: comparison 30/220 elapsed=25s rss=0.32GB
+[seed 10] Branin2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 16] Branin2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 3] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 2] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 1] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 7] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 13] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 8] Branin2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 9] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 4] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 15] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 18] Branin2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 19] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 0] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 6] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 5] Branin2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 14] Branin2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 12] Branin2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 17] Branin2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 11] Branin2D: comparison 40/220 elapsed=47s rss=0.32GB
+[seed 10] Branin2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 16] Branin2D: comparison 50/220 elapsed=69s rss=0.32GB
+[seed 3] Branin2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 13] Branin2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 8] Branin2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 6] Branin2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 1] Branin2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 19] Branin2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 2] Branin2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 4] Branin2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 7] Branin2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 18] Branin2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 14] Branin2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 0] Branin2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 12] Branin2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 9] Branin2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 15] Branin2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 11] Branin2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 5] Branin2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 17] Branin2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 10] Branin2D: comparison 60/220 elapsed=121s rss=0.45GB
+[seed 8] Branin2D: comparison 60/220 elapsed=125s rss=0.45GB
+[seed 6] Branin2D: comparison 60/220 elapsed=126s rss=0.45GB
+[seed 19] Branin2D: comparison 60/220 elapsed=126s rss=0.45GB
+[seed 3] Branin2D: comparison 60/220 elapsed=127s rss=0.53GB
+[seed 16] Branin2D: comparison 60/220 elapsed=128s rss=0.45GB
+[seed 4] Branin2D: comparison 60/220 elapsed=128s rss=0.45GB
+[seed 2] Branin2D: comparison 60/220 elapsed=130s rss=0.53GB
+[seed 13] Branin2D: comparison 60/220 elapsed=132s rss=0.45GB
+[seed 14] Branin2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 1] Branin2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 0] Branin2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 12] Branin2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 18] Branin2D: comparison 60/220 elapsed=136s rss=0.53GB
+[seed 9] Branin2D: comparison 60/220 elapsed=138s rss=0.45GB
+[seed 11] Branin2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 15] Branin2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 5] Branin2D: comparison 60/220 elapsed=141s rss=0.45GB
+[seed 17] Branin2D: comparison 60/220 elapsed=141s rss=0.45GB
+[seed 7] Branin2D: comparison 60/220 elapsed=144s rss=0.45GB
+[seed 6] Branin2D: comparison 70/220 elapsed=201s rss=0.45GB
+[seed 4] Branin2D: comparison 70/220 elapsed=202s rss=0.45GB
+[seed 3] Branin2D: comparison 70/220 elapsed=204s rss=0.53GB
+[seed 10] Branin2D: comparison 70/220 elapsed=204s rss=0.45GB
+[seed 19] Branin2D: comparison 70/220 elapsed=207s rss=0.45GB
+[seed 16] Branin2D: comparison 70/220 elapsed=210s rss=0.45GB
+[seed 8] Branin2D: comparison 70/220 elapsed=210s rss=0.45GB
+[seed 12] Branin2D: comparison 70/220 elapsed=210s rss=0.45GB
+[seed 0] Branin2D: comparison 70/220 elapsed=216s rss=0.45GB
+[seed 11] Branin2D: comparison 70/220 elapsed=218s rss=0.45GB
+[seed 1] Branin2D: comparison 70/220 elapsed=218s rss=0.45GB
+[seed 14] Branin2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 5] Branin2D: comparison 70/220 elapsed=227s rss=0.45GB
+[seed 13] Branin2D: comparison 70/220 elapsed=228s rss=0.45GB
+[seed 2] Branin2D: comparison 70/220 elapsed=229s rss=0.45GB
+[seed 17] Branin2D: comparison 70/220 elapsed=231s rss=0.45GB
+[seed 9] Branin2D: comparison 70/220 elapsed=231s rss=0.45GB
+[seed 15] Branin2D: comparison 70/220 elapsed=233s rss=0.45GB
+[seed 18] Branin2D: comparison 70/220 elapsed=235s rss=0.45GB
+[seed 7] Branin2D: comparison 70/220 elapsed=242s rss=0.45GB
+[seed 4] Branin2D: comparison 80/220 elapsed=314s rss=0.45GB
+[seed 10] Branin2D: comparison 80/220 elapsed=319s rss=0.45GB
+[seed 12] Branin2D: comparison 80/220 elapsed=323s rss=0.45GB
+[seed 8] Branin2D: comparison 80/220 elapsed=326s rss=0.45GB
+[seed 19] Branin2D: comparison 80/220 elapsed=328s rss=0.45GB
+[seed 3] Branin2D: comparison 80/220 elapsed=329s rss=0.45GB
+[seed 6] Branin2D: comparison 80/220 elapsed=335s rss=0.45GB
+[seed 0] Branin2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 5] Branin2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 16] Branin2D: comparison 80/220 elapsed=345s rss=0.45GB
+[seed 11] Branin2D: comparison 80/220 elapsed=346s rss=0.45GB
+[seed 14] Branin2D: comparison 80/220 elapsed=346s rss=0.45GB
+[seed 2] Branin2D: comparison 80/220 elapsed=353s rss=0.45GB
+[seed 15] Branin2D: comparison 80/220 elapsed=354s rss=0.45GB
+[seed 17] Branin2D: comparison 80/220 elapsed=356s rss=0.45GB
+[seed 1] Branin2D: comparison 80/220 elapsed=356s rss=0.45GB
+[seed 9] Branin2D: comparison 80/220 elapsed=359s rss=0.45GB
+[seed 13] Branin2D: comparison 80/220 elapsed=363s rss=0.45GB
+[seed 7] Branin2D: comparison 80/220 elapsed=364s rss=0.45GB
+[seed 18] Branin2D: comparison 80/220 elapsed=365s rss=0.45GB
+[seed 4] Branin2D: comparison 90/220 elapsed=484s rss=1.00GB
+[seed 12] Branin2D: comparison 90/220 elapsed=495s rss=1.00GB
+[seed 10] Branin2D: comparison 90/220 elapsed=498s rss=1.00GB
+[seed 8] Branin2D: comparison 90/220 elapsed=503s rss=1.00GB
+[seed 5] Branin2D: comparison 90/220 elapsed=510s rss=1.00GB
+[seed 0] Branin2D: comparison 90/220 elapsed=512s rss=1.00GB
+[seed 19] Branin2D: comparison 90/220 elapsed=518s rss=1.00GB
+[seed 17] Branin2D: comparison 90/220 elapsed=527s rss=1.00GB
+[seed 15] Branin2D: comparison 90/220 elapsed=531s rss=1.00GB
+[seed 6] Branin2D: comparison 90/220 elapsed=531s rss=1.00GB
+[seed 3] Branin2D: comparison 90/220 elapsed=532s rss=1.00GB
+[seed 14] Branin2D: comparison 90/220 elapsed=537s rss=1.00GB
+[seed 1] Branin2D: comparison 90/220 elapsed=538s rss=1.00GB
+[seed 16] Branin2D: comparison 90/220 elapsed=539s rss=1.00GB
+[seed 11] Branin2D: comparison 90/220 elapsed=540s rss=1.00GB
+[seed 7] Branin2D: comparison 90/220 elapsed=548s rss=1.00GB
+[seed 18] Branin2D: comparison 90/220 elapsed=549s rss=1.00GB
+[seed 2] Branin2D: comparison 90/220 elapsed=551s rss=1.00GB
+[seed 9] Branin2D: comparison 90/220 elapsed=553s rss=1.00GB
+[seed 13] Branin2D: comparison 90/220 elapsed=563s rss=1.00GB
+[seed 4] Branin2D: comparison 100/220 elapsed=689s rss=1.00GB
+[seed 12] Branin2D: comparison 100/220 elapsed=705s rss=1.00GB
+[seed 10] Branin2D: comparison 100/220 elapsed=716s rss=1.00GB
+[seed 5] Branin2D: comparison 100/220 elapsed=728s rss=1.00GB
+[seed 0] Branin2D: comparison 100/220 elapsed=728s rss=1.00GB
+[seed 17] Branin2D: comparison 100/220 elapsed=732s rss=1.00GB
+[seed 8] Branin2D: comparison 100/220 elapsed=736s rss=1.00GB
+[seed 19] Branin2D: comparison 100/220 elapsed=737s rss=1.00GB
+[seed 6] Branin2D: comparison 100/220 elapsed=743s rss=1.00GB
+[seed 1] Branin2D: comparison 100/220 elapsed=750s rss=1.00GB
+[seed 16] Branin2D: comparison 100/220 elapsed=755s rss=1.00GB
+[seed 3] Branin2D: comparison 100/220 elapsed=756s rss=1.00GB
+[seed 14] Branin2D: comparison 100/220 elapsed=757s rss=1.00GB
+[seed 7] Branin2D: comparison 100/220 elapsed=761s rss=1.00GB
+[seed 18] Branin2D: comparison 100/220 elapsed=764s rss=1.00GB
+[seed 11] Branin2D: comparison 100/220 elapsed=764s rss=1.00GB
+[seed 15] Branin2D: comparison 100/220 elapsed=764s rss=1.00GB
+[seed 2] Branin2D: comparison 100/220 elapsed=764s rss=1.00GB
+[seed 9] Branin2D: comparison 100/220 elapsed=774s rss=1.00GB
+[seed 13] Branin2D: comparison 100/220 elapsed=785s rss=1.00GB
+[seed 4] Branin2D: comparison 110/220 elapsed=949s rss=1.00GB
+[seed 10] Branin2D: comparison 110/220 elapsed=969s rss=1.00GB
+[seed 12] Branin2D: comparison 110/220 elapsed=979s rss=1.00GB
+[seed 17] Branin2D: comparison 110/220 elapsed=989s rss=1.00GB
+[seed 8] Branin2D: comparison 110/220 elapsed=1010s rss=1.00GB
+[seed 5] Branin2D: comparison 110/220 elapsed=1010s rss=1.00GB
+[seed 0] Branin2D: comparison 110/220 elapsed=1014s rss=1.00GB
+[seed 6] Branin2D: comparison 110/220 elapsed=1019s rss=1.00GB
+[seed 19] Branin2D: comparison 110/220 elapsed=1019s rss=1.00GB
+[seed 18] Branin2D: comparison 110/220 elapsed=1024s rss=1.00GB
+[seed 3] Branin2D: comparison 110/220 elapsed=1036s rss=1.00GB
+[seed 1] Branin2D: comparison 110/220 elapsed=1036s rss=1.00GB
+[seed 2] Branin2D: comparison 110/220 elapsed=1040s rss=1.00GB
+[seed 14] Branin2D: comparison 110/220 elapsed=1040s rss=1.00GB
+[seed 16] Branin2D: comparison 110/220 elapsed=1043s rss=1.00GB
+[seed 7] Branin2D: comparison 110/220 elapsed=1047s rss=1.00GB
+[seed 15] Branin2D: comparison 110/220 elapsed=1048s rss=1.00GB
+[seed 11] Branin2D: comparison 110/220 elapsed=1057s rss=1.00GB
+[seed 9] Branin2D: comparison 110/220 elapsed=1058s rss=1.00GB
+[seed 13] Branin2D: comparison 110/220 elapsed=1078s rss=1.00GB
+[seed 4] Branin2D: comparison 120/220 elapsed=1325s rss=1.91GB
+[seed 10] Branin2D: comparison 120/220 elapsed=1334s rss=1.91GB
+[seed 12] Branin2D: comparison 120/220 elapsed=1345s rss=1.91GB
+[seed 17] Branin2D: comparison 120/220 elapsed=1375s rss=1.91GB
+[seed 5] Branin2D: comparison 120/220 elapsed=1382s rss=1.91GB
+[seed 6] Branin2D: comparison 120/220 elapsed=1386s rss=1.91GB
+[seed 0] Branin2D: comparison 120/220 elapsed=1392s rss=1.91GB
+[seed 19] Branin2D: comparison 120/220 elapsed=1393s rss=1.91GB
+[seed 18] Branin2D: comparison 120/220 elapsed=1399s rss=1.91GB
+[seed 8] Branin2D: comparison 120/220 elapsed=1410s rss=1.91GB
+[seed 2] Branin2D: comparison 120/220 elapsed=1422s rss=1.91GB
+[seed 9] Branin2D: comparison 120/220 elapsed=1432s rss=1.91GB
+[seed 3] Branin2D: comparison 120/220 elapsed=1434s rss=1.91GB
+[seed 16] Branin2D: comparison 120/220 elapsed=1434s rss=1.91GB
+[seed 1] Branin2D: comparison 120/220 elapsed=1438s rss=1.91GB
+[seed 14] Branin2D: comparison 120/220 elapsed=1440s rss=1.91GB
+[seed 7] Branin2D: comparison 120/220 elapsed=1441s rss=1.91GB
+[seed 15] Branin2D: comparison 120/220 elapsed=1450s rss=1.91GB
+[seed 11] Branin2D: comparison 120/220 elapsed=1450s rss=1.91GB
+[seed 13] Branin2D: comparison 120/220 elapsed=1475s rss=1.91GB
+[seed 12] Branin2D: comparison 130/220 elapsed=1770s rss=1.91GB
+[seed 10] Branin2D: comparison 130/220 elapsed=1772s rss=1.91GB
+[seed 17] Branin2D: comparison 130/220 elapsed=1789s rss=1.91GB
+[seed 6] Branin2D: comparison 130/220 elapsed=1804s rss=1.91GB
+[seed 0] Branin2D: comparison 130/220 elapsed=1811s rss=1.91GB
+[seed 19] Branin2D: comparison 130/220 elapsed=1811s rss=1.91GB
+[seed 4] Branin2D: comparison 130/220 elapsed=1824s rss=1.91GB
+[seed 5] Branin2D: comparison 130/220 elapsed=1826s rss=1.91GB
+[seed 18] Branin2D: comparison 130/220 elapsed=1836s rss=1.91GB
+[seed 2] Branin2D: comparison 130/220 elapsed=1849s rss=1.91GB
+[seed 8] Branin2D: comparison 130/220 elapsed=1851s rss=1.91GB
+[seed 9] Branin2D: comparison 130/220 elapsed=1861s rss=1.91GB
+[seed 7] Branin2D: comparison 130/220 elapsed=1870s rss=1.91GB
+[seed 11] Branin2D: comparison 130/220 elapsed=1873s rss=1.91GB
+[seed 3] Branin2D: comparison 130/220 elapsed=1878s rss=1.91GB
+[seed 1] Branin2D: comparison 130/220 elapsed=1882s rss=1.91GB
+[seed 16] Branin2D: comparison 130/220 elapsed=1885s rss=1.91GB
+[seed 14] Branin2D: comparison 130/220 elapsed=1903s rss=1.91GB
+[seed 15] Branin2D: comparison 130/220 elapsed=1907s rss=1.91GB
+[seed 13] Branin2D: comparison 130/220 elapsed=1921s rss=1.91GB
+[seed 10] Branin2D: comparison 140/220 elapsed=2365s rss=3.36GB
+[seed 17] Branin2D: comparison 140/220 elapsed=2386s rss=3.36GB
+[seed 6] Branin2D: comparison 140/220 elapsed=2392s rss=3.36GB
+[seed 12] Branin2D: comparison 140/220 elapsed=2403s rss=3.36GB
+[seed 0] Branin2D: comparison 140/220 elapsed=2409s rss=3.36GB
+[seed 19] Branin2D: comparison 140/220 elapsed=2424s rss=3.36GB
+[seed 4] Branin2D: comparison 140/220 elapsed=2440s rss=3.36GB
+[seed 5] Branin2D: comparison 140/220 elapsed=2442s rss=3.36GB
+[seed 18] Branin2D: comparison 140/220 elapsed=2442s rss=3.36GB
+[seed 2] Branin2D: comparison 140/220 elapsed=2460s rss=3.36GB
+[seed 9] Branin2D: comparison 140/220 elapsed=2471s rss=3.36GB
+[seed 7] Branin2D: comparison 140/220 elapsed=2473s rss=3.36GB
+[seed 8] Branin2D: comparison 140/220 elapsed=2478s rss=3.36GB
+[seed 3] Branin2D: comparison 140/220 elapsed=2484s rss=3.36GB
+[seed 11] Branin2D: comparison 140/220 elapsed=2499s rss=3.36GB
+[seed 16] Branin2D: comparison 140/220 elapsed=2501s rss=3.36GB
+[seed 1] Branin2D: comparison 140/220 elapsed=2510s rss=3.36GB
+[seed 15] Branin2D: comparison 140/220 elapsed=2521s rss=3.36GB
+[seed 13] Branin2D: comparison 140/220 elapsed=2528s rss=3.36GB
+[seed 14] Branin2D: comparison 140/220 elapsed=2530s rss=3.36GB
+[seed 17] Branin2D: comparison 150/220 elapsed=3009s rss=2.27GB
+[seed 10] Branin2D: comparison 150/220 elapsed=3036s rss=2.27GB
+[seed 6] Branin2D: comparison 150/220 elapsed=3046s rss=2.27GB
+[seed 12] Branin2D: comparison 150/220 elapsed=3063s rss=3.36GB
+[seed 19] Branin2D: comparison 150/220 elapsed=3075s rss=2.27GB
+[seed 0] Branin2D: comparison 150/220 elapsed=3080s rss=2.27GB
+[seed 4] Branin2D: comparison 150/220 elapsed=3094s rss=2.27GB
+[seed 18] Branin2D: comparison 150/220 elapsed=3096s rss=2.27GB
+[seed 7] Branin2D: comparison 150/220 elapsed=3105s rss=2.27GB
+[seed 5] Branin2D: comparison 150/220 elapsed=3106s rss=3.36GB
+[seed 9] Branin2D: comparison 150/220 elapsed=3117s rss=2.27GB
+[seed 3] Branin2D: comparison 150/220 elapsed=3122s rss=2.27GB
+[seed 2] Branin2D: comparison 150/220 elapsed=3132s rss=2.27GB
+[seed 8] Branin2D: comparison 150/220 elapsed=3141s rss=2.27GB
+[seed 11] Branin2D: comparison 150/220 elapsed=3163s rss=2.27GB
+[seed 1] Branin2D: comparison 150/220 elapsed=3170s rss=2.27GB
+[seed 13] Branin2D: comparison 150/220 elapsed=3175s rss=2.27GB
+[seed 16] Branin2D: comparison 150/220 elapsed=3184s rss=3.36GB
+[seed 15] Branin2D: comparison 150/220 elapsed=3202s rss=3.36GB
+[seed 14] Branin2D: comparison 150/220 elapsed=3206s rss=2.27GB
+[seed 17] Branin2D: comparison 160/220 elapsed=3919s rss=2.27GB
+[seed 10] Branin2D: comparison 160/220 elapsed=3931s rss=2.27GB
+[seed 6] Branin2D: comparison 160/220 elapsed=3965s rss=2.27GB
+[seed 12] Branin2D: comparison 160/220 elapsed=3986s rss=3.36GB
+[seed 0] Branin2D: comparison 160/220 elapsed=4007s rss=2.27GB
+[seed 4] Branin2D: comparison 160/220 elapsed=4012s rss=2.27GB
+[seed 7] Branin2D: comparison 160/220 elapsed=4015s rss=2.27GB
+[seed 19] Branin2D: comparison 160/220 elapsed=4021s rss=2.27GB
+[seed 5] Branin2D: comparison 160/220 elapsed=4035s rss=3.36GB
+[seed 9] Branin2D: comparison 160/220 elapsed=4039s rss=2.27GB
+[seed 18] Branin2D: comparison 160/220 elapsed=4053s rss=2.27GB
+[seed 3] Branin2D: comparison 160/220 elapsed=4056s rss=2.27GB
+[seed 8] Branin2D: comparison 160/220 elapsed=4073s rss=2.27GB
+[seed 2] Branin2D: comparison 160/220 elapsed=4078s rss=2.27GB
+[seed 1] Branin2D: comparison 160/220 elapsed=4109s rss=2.27GB
+[seed 13] Branin2D: comparison 160/220 elapsed=4113s rss=2.27GB
+[seed 16] Branin2D: comparison 160/220 elapsed=4124s rss=3.36GB
+[seed 11] Branin2D: comparison 160/220 elapsed=4125s rss=2.27GB
+[seed 15] Branin2D: comparison 160/220 elapsed=4133s rss=3.36GB
+[seed 14] Branin2D: comparison 160/220 elapsed=4135s rss=2.27GB
+[seed 10] Branin2D: comparison 170/220 elapsed=4958s rss=5.48GB
+[seed 17] Branin2D: comparison 170/220 elapsed=4988s rss=5.48GB
+[seed 6] Branin2D: comparison 170/220 elapsed=4999s rss=5.48GB
+[seed 0] Branin2D: comparison 170/220 elapsed=5014s rss=5.48GB
+[seed 12] Branin2D: comparison 170/220 elapsed=5038s rss=5.48GB
+[seed 4] Branin2D: comparison 170/220 elapsed=5039s rss=5.48GB
+[seed 19] Branin2D: comparison 170/220 elapsed=5057s rss=5.48GB
+[seed 5] Branin2D: comparison 170/220 elapsed=5068s rss=5.48GB
+[seed 7] Branin2D: comparison 170/220 elapsed=5083s rss=5.48GB
+[seed 9] Branin2D: comparison 170/220 elapsed=5086s rss=3.27GB
+[seed 3] Branin2D: comparison 170/220 elapsed=5096s rss=5.48GB
+[seed 8] Branin2D: comparison 170/220 elapsed=5112s rss=5.48GB
+[seed 18] Branin2D: comparison 170/220 elapsed=5114s rss=5.49GB
+[seed 2] Branin2D: comparison 170/220 elapsed=5117s rss=5.49GB
+[seed 13] Branin2D: comparison 170/220 elapsed=5144s rss=5.48GB
+[seed 1] Branin2D: comparison 170/220 elapsed=5176s rss=5.48GB
+[seed 14] Branin2D: comparison 170/220 elapsed=5176s rss=5.48GB
+[seed 16] Branin2D: comparison 170/220 elapsed=5180s rss=5.48GB
+[seed 15] Branin2D: comparison 170/220 elapsed=5190s rss=5.48GB
+[seed 11] Branin2D: comparison 170/220 elapsed=5197s rss=5.48GB
+[seed 10] Branin2D: comparison 180/220 elapsed=6017s rss=5.48GB
+[seed 17] Branin2D: comparison 180/220 elapsed=6058s rss=5.48GB
+[seed 6] Branin2D: comparison 180/220 elapsed=6079s rss=3.27GB
+[seed 4] Branin2D: comparison 180/220 elapsed=6100s rss=5.48GB
+[seed 0] Branin2D: comparison 180/220 elapsed=6104s rss=5.48GB
+[seed 12] Branin2D: comparison 180/220 elapsed=6119s rss=5.48GB
+[seed 7] Branin2D: comparison 180/220 elapsed=6141s rss=5.48GB
+[seed 19] Branin2D: comparison 180/220 elapsed=6148s rss=5.48GB
+[seed 5] Branin2D: comparison 180/220 elapsed=6155s rss=5.48GB
+[seed 3] Branin2D: comparison 180/220 elapsed=6167s rss=5.48GB
+[seed 2] Branin2D: comparison 180/220 elapsed=6174s rss=5.49GB
+[seed 9] Branin2D: comparison 180/220 elapsed=6178s rss=1.91GB
+[seed 8] Branin2D: comparison 180/220 elapsed=6184s rss=5.48GB
+[seed 18] Branin2D: comparison 180/220 elapsed=6221s rss=5.49GB
+[seed 14] Branin2D: comparison 180/220 elapsed=6227s rss=5.48GB
+[seed 13] Branin2D: comparison 180/220 elapsed=6233s rss=5.48GB
+[seed 15] Branin2D: comparison 180/220 elapsed=6239s rss=5.48GB
+[seed 1] Branin2D: comparison 180/220 elapsed=6269s rss=5.48GB
+[seed 16] Branin2D: comparison 180/220 elapsed=6271s rss=5.48GB
+[seed 11] Branin2D: comparison 180/220 elapsed=6306s rss=5.48GB
+[seed 10] Branin2D: comparison 190/220 elapsed=7268s rss=3.27GB
+[seed 17] Branin2D: comparison 190/220 elapsed=7327s rss=5.48GB
+[seed 0] Branin2D: comparison 190/220 elapsed=7339s rss=5.48GB
+[seed 6] Branin2D: comparison 190/220 elapsed=7352s rss=3.27GB
+[seed 4] Branin2D: comparison 190/220 elapsed=7358s rss=5.48GB
+[seed 7] Branin2D: comparison 190/220 elapsed=7390s rss=5.48GB
+[seed 12] Branin2D: comparison 190/220 elapsed=7390s rss=3.27GB
+[seed 19] Branin2D: comparison 190/220 elapsed=7395s rss=5.48GB
+[seed 3] Branin2D: comparison 190/220 elapsed=7409s rss=5.48GB
+[seed 9] Branin2D: comparison 190/220 elapsed=7418s rss=1.91GB
+[seed 14] Branin2D: comparison 190/220 elapsed=7418s rss=5.48GB
+[seed 5] Branin2D: comparison 190/220 elapsed=7422s rss=5.48GB
+[seed 2] Branin2D: comparison 190/220 elapsed=7436s rss=5.49GB
+[seed 8] Branin2D: comparison 190/220 elapsed=7445s rss=5.48GB
+[seed 15] Branin2D: comparison 190/220 elapsed=7485s rss=5.48GB
+[seed 18] Branin2D: comparison 190/220 elapsed=7514s rss=5.49GB
+[seed 13] Branin2D: comparison 190/220 elapsed=7524s rss=5.48GB
+[seed 1] Branin2D: comparison 190/220 elapsed=7548s rss=3.27GB
+[seed 16] Branin2D: comparison 190/220 elapsed=7556s rss=5.48GB
+[seed 11] Branin2D: comparison 190/220 elapsed=7595s rss=5.48GB
+[seed 10] Branin2D: comparison 200/220 elapsed=8956s rss=8.41GB
+[seed 6] Branin2D: comparison 200/220 elapsed=9015s rss=8.41GB
+[seed 17] Branin2D: comparison 200/220 elapsed=9044s rss=5.78GB
+[seed 7] Branin2D: comparison 200/220 elapsed=9050s rss=5.78GB
+[seed 4] Branin2D: comparison 200/220 elapsed=9068s rss=8.41GB
+[seed 0] Branin2D: comparison 200/220 elapsed=9068s rss=5.78GB
+[seed 19] Branin2D: comparison 200/220 elapsed=9074s rss=5.78GB
+[seed 5] Branin2D: comparison 200/220 elapsed=9080s rss=5.78GB
+[seed 3] Branin2D: comparison 200/220 elapsed=9108s rss=8.41GB
+[seed 14] Branin2D: comparison 200/220 elapsed=9109s rss=5.78GB
+[seed 12] Branin2D: comparison 200/220 elapsed=9113s rss=5.78GB
+[seed 9] Branin2D: comparison 200/220 elapsed=9134s rss=8.41GB
+[seed 8] Branin2D: comparison 200/220 elapsed=9135s rss=5.78GB
+[seed 15] Branin2D: comparison 200/220 elapsed=9140s rss=5.78GB
+[seed 2] Branin2D: comparison 200/220 elapsed=9142s rss=5.78GB
+[seed 13] Branin2D: comparison 200/220 elapsed=9234s rss=5.78GB
+[seed 18] Branin2D: comparison 200/220 elapsed=9242s rss=5.78GB
+[seed 16] Branin2D: comparison 200/220 elapsed=9251s rss=8.41GB
+[seed 1] Branin2D: comparison 200/220 elapsed=9278s rss=5.78GB
+[seed 11] Branin2D: comparison 200/220 elapsed=9322s rss=8.41GB
+[seed 10] Branin2D: comparison 210/220 elapsed=10697s rss=8.41GB
+[seed 6] Branin2D: comparison 210/220 elapsed=10752s rss=8.41GB
+[seed 7] Branin2D: comparison 210/220 elapsed=10797s rss=5.78GB
+[seed 17] Branin2D: comparison 210/220 elapsed=10798s rss=5.78GB
+[seed 0] Branin2D: comparison 210/220 elapsed=10815s rss=5.78GB
+[seed 4] Branin2D: comparison 210/220 elapsed=10828s rss=8.41GB
+[seed 5] Branin2D: comparison 210/220 elapsed=10835s rss=5.78GB
+[seed 12] Branin2D: comparison 210/220 elapsed=10847s rss=5.78GB
+[seed 19] Branin2D: comparison 210/220 elapsed=10850s rss=5.78GB
+[seed 3] Branin2D: comparison 210/220 elapsed=10851s rss=8.41GB
+[seed 14] Branin2D: comparison 210/220 elapsed=10867s rss=5.78GB
+[seed 8] Branin2D: comparison 210/220 elapsed=10868s rss=5.78GB
+[seed 2] Branin2D: comparison 210/220 elapsed=10871s rss=5.78GB
+[seed 9] Branin2D: comparison 210/220 elapsed=10882s rss=8.41GB
+[seed 15] Branin2D: comparison 210/220 elapsed=10883s rss=5.78GB
+[seed 13] Branin2D: comparison 210/220 elapsed=10981s rss=5.78GB
+[seed 18] Branin2D: comparison 210/220 elapsed=10994s rss=5.78GB
+[seed 1] Branin2D: comparison 210/220 elapsed=11048s rss=5.78GB
+[seed 16] Branin2D: comparison 210/220 elapsed=11063s rss=8.41GB
+[seed 11] Branin2D: comparison 210/220 elapsed=11068s rss=8.41GB
+[seed 10] Branin2D: comparison 220/220 elapsed=12710s rss=8.41GB
+  [Branin2D] seed 10 done (1/20)
+[seed 6] Branin2D: comparison 220/220 elapsed=12742s rss=8.41GB
+  [Branin2D] seed 6 done (2/20)
+[seed 12] Branin2D: comparison 220/220 elapsed=12797s rss=5.78GB
+  [Branin2D] seed 12 done (3/20)
+[seed 4] Branin2D: comparison 220/220 elapsed=12799s rss=8.41GB
+  [Branin2D] seed 4 done (4/20)
+[seed 7] Branin2D: comparison 220/220 elapsed=12804s rss=5.78GB
+  [Branin2D] seed 7 done (5/20)
+[seed 5] Branin2D: comparison 220/220 elapsed=12837s rss=5.78GB
+  [Branin2D] seed 5 done (6/20)
+[seed 17] Branin2D: comparison 220/220 elapsed=12851s rss=5.78GB
+  [Branin2D] seed 17 done (7/20)
+[seed 0] Branin2D: comparison 220/220 elapsed=12861s rss=5.78GB
+  [Branin2D] seed 0 done (8/20)
+[seed 2] Branin2D: comparison 220/220 elapsed=12868s rss=5.78GB
+  [Branin2D] seed 2 done (9/20)
+[seed 3] Branin2D: comparison 220/220 elapsed=12869s rss=8.41GB
+  [Branin2D] seed 3 done (10/20)
+[seed 19] Branin2D: comparison 220/220 elapsed=12869s rss=5.78GB
+  [Branin2D] seed 19 done (11/20)
+[seed 14] Branin2D: comparison 220/220 elapsed=12877s rss=5.78GB
+  [Branin2D] seed 14 done (12/20)
+[seed 9] Branin2D: comparison 220/220 elapsed=12879s rss=8.41GB
+  [Branin2D] seed 9 done (13/20)
+[seed 8] Branin2D: comparison 220/220 elapsed=12891s rss=5.78GB
+  [Branin2D] seed 8 done (14/20)
+[seed 15] Branin2D: comparison 220/220 elapsed=12906s rss=5.78GB
+  [Branin2D] seed 15 done (15/20)
+[seed 13] Branin2D: comparison 220/220 elapsed=12969s rss=5.78GB
+  [Branin2D] seed 13 done (16/20)
+[seed 18] Branin2D: comparison 220/220 elapsed=13011s rss=5.78GB
+  [Branin2D] seed 18 done (17/20)
+[seed 1] Branin2D: comparison 220/220 elapsed=13074s rss=5.78GB
+  [Branin2D] seed 1 done (18/20)
+[seed 16] Branin2D: comparison 220/220 elapsed=13081s rss=8.41GB
+  [Branin2D] seed 16 done (19/20)
+[seed 11] Branin2D: comparison 220/220 elapsed=13083s rss=8.41GB
+  [Branin2D] seed 11 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_Branin2D_noise=28.92.csv

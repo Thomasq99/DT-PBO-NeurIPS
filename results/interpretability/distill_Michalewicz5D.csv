@@ -1,0 +1,781 @@
+problem,display_name,run_id,data_seed,model,requested_max_leaves,n_leaves,pair_agreement,r2,n_training_points,n_evaluation_points,n_evaluation_pairs
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,2.0,2,0.704125,0.40824914942125756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,2.0,2,0.6166,0.21459759882274088,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,2.0,2,0.651825,0.1599731957415118,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,4.0,4,0.75785,0.7136451003784741,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,4.0,4,0.664375,0.5214924885302974,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,4.0,4,0.681175,0.49806574988455266,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,8.0,8,0.790175,0.8018132118616308,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,8.0,8,0.675775,0.6243249131257477,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,8.0,8,0.803975,0.8832820432468333,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,16.0,16,0.829325,0.8559892145710655,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,16.0,16,0.7579,0.6988128535739946,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,16.0,16,0.975225,0.9885248751612826,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,32.0,32,0.857,0.8962905495030018,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,32.0,32,0.79535,0.7607451244409014,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,32.0,32,0.98985,0.9969949688562243,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,64.0,64,0.88545,0.9222199767213776,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,64.0,64,0.82765,0.8111152431322242,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,64.0,64,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,128.0,128,0.8993,0.9404115150805921,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,128.0,128,0.849325,0.8547697657206478,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,128.0,128,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,256.0,256,0.914275,0.9558395718594652,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,256.0,256,0.8701,0.8851563593980057,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,256.0,256,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,512.0,512,0.926775,0.9658293197632961,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,512.0,512,0.88525,0.9100142907175427,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,512.0,512,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,1024.0,1024,0.937175,0.9730755250713231,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,1024.0,1024,0.900325,0.929734032054438,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,1024.0,891,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,2048.0,2048,0.94495,0.9784459919455272,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,2048.0,2048,0.914175,0.9447640295968756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,2048.0,891,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree,4096.0,4096,0.9527,0.9820901656707915,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO std distilled tree,4096.0,4096,0.9228,0.9547791683974614,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree,4096.0,891,1.0,0.9999818844716325,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,GP-qEUBO distilled tree (size-matched),20.0,20,0.845675,0.8709573299932446,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO self-distilled tree (size-matched),20.0,20,0.988275,0.9921916938471729,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,0,0,DT-PBO,,20,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,2.0,2,0.5585,0.049357259330938374,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,2.0,2,0.54615,0.15853188738362212,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,2.0,2,0.701725,0.2022021028738128,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,4.0,4,0.574975,0.2938738338137026,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,4.0,4,0.5485,0.3192804795992512,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,4.0,4,0.742375,0.5932083903031922,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,8.0,8,0.632525,0.5153870390026165,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,8.0,8,0.613025,0.3987231431907745,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,8.0,8,0.89345,0.8948821408047037,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,16.0,16,0.69615,0.6406756096914014,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,16.0,16,0.66365,0.5523930926578376,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,16.0,16,0.957325,0.9826178953232566,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,32.0,32,0.77325,0.735198742292203,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,32.0,32,0.668725,0.6239716609685697,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,64.0,64,0.833775,0.8226269642641072,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,64.0,64,0.749125,0.7033546046002139,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,128.0,128,0.865275,0.8781326023660072,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,128.0,128,0.79375,0.7731740672514716,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,256.0,256,0.888525,0.9145379085068719,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,256.0,256,0.822225,0.8235003698195057,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,512.0,512,0.907575,0.9377435698480993,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,512.0,512,0.849925,0.8696963952973679,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,1024.0,1024,0.91995,0.9526639398418691,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,1024.0,1024,0.86915,0.9018421207858421,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,1024.0,1024,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,2048.0,2048,0.9329,0.9627008407863424,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,2048.0,2048,0.886725,0.9211010179981423,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,2048.0,1443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree,4096.0,4096,0.941575,0.9698466904645953,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO std distilled tree,4096.0,4096,0.8994,0.9362927703280802,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree,4096.0,1443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,GP-qEUBO distilled tree (size-matched),18.0,18,0.696125,0.6466231379774293,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO self-distilled tree (size-matched),18.0,18,0.9792,0.9935743284618737,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,1,1,DT-PBO,,18,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,2.0,2,0.599075,0.10174953130691167,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,2.0,2,0.56955,0.06922990726855971,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,2.0,2,0.7035,0.3199476924967968,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,4.0,4,0.645775,0.2613959545248381,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,4.0,4,0.616025,0.26694361344852047,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,4.0,4,0.741775,0.6710977468208144,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,8.0,8,0.652675,0.5820129567768578,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,8.0,8,0.6253,0.5710403049030116,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,8.0,8,0.899275,0.9062394032616861,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,16.0,16,0.71445,0.6866539526243928,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,16.0,16,0.655175,0.6614265142974468,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,16.0,16,0.994875,0.9964829887973311,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,32.0,32,0.73785,0.7547999606600792,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,32.0,32,0.731675,0.7325935983725971,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,32.0,32,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,64.0,64,0.779725,0.8158914177611245,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,64.0,64,0.771225,0.7880266330634841,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,64.0,64,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,128.0,128,0.82125,0.8610763535098569,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,128.0,128,0.792075,0.8236782280538539,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,128.0,128,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,256.0,256,0.846775,0.8913335876416433,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,256.0,256,0.808125,0.8569732823636346,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,256.0,256,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,512.0,512,0.869225,0.9177776241044355,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,512.0,512,0.83325,0.8894705497871492,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,512.0,365,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,1024.0,1024,0.88475,0.9358357449946372,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,1024.0,1024,0.859225,0.9138236707696948,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,1024.0,365,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,2048.0,2048,0.897825,0.9478169795034048,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,2048.0,2048,0.8748,0.9295402401526976,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,2048.0,365,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree,4096.0,4096,0.9132,0.9559924506255089,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO std distilled tree,4096.0,4096,0.88875,0.9404544401724564,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree,4096.0,365,0.999925,0.9998906235373708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,GP-qEUBO distilled tree (size-matched),18.0,18,0.71485,0.7022602677242578,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO self-distilled tree (size-matched),18.0,18,0.99965,0.999780956196059,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,2,2,DT-PBO,,18,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,2.0,2,0.59335,0.11477860138764817,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,2.0,2,0.6111,0.16978706266654553,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,2.0,2,0.642025,0.15624053581759645,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,4.0,4,0.693475,0.5405230097318292,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,4.0,4,0.715725,0.46204767003528024,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,4.0,4,0.6983,0.47187368216047154,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,8.0,8,0.788025,0.731112079161261,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,8.0,8,0.76015,0.6368241447923597,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,8.0,8,0.83965,0.8343743242251731,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,16.0,16,0.831525,0.8154668614307115,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,16.0,16,0.80355,0.7090054307913254,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,16.0,16,0.97465,0.9642590227542852,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,32.0,32,0.866925,0.869662286070157,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,32.0,32,0.82905,0.7742117323889497,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,32.0,32,0.999575,0.9989759881851759,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,64.0,64,0.893725,0.9139656866903837,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,64.0,64,0.85065,0.8192818372503836,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,64.0,64,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,128.0,128,0.9146,0.9396008766425819,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,128.0,128,0.86925,0.859315326526379,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,128.0,128,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,256.0,256,0.92635,0.9575679345979755,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,256.0,256,0.88645,0.8900698718853318,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,256.0,256,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,512.0,512,0.938975,0.9690004918543752,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,512.0,512,0.899375,0.9159362018689597,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,512.0,512,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,1024.0,1024,0.948325,0.9768839034830272,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,1024.0,1024,0.91385,0.934453983147906,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,1024.0,803,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,2048.0,2048,0.95545,0.9820885320749047,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,2048.0,2048,0.92465,0.9484061841436076,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,2048.0,803,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree,4096.0,4096,0.9607,0.9861498862138472,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO std distilled tree,4096.0,4096,0.932275,0.9587933265315168,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree,4096.0,803,0.99995,0.9998571777682899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,GP-qEUBO distilled tree (size-matched),17.0,17,0.834475,0.8207460762391217,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO self-distilled tree (size-matched),17.0,17,0.99165,0.967664325049821,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,3,3,DT-PBO,,17,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,2.0,2,0.6213,0.1703899787010833,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,2.0,2,0.63295,0.19626911500576727,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,2.0,2,0.683,0.3044907231489128,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,4.0,4,0.737975,0.6706501063224833,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,4.0,4,0.7087,0.5423605961744169,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,4.0,4,0.741525,0.4877842273462665,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,8.0,8,0.79955,0.8318835064438246,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,8.0,8,0.74625,0.6741565249613664,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,8.0,8,0.89635,0.8147068463299876,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,16.0,16,0.863525,0.8929366515820739,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,16.0,16,0.783575,0.7433412989800076,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,16.0,16,0.985175,0.9874622749482489,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,32.0,32,0.89435,0.9271889594482317,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,32.0,32,0.816625,0.804354415906612,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,64.0,64,0.911875,0.948763069916693,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,64.0,64,0.8416,0.8455090070190997,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,128.0,128,0.92605,0.962138377734283,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,128.0,128,0.859075,0.8797774231000424,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,256.0,256,0.936575,0.9723009521275962,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,256.0,256,0.8794,0.907153545007382,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,512.0,512,0.946525,0.9792123136309838,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,512.0,512,0.899075,0.9280649114941663,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,512.0,447,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,1024.0,1024,0.9527,0.9843183438031109,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,1024.0,1024,0.910475,0.9441518044927452,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,1024.0,447,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,2048.0,2048,0.959825,0.9880071128747658,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,2048.0,2048,0.920225,0.9564459351192481,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,2048.0,447,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree,4096.0,4096,0.964875,0.9902826059567033,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO std distilled tree,4096.0,4096,0.93065,0.9651819853268653,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree,4096.0,447,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,GP-qEUBO distilled tree (size-matched),18.0,18,0.870125,0.9003202134271059,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO self-distilled tree (size-matched),18.0,18,0.986375,0.9936899180566633,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,4,4,DT-PBO,,18,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,2.0,2,0.64125,0.2393655541266746,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,2.0,2,0.589325,0.14850438627912899,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,2.0,2,0.690325,0.25568353959350054,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,4.0,4,0.75915,0.6940385397795801,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,4.0,4,0.660225,0.5034952804756768,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,4.0,4,0.775975,0.8493409472036227,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,8.0,8,0.795825,0.7835060007321599,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,8.0,8,0.68755,0.602615084923083,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,8.0,8,0.878625,0.9641403462574588,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,16.0,16,0.835525,0.8447756563801609,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,16.0,16,0.7471,0.6814221535556557,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,16.0,16,0.991775,0.999764715482873,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,32.0,32,0.870325,0.8826702097529766,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,32.0,32,0.7691,0.7451160999975304,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,64.0,64,0.891825,0.9151437337335125,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,64.0,64,0.79885,0.7985241353228109,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,128.0,128,0.914425,0.9402916397036312,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,128.0,128,0.83735,0.8490449492679835,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,256.0,256,0.928075,0.9560676144158117,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,256.0,256,0.860625,0.8841412455626434,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,512.0,512,0.94035,0.9676404811592743,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,512.0,512,0.8784,0.9104519412725625,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,1024.0,1024,0.949625,0.9762460050001167,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,1024.0,1024,0.899525,0.9314656741905447,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,1024.0,809,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,2048.0,2048,0.9549,0.9815733619487642,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,2048.0,2048,0.913875,0.9459146011779358,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,2048.0,809,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree,4096.0,4096,0.95915,0.9853368650451579,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO std distilled tree,4096.0,4096,0.9239,0.9566841348997419,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree,4096.0,809,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,GP-qEUBO distilled tree (size-matched),17.0,17,0.8414,0.8491980740384841,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO self-distilled tree (size-matched),17.0,17,0.993825,0.9998453712815657,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,5,5,DT-PBO,,17,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,2.0,2,0.579725,0.08222807885883154,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,2.0,2,0.561425,0.052710032205071866,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,2.0,2,0.689825,0.4958796122394745,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,4.0,4,0.669225,0.33245201093333965,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,4.0,4,0.62035,0.22274375054486728,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,4.0,4,0.825975,0.64993267160754,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,8.0,8,0.678675,0.5363190918766181,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,8.0,8,0.6332,0.41415639679466143,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,8.0,8,0.9047,0.9216952916735883,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,16.0,16,0.741,0.6531119103916039,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,16.0,16,0.670425,0.5173481502908888,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,16.0,16,0.980875,0.9856462785221217,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,32.0,32,0.799275,0.746984716548626,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,32.0,32,0.7109,0.5838284587688796,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,32.0,32,0.9997,0.9983941055620869,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,64.0,64,0.823025,0.8144631695247393,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,64.0,64,0.75615,0.6566299249104461,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,64.0,64,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,128.0,128,0.8509,0.863846337004489,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,128.0,128,0.786175,0.723976465138451,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,128.0,128,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,256.0,256,0.872625,0.8970936096971832,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,256.0,256,0.808125,0.7762175351658089,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,256.0,256,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,512.0,512,0.8929,0.9221639572380906,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,512.0,512,0.839,0.8229463175215356,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,512.0,512,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,1024.0,1024,0.90645,0.938966364512523,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,1024.0,1024,0.856925,0.8623976419891404,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,1024.0,903,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,2048.0,2048,0.9176,0.952218498602861,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,2048.0,2048,0.8769,0.8936933523662222,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,2048.0,903,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree,4096.0,4096,0.93045,0.9614271101310465,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO std distilled tree,4096.0,4096,0.8894,0.9135239626304503,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree,4096.0,903,0.9997,0.9984093713572004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,GP-qEUBO distilled tree (size-matched),17.0,17,0.743275,0.6628565743736161,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO self-distilled tree (size-matched),17.0,17,0.97945,0.9890279876686926,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,6,6,DT-PBO,,17,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,2.0,2,0.592625,0.06893664070185501,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,2.0,2,0.5708,0.07296879363038355,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,2.0,2,0.7112,0.31478565355244115,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,4.0,4,0.635775,0.1314352766562995,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,4.0,4,0.59685,0.30089751002178244,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,4.0,4,0.76575,0.47457346252438526,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,8.0,8,0.638925,0.3228011557307593,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,8.0,8,0.6,0.5280319809102574,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,8.0,8,0.8601,0.7586672578511631,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,16.0,16,0.692875,0.5219899818527642,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,16.0,16,0.666025,0.6352559958205549,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,16.0,16,0.947075,0.9352850197039476,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,32.0,32,0.73455,0.6117780491294817,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,32.0,32,0.709875,0.7141062419620554,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,32.0,32,0.992,0.9950890450159277,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,64.0,64,0.769825,0.6991923993563071,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,64.0,64,0.7211,0.7631740373361512,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,64.0,64,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,128.0,128,0.81,0.7756903220210979,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,128.0,128,0.733825,0.8095086378159297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,128.0,128,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,256.0,256,0.832625,0.8346387856123281,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,256.0,256,0.790925,0.8550153573751544,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,256.0,256,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,512.0,512,0.8588,0.8771058411246535,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,512.0,512,0.8277,0.8875471108904047,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,512.0,512,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,1024.0,1024,0.882925,0.9086534279798095,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,1024.0,1024,0.847975,0.9130931010539924,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,1024.0,635,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,2048.0,2048,0.90305,0.9283548594681466,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,2048.0,2048,0.8681,0.9297151627371179,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,2048.0,635,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree,4096.0,4096,0.9191,0.943458512099188,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO std distilled tree,4096.0,4096,0.890275,0.9404515647386223,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree,4096.0,635,1.0,0.9999988250380297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,GP-qEUBO distilled tree (size-matched),24.0,24,0.7152,0.5822527106917204,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO self-distilled tree (size-matched),24.0,24,0.988,0.9794952382904387,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,7,7,DT-PBO,,24,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,2.0,2,0.622925,0.14910498508009828,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,2.0,2,0.573425,0.09014272754982056,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,2.0,2,0.62775,0.13559708087951816,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,4.0,4,0.666275,0.43777090039074784,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,4.0,4,0.6553,0.3464379264723916,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,4.0,4,0.704025,0.5922966879213278,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,8.0,8,0.6724,0.6288885539575408,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,8.0,8,0.659675,0.5373290062088045,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,8.0,8,0.955975,0.8482249838851007,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,16.0,16,0.77725,0.7344356817682935,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,16.0,16,0.728375,0.6163112040449461,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,16.0,16,0.98645,0.9907293573514195,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,32.0,32,0.801075,0.8003461116952326,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,32.0,32,0.75305,0.7044123575015675,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,32.0,32,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,64.0,64,0.84435,0.8556833002267357,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,64.0,64,0.7766,0.7540764454804834,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,64.0,64,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,128.0,128,0.860375,0.8930558901547903,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,128.0,128,0.810325,0.8073901986046842,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,128.0,128,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,256.0,256,0.8814,0.9204635678517235,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,256.0,256,0.8361,0.8496276939878219,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,256.0,256,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,512.0,512,0.89655,0.9383055978567479,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,512.0,512,0.854825,0.8825038530365336,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,512.0,512,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,1024.0,1024,0.912475,0.9507516595594213,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,1024.0,1024,0.8739,0.9064127611273135,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,1024.0,1024,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,2048.0,2048,0.924425,0.9600567987788149,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,2048.0,2048,0.887775,0.9284670006129344,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,2048.0,1620,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree,4096.0,4096,0.931525,0.9662097640811471,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO std distilled tree,4096.0,4096,0.8997,0.9417299128874286,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree,4096.0,1620,0.999975,0.999994030039636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,GP-qEUBO distilled tree (size-matched),21.0,21,0.789975,0.7617690754889086,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO self-distilled tree (size-matched),21.0,21,0.999475,0.9995449797660017,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,8,8,DT-PBO,,21,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,2.0,2,0.62365,0.15822917584312213,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,2.0,2,0.583175,0.09793353791586101,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,2.0,2,0.655775,0.20037164881068725,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,4.0,4,0.682325,0.3493544481559939,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,4.0,4,0.629775,0.2559737365844057,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,4.0,4,0.6844,0.5732713944652035,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,8.0,8,0.712825,0.5628213167691685,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,8.0,8,0.6488,0.48181192247855864,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,8.0,8,0.91815,0.8643970748100896,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,16.0,16,0.74455,0.66512532814676,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,16.0,16,0.69955,0.5795681571988056,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,16.0,16,0.949,0.9872195289342026,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,32.0,32,0.7974,0.7444612701733406,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,32.0,32,0.766425,0.6716410484470094,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,32.0,32,0.995175,0.9997504989218703,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,64.0,64,0.834775,0.8138469522415522,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,64.0,64,0.789225,0.7354003590044876,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,64.0,64,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,128.0,128,0.859225,0.8608018223008592,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,128.0,128,0.821875,0.7922523080075071,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,128.0,128,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,256.0,256,0.88445,0.8963060158719494,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,256.0,256,0.841275,0.83736182953546,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,256.0,256,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,512.0,512,0.902175,0.9219598711113545,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,512.0,512,0.86035,0.8752319391701182,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,512.0,404,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,1024.0,1024,0.91325,0.9390324381607,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,1024.0,1024,0.879775,0.9042754344426022,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,1024.0,404,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,2048.0,2048,0.923525,0.953197160976883,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,2048.0,2048,0.89365,0.9233207417885742,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,2048.0,404,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree,4096.0,4096,0.931975,0.961894898815722,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO std distilled tree,4096.0,4096,0.908275,0.9380915955925042,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree,4096.0,404,1.0,0.9999917517911521,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,GP-qEUBO distilled tree (size-matched),22.0,22,0.76605,0.7008180089690648,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO self-distilled tree (size-matched),22.0,22,0.95155,0.9959958245860954,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,9,9,DT-PBO,,22,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,2.0,2,0.623475,0.18659049882001044,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,2.0,2,0.605,0.14234729735119211,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,2.0,2,0.72855,0.3775637411666515,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,4.0,4,0.714975,0.4602439262608238,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,4.0,4,0.687925,0.3770421743599217,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,4.0,4,0.811475,0.6958153443002546,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,8.0,8,0.7694,0.6415438323549716,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,8.0,8,0.723475,0.533501754991903,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,8.0,8,0.884725,0.9506268145151594,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,16.0,16,0.807,0.7353253099181682,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,16.0,16,0.76875,0.6285099495510379,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,16.0,16,0.999525,0.9999219051586858,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,32.0,32,0.8397,0.8087945876003633,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,32.0,32,0.8057,0.7110179963150557,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,32.0,32,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,64.0,64,0.8717,0.8646739573107091,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,64.0,64,0.830925,0.7746795668800657,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,64.0,64,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,128.0,128,0.8904,0.8990114990673469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,128.0,128,0.8535,0.8252484727407817,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,128.0,128,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,256.0,256,0.908025,0.9247253520579666,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,256.0,256,0.87,0.860780816015699,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,256.0,256,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,512.0,512,0.9208,0.9425986253206113,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,512.0,512,0.88655,0.8910832547284302,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,512.0,512,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,1024.0,1024,0.93045,0.9554925007508042,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,1024.0,1024,0.8978,0.9143373857094104,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,1024.0,819,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,2048.0,2048,0.941075,0.964599305714234,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,2048.0,2048,0.909725,0.9312719816332473,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,2048.0,819,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree,4096.0,4096,0.945,0.9714105867749061,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO std distilled tree,4096.0,4096,0.920875,0.9441581639429057,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree,4096.0,819,0.999975,0.9999952246102756,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,GP-qEUBO distilled tree (size-matched),18.0,18,0.813425,0.7488263106127566,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO self-distilled tree (size-matched),18.0,18,0.999625,0.9999826395215349,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,10,10,DT-PBO,,18,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,2.0,2,0.5823,0.09255422231393595,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,2.0,2,0.5896,0.08936444752156225,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,2.0,2,0.75365,0.38349334657998346,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,4.0,4,0.6625,0.2657635737289299,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,4.0,4,0.628575,0.2287893395855234,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,4.0,4,0.834625,0.5587584286480635,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,8.0,8,0.707025,0.4730589548130052,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,8.0,8,0.65195,0.3730239152596334,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,8.0,8,0.9041,0.8352063227495989,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,16.0,16,0.76935,0.5979769617292207,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,16.0,16,0.708375,0.4804611456825747,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,16.0,16,0.997325,0.9997984094069459,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,32.0,32,0.811675,0.7049602649709783,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,32.0,32,0.752775,0.5855491179367167,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,64.0,64,0.842025,0.7846342031097776,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,64.0,64,0.77755,0.6649770520673284,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,128.0,128,0.8679,0.8438940097843147,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,128.0,128,0.806525,0.7333091096515001,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,256.0,256,0.89375,0.8874213966825564,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,256.0,256,0.8304,0.790492489620297,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,512.0,512,0.907425,0.9169796859381739,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,512.0,512,0.85105,0.8407936271821921,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,1024.0,1024,0.922,0.9385719346830486,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,1024.0,1024,0.871825,0.876798976296808,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,1024.0,1024,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,2048.0,2048,0.9326,0.9524582827797681,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,2048.0,2048,0.891825,0.908057582394654,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,2048.0,1082,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree,4096.0,4096,0.940575,0.9629875186257719,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO std distilled tree,4096.0,4096,0.9039,0.9265078242295821,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree,4096.0,1082,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,GP-qEUBO distilled tree (size-matched),15.0,15,0.769175,0.5903205129191587,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO self-distilled tree (size-matched),15.0,15,0.99665,0.989716006522677,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,11,11,DT-PBO,,15,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,2.0,2,0.590175,0.08237860953605314,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,2.0,2,0.56505,0.06618198005840348,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,2.0,2,0.66685,0.20979957196266907,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,4.0,4,0.673375,0.30680631273607384,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,4.0,4,0.615725,0.23277122568721365,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,4.0,4,0.727475,0.5384769990203397,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,8.0,8,0.751075,0.5795825401009436,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,8.0,8,0.674875,0.45548414286850536,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,8.0,8,0.828725,0.7790538262154129,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,16.0,16,0.77135,0.6964597542757378,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,16.0,16,0.723,0.5732258491696192,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,16.0,16,0.962525,0.9330850776196304,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,32.0,32,0.794175,0.7623998861249466,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,32.0,32,0.74055,0.6486690770253618,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,32.0,32,0.9968,0.9993530643400031,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,64.0,64,0.830625,0.8241565201909544,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,64.0,64,0.777875,0.718573500166746,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,128.0,128,0.850925,0.8665192667275908,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,128.0,128,0.80555,0.7735208090064271,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,256.0,256,0.875875,0.8988303539719367,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,256.0,256,0.833175,0.8214060912154063,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,512.0,512,0.895425,0.9252157203631227,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,512.0,512,0.85335,0.863150995812405,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,1024.0,1024,0.910425,0.9437961289180524,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,1024.0,1024,0.87185,0.8922555695787101,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,1024.0,1024,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,2048.0,2048,0.922925,0.9550622383395774,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,2048.0,2048,0.8854,0.9145983226883404,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,2048.0,1310,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree,4096.0,4096,0.931375,0.9634094062460092,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO std distilled tree,4096.0,4096,0.8964,0.930108008469199,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree,4096.0,1310,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,GP-qEUBO distilled tree (size-matched),24.0,24,0.78905,0.7362454239532907,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO self-distilled tree (size-matched),24.0,24,0.97985,0.9786498766267038,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,12,12,DT-PBO,,24,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,2.0,2,0.6569,0.26862218745259303,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,2.0,2,0.58895,0.11395422533663013,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,2.0,2,0.673725,0.2640323833356215,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,4.0,4,0.715875,0.5060392482873992,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,4.0,4,0.6863,0.3124184183918425,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,4.0,4,0.801575,0.5405947324568767,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,8.0,8,0.81045,0.6841798529816656,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,8.0,8,0.72495,0.5015828611664811,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,8.0,8,0.9553,0.9174558881845176,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,16.0,16,0.84935,0.8001872327987254,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,16.0,16,0.748425,0.6244170461773286,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,16.0,16,0.992025,0.9833275471356431,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,32.0,32,0.875825,0.8625256006433606,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,32.0,32,0.798575,0.7236245102132507,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,32.0,32,0.998925,0.9976038758007162,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,64.0,64,0.902575,0.9066686400270412,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,64.0,64,0.8233,0.7864968697345514,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,64.0,64,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,128.0,128,0.918625,0.93243256379642,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,128.0,128,0.8465,0.8376851904597846,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,128.0,128,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,256.0,256,0.929425,0.9503739901513927,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,256.0,256,0.867125,0.8735802307256577,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,256.0,256,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,512.0,512,0.941825,0.9640271950654941,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,512.0,512,0.885425,0.9037625542094198,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,512.0,381,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,1024.0,1024,0.950475,0.9724931702662436,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,1024.0,1024,0.895925,0.9258378968376857,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,1024.0,381,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,2048.0,2048,0.955325,0.9785927728472438,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,2048.0,2048,0.9116,0.941660434661878,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,2048.0,381,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree,4096.0,4096,0.9615,0.9835717934370614,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO std distilled tree,4096.0,4096,0.920125,0.9537199269675172,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree,4096.0,381,1.0,0.9997714142443075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,GP-qEUBO distilled tree (size-matched),17.0,17,0.8508,0.8072687527151642,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO self-distilled tree (size-matched),17.0,17,0.99295,0.9845070229230423,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,13,13,DT-PBO,,17,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,2.0,2,0.674475,0.33458767998397065,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,2.0,2,0.60085,0.19972084020669945,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,2.0,2,0.633275,0.15654886369699894,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,4.0,4,0.702325,0.4754412030515357,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,4.0,4,0.61795,0.41140428140760765,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,4.0,4,0.7819,0.4981411503910502,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,8.0,8,0.746225,0.65124505909935,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,8.0,8,0.621175,0.5352002008330532,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,8.0,8,0.838475,0.8531854114220226,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,16.0,16,0.796125,0.745192512331376,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,16.0,16,0.735825,0.6326478234674313,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,16.0,16,0.9792,0.9840230629295568,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,32.0,32,0.8274,0.8074269315036068,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,32.0,32,0.760275,0.6944998795030377,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,64.0,64,0.850625,0.8518789817671408,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,64.0,64,0.78195,0.7479391933830419,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,128.0,128,0.87515,0.8899515624658573,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,128.0,128,0.8063,0.7984107225702936,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,256.0,256,0.8926,0.9185628759599463,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,256.0,256,0.8322,0.84277366464974,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,512.0,512,0.908275,0.9375708845730809,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,512.0,512,0.857775,0.8765084072964455,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,1024.0,1024,0.9202,0.952992944741384,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,1024.0,1024,0.875375,0.9029400076740708,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,1024.0,1024,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,2048.0,2048,0.931225,0.9635577789484924,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,2048.0,2048,0.8902,0.9225662940156206,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,2048.0,2048,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree,4096.0,4096,0.9406,0.971515952794492,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO std distilled tree,4096.0,4096,0.90205,0.9384460330992465,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree,4096.0,2890,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,GP-qEUBO distilled tree (size-matched),20.0,20,0.809475,0.7688885331837544,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO self-distilled tree (size-matched),20.0,20,0.984975,0.9972630060089872,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,14,14,DT-PBO,,20,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,2.0,2,0.666425,0.2947792786648684,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,2.0,2,0.646175,0.2445703564886864,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,2.0,2,0.631075,0.13031764179564653,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,4.0,4,0.72975,0.6423963817280355,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,4.0,4,0.708525,0.5526823422615567,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,4.0,4,0.758775,0.553974766110479,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,8.0,8,0.7715,0.7727133941079058,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,8.0,8,0.718125,0.6733860192285812,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,8.0,8,0.878375,0.8444477582948784,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,16.0,16,0.83025,0.8279536608184612,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,16.0,16,0.73605,0.7550229071124244,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,16.0,16,0.9404,0.9777469450417395,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,32.0,32,0.854925,0.8676758368306263,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,32.0,32,0.790025,0.8054886505952934,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,32.0,32,1.0,0.9999999998592234,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,64.0,64,0.888775,0.9064613640037691,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,64.0,64,0.8215,0.8478557826181272,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,128.0,128,0.900575,0.929745594397376,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,128.0,128,0.845225,0.882954599110568,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,256.0,256,0.917725,0.9481830196976518,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,256.0,256,0.86835,0.9066387194278039,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,512.0,512,0.927425,0.9600928445407516,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,512.0,512,0.883375,0.9265009150505016,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,1024.0,1024,0.938075,0.9692932145975253,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,1024.0,1024,0.8979,0.9428513376851461,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,1024.0,1024,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,2048.0,2048,0.94575,0.9764199530804323,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,2048.0,2048,0.90745,0.9543468083746875,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,2048.0,1064,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree,4096.0,4096,0.951525,0.981104039290577,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO std distilled tree,4096.0,4096,0.920875,0.9628460336319161,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree,4096.0,1064,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,GP-qEUBO distilled tree (size-matched),21.0,21,0.843925,0.8431532000445358,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO self-distilled tree (size-matched),21.0,21,0.99415,0.9985809104788531,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,15,15,DT-PBO,,21,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,2.0,2,0.618175,0.17048587876280252,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,2.0,2,0.574375,0.10555988324555854,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,2.0,2,0.60435,0.11153631949765719,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,4.0,4,0.7363,0.5552849234312018,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,4.0,4,0.60705,0.3116826532382949,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,4.0,4,0.6789,0.47971195577724357,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,8.0,8,0.7443,0.6881418667605129,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,8.0,8,0.648325,0.4709761640964042,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,8.0,8,0.8746,0.7913047132434077,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,16.0,16,0.7624,0.7427734359559939,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,16.0,16,0.709275,0.5915907992741883,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,16.0,16,0.9431,0.972451781402886,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,32.0,32,0.8411,0.8242960969784852,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,32.0,32,0.754225,0.6810459468956951,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,32.0,32,0.97715,0.9953410893308865,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,64.0,64,0.86345,0.8748660381080982,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,64.0,64,0.785525,0.7490671070586827,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,64.0,64,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,128.0,128,0.88605,0.9053111479212385,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,128.0,128,0.8178,0.8048348652044128,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,128.0,128,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,256.0,256,0.90645,0.9305314294748291,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,256.0,256,0.837975,0.8427073873401578,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,256.0,256,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,512.0,512,0.91865,0.9476451728455916,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,512.0,512,0.8612,0.8772191734578492,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,512.0,512,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,1024.0,1024,0.9299,0.9581553697811473,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,1024.0,1024,0.87285,0.9030694636031911,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,1024.0,1024,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,2048.0,2048,0.938375,0.9673972153141065,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,2048.0,2048,0.889425,0.923339684954886,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,2048.0,1131,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree,4096.0,4096,0.945225,0.9728288266971653,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO std distilled tree,4096.0,4096,0.901575,0.9384436689620017,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree,4096.0,1131,0.999975,0.9996352748096825,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,GP-qEUBO distilled tree (size-matched),20.0,20,0.7661,0.7620238226539764,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO self-distilled tree (size-matched),20.0,20,0.9506,0.9831064580125075,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,16,16,DT-PBO,,20,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,2.0,2,0.55595,0.029629534546739333,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,2.0,2,0.51435,0.01663112324308058,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,2.0,2,0.70065,0.3636443405884502,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,4.0,4,0.573625,0.10797258100437523,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,4.0,4,0.576775,0.09603453101898707,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,4.0,4,0.722975,0.5557006350004804,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,8.0,8,0.599975,0.37090690529091674,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,8.0,8,0.581475,0.26150733689698324,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,8.0,8,0.844075,0.8408057456768061,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,16.0,16,0.6598,0.4900554766745976,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,16.0,16,0.6331,0.3944515242450134,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,16.0,16,0.9884,0.990515687616554,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,32.0,32,0.721275,0.5666818717510713,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,32.0,32,0.632075,0.47025561275253636,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,32.0,32,0.9965,0.9999999949274649,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,64.0,64,0.759375,0.6387320794968004,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,64.0,64,0.671575,0.5563083866180496,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,128.0,128,0.7932,0.7094830012858997,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,128.0,128,0.712175,0.6362810353154591,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,256.0,256,0.824125,0.7775442765802095,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,256.0,256,0.741675,0.7032628536433493,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,512.0,512,0.8509,0.8253538544066867,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,512.0,512,0.7647,0.7655063289576061,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,512.0,512,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,1024.0,1024,0.87025,0.8581157310840877,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,1024.0,1024,0.791375,0.8255348042483006,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,1024.0,834,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,2048.0,2048,0.889825,0.8809709118924183,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,2048.0,2048,0.8145,0.8536517986918057,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,2048.0,834,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree,4096.0,4096,0.9029,0.8952042584714089,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO std distilled tree,4096.0,4096,0.835325,0.8755023048430688,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree,4096.0,834,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,GP-qEUBO distilled tree (size-matched),19.0,19,0.666725,0.5025819761457726,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO self-distilled tree (size-matched),19.0,19,0.9906,0.9959430706718639,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,17,17,DT-PBO,,19,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,2.0,2,0.5377,0.038597961017413085,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,2.0,2,0.5474,0.03875749613872237,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,2.0,2,0.73205,0.2130740758687676,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,4.0,4,0.591025,0.23705936609181344,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,4.0,4,0.638125,0.1631898766923393,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,4.0,4,0.833225,0.6198681567413847,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,8.0,8,0.68325,0.4933594261613897,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,8.0,8,0.6704,0.34589615081534475,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,8.0,8,0.91425,0.8051967157837019,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,16.0,16,0.802475,0.727012967217593,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,16.0,16,0.751975,0.5985492779989078,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,16.0,16,0.96755,0.9517650840672883,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,32.0,32,0.84195,0.8220176523398299,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,32.0,32,0.804525,0.7142990354876184,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,32.0,32,0.991825,0.9973782405726725,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,64.0,64,0.889675,0.8897277758459334,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,64.0,64,0.83995,0.792715935204579,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,64.0,64,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,128.0,128,0.911125,0.9260441326796242,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,128.0,128,0.86765,0.8535199615998945,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,128.0,128,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,256.0,256,0.92935,0.9473447872098772,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,256.0,256,0.8852,0.8968954075612116,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,256.0,256,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,512.0,512,0.939225,0.9618289133418484,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,512.0,512,0.90185,0.9229669518508182,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,512.0,512,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,1024.0,1024,0.94745,0.9713963283941812,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,1024.0,1024,0.915625,0.9419194054004726,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,1024.0,1024,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,2048.0,2048,0.954075,0.9783639621138339,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,2048.0,2048,0.926025,0.9552434520098294,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,2048.0,1049,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree,4096.0,4096,0.96005,0.9826569922348567,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO std distilled tree,4096.0,4096,0.9335,0.9649163390305607,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree,4096.0,1049,0.999925,0.999914511680469,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,GP-qEUBO distilled tree (size-matched),20.0,20,0.819525,0.7601990393152441,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO self-distilled tree (size-matched),20.0,20,0.9772,0.9741520146695255,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,18,18,DT-PBO,,20,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,2.0,2,0.640225,0.24422121257231366,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,2.0,2,0.5692,0.06839351586568099,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,2.0,2,0.743575,0.22349391974704225,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,4.0,4,0.70395,0.37847979685925226,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,4.0,4,0.6288,0.16759547144596,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,4.0,4,0.83545,0.68047150890317,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,8.0,8,0.71465,0.5632682429575113,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,8.0,8,0.674675,0.39684839238332537,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,8.0,8,0.932475,0.9113484293176203,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,16.0,16,0.7791,0.6672361543515793,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,16.0,16,0.69055,0.558653755524647,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,16.0,16,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,32.0,32,0.80965,0.747367978224204,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,32.0,32,0.7537,0.642355713385341,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,32.0,32,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,64.0,64,0.836275,0.8024002586116146,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,64.0,64,0.7815,0.7118230412389543,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,64.0,64,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,128.0,128,0.867025,0.8513445100759813,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,128.0,128,0.808925,0.7769529594115359,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,128.0,128,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,256.0,256,0.88575,0.8930468874929774,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,256.0,256,0.83235,0.8228667576009748,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,256.0,256,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,512.0,512,0.905,0.9194398396676045,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,512.0,512,0.854275,0.8640072052621859,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,512.0,443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,1024.0,1024,0.916725,0.9381748214010834,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,1024.0,1024,0.873175,0.8930992790031753,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,1024.0,443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,2048.0,2048,0.927325,0.9518958610601274,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,2048.0,2048,0.889825,0.91359485191698,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,2048.0,443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree,4096.0,4096,0.9356,0.9617072407936194,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO std distilled tree,4096.0,4096,0.899225,0.9292296897407255,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree,4096.0,443,1.0,1.0,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,GP-qEUBO distilled tree (size-matched),10.0,10,0.7413,0.5889029445210733,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO self-distilled tree (size-matched),10.0,10,0.974725,0.9869862282614572,204800,10000,20000
+Michalewicz5D,Michalewicz 5D,19,19,DT-PBO,,10,1.0,1.0,204800,10000,20000

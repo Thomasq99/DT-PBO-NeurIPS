@@ -1,0 +1,122 @@
+{
+  "data_dir": "/tmp/dt-pbo-sushi-data",
+  "out_dir": "use_cases/sushi_application/results",
+  "n_runs": 20,
+  "jobs": 4,
+  "base_seed": 0,
+  "scopes": {
+    "top1": 1,
+    "top3": 3,
+    "all": null
+  },
+  "samplers": [
+    "uniform",
+    "closest",
+    "farthest"
+  ],
+  "n_initial": 4,
+  "n_holdout": 1,
+  "queries": 40,
+  "max_depth": 15,
+  "noise_prior_ratio": 0.1,
+  "confidence_interval": "mean +/- 1.96 * SE across users",
+  "policy_rng": "numpy.default_rng(10000 + base_seed + user)",
+  "data_source": "https://www.kamishima.net/asset/sushi3-2016.zip",
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "torch": "2.10.0",
+    "botorch": "0.16.1"
+  },
+  "paired_designs": [
+    {
+      "user": 0,
+      "initial_comparisons_sha256": "a96af6e7ae87830b2ceebe7c1bb2531d1d940196921bf1b8435fc7a56a504c64"
+    },
+    {
+      "user": 1,
+      "initial_comparisons_sha256": "c1638bfe2a9bd125b64caebbdf5e1a866d6bef6adaababfc1326700ff9ab15ad"
+    },
+    {
+      "user": 2,
+      "initial_comparisons_sha256": "58e35578d42de1775b95bf3134daccaf0fe2060cfc963b38bdf1c9ba7bbf1b4b"
+    },
+    {
+      "user": 3,
+      "initial_comparisons_sha256": "c269efb8dc6e3ba818219468cd63849c1860348062afbc7964bf5dbc42fdd84e"
+    },
+    {
+      "user": 4,
+      "initial_comparisons_sha256": "2bcb0a0b7fa966f4fb473a2abd85c33cef7f5212135e37975f2c2d739de097d9"
+    },
+    {
+      "user": 5,
+      "initial_comparisons_sha256": "5fde24487a6bb0c351ae23394f720db00c5bb56d81cea3553c8572d2ae0bad2a"
+    },
+    {
+      "user": 6,
+      "initial_comparisons_sha256": "0adb24707d80266c14161982ea111deea9c480352196f61ae44ed53693a71b4a"
+    },
+    {
+      "user": 7,
+      "initial_comparisons_sha256": "de3a907d73fd9d27de9dcbaf3a33e5aab802b9459fceea09cf77e5b7aaa2724f"
+    },
+    {
+      "user": 8,
+      "initial_comparisons_sha256": "960b599fa480e13917e6eedcad4c85729a534222e65255818f5434fe1106a00a"
+    },
+    {
+      "user": 9,
+      "initial_comparisons_sha256": "6a7afc29f8b611c33f7c16d92b39e3a7df72701cc2b3d6270c3caf46c5e24e6d"
+    },
+    {
+      "user": 10,
+      "initial_comparisons_sha256": "5c7f9f5fcd2230926e0277b91d71457e443e841fb11db55bbca9943d1db828b5"
+    },
+    {
+      "user": 11,
+      "initial_comparisons_sha256": "d727f315e5135752102fc38d567fdeaad117ba3cbd4e25842577dd826206953c"
+    },
+    {
+      "user": 12,
+      "initial_comparisons_sha256": "17b05b141281e47b6e0e6a513eed3b95da4f1d2d71ab1316d80c7fedde0137d7"
+    },
+    {
+      "user": 13,
+      "initial_comparisons_sha256": "2b72c3991ca5f431d5484b230ad53561f3683e7410309c55a4259373ccb07070"
+    },
+    {
+      "user": 14,
+      "initial_comparisons_sha256": "765e6abdbc51555cab26c7143ed09f34da7b46e6c2f7e4df355443e0d92be8b4"
+    },
+    {
+      "user": 15,
+      "initial_comparisons_sha256": "91d81e0ad93ba66accf90b916fd613cb13a80ad397f8e669752159095e34602f"
+    },
+    {
+      "user": 16,
+      "initial_comparisons_sha256": "ed6280a1ca2cdbd4ceed88782038ab60c37baae648616de7524d7f235e4d8c94"
+    },
+    {
+      "user": 17,
+      "initial_comparisons_sha256": "39b7f1f6408f3b89292f6a3e3c5b159f552d7c5bbc0272b66502ecc9d9021fd9"
+    },
+    {
+      "user": 18,
+      "initial_comparisons_sha256": "d5618f77f07242f38c98b2c9c54829f9c37eb48a5041a02f743bfa33a6e8e292"
+    },
+    {
+      "user": 19,
+      "initial_comparisons_sha256": "6d182549ea925b365a189f77df65fbb8130b8278922b927e6449d6e092ce211e"
+    }
+  ],
+  "sha256": {
+    "/tmp/dt-pbo-sushi-data/sushi3.idata": "568d73580f82a9ffba7ee1a3750506a0517c9ce904eec41559fe4ab573911fde",
+    "/tmp/dt-pbo-sushi-data/sushi3a.5000.10.order": "c56da325c0f58f9a38bafc650ed699b48dd2fb9f6ad64ba61ffc288d1ae4cc24",
+    "use_cases/sushi_application/sushi_leaf_policy_ablation.py": "a0b60c3be7c016668a2297db4416df6e078bde34082a272b5de3f3d220fc16ed",
+    "use_cases/sushi_application/sushi_lambda_ablation.py": "9ad6e7d305a8ec89ae90de05d9cc306ed705bf942d75a83e37b1ceb0276b1374",
+    "use_cases/sushi_application/sushi_pref_no_user.py": "edbcab11e7fa6f4405e9cc54909441342067cb9122edf9ec8613611aff84c669",
+    "PC_BDT.py": "ea783c9f70ffd775d1a446461f0f01254be7f295a5eb8c400b9076068ed8cfba"
+  }
+}

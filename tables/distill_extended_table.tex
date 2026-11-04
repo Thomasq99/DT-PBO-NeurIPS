@@ -1,0 +1,20 @@
+% Requires \usepackage{booktabs}
+\begin{table*}[t]
+\centering
+\caption{Extended distillation diagnostics. $F@L_{DT}$ is the held-out pairwise agreement of a post-hoc tree given exactly DT-PBO's leaf budget. The control column applies the identical pipeline to DT-PBO's own utility surface and reports $L99$, the budget needed for 0.99 agreement with this tree-representable target; values close to the DT-PBO leaf count bound the distiller-induced bias of the pipeline. $\sigma$-$L90$ is the budget needed to reach 0.90 agreement on the GP posterior standard deviation, which a faithful account of the surrogate must also convey; censoring is at 4096 leaves.}
+\label{tab:distill_extended}
+\begin{tabular}{lrrrr}
+\toprule
+Problem & DT-PBO leaves & GP $F@L_{DT}$ & Control $L99$ & GP $\sigma$-$L90$ \\
+\midrule
+Branin 2D & $11.95 \pm 4.72$ & $0.85 \pm 0.05$ & $16.76 \pm 9.11$ & $61.77 \pm 51.79$ \\
+De Jong N.5 2D & $19.80 \pm 3.17$ & $0.90 \pm 0.01$ & $24.97 \pm 10.73$ & $42.77 \pm 12.76$ \\
+Holder 2D & $13.65 \pm 4.26$ & $0.86 \pm 0.04$ & $14.43 \pm 5.44$ & $35.41 \pm 17.83$ \\
+Levy 2D & $16.50 \pm 4.02$ & $0.84 \pm 0.06$ & $18.73 \pm 10.05$ & $119.85 \pm 139.23$ \\
+Michalewicz 5D & $18.80 \pm 3.06$ & $0.78 \pm 0.06$ & $24.41 \pm 8.50$ & $1778.19 \pm 1252.32$; $>4096$ for 8/20 \\
+Rosenbrock 5D & $20.80 \pm 1.96$ & $0.82 \pm 0.07$ & $35.44 \pm 14.95$ & $1283.35 \pm 831.49$; $>4096$ for 3/20 \\
+Schwefel 5D & $16.50 \pm 6.94$ & $0.79 \pm 0.06$ & $25.14 \pm 14.08$ & $1637.26 \pm 1023.08$; $>4096$ for 6/20 \\
+Hartmann 6D & $20.45 \pm 2.42$ & $0.77 \pm 0.07$ & $37.53 \pm 10.93$ & $3396.69 \pm 282.02$; $>4096$ for 18/20 \\
+\bottomrule
+\end{tabular}
+\end{table*}

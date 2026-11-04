@@ -1,0 +1,4 @@
+
+Started 2026-10-28T08:00:41.283222+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems hart6D --noise-ratio 0.1 --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+experimental_results/POPBO_paper_studies/regret/results_POPBO_hart6D_noise=0.01.csv exists, skipping ...

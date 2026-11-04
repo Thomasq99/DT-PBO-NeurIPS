@@ -1,0 +1,66 @@
+{
+  "n_users": 5000,
+  "budgets": [
+    9,
+    15,
+    20,
+    43
+  ],
+  "jobs": 16,
+  "base_seed": 42,
+  "seed_policy": "base_seed + zero-based user row",
+  "n_initial": 4,
+  "n_holdout": 1,
+  "sampling": "coverage initialization, then uniform without replacement",
+  "fitting": "independent refit at each reported budget; no active selection",
+  "tree_settings": {
+    "noise_prior_ratio": 0.1,
+    "min_split_score": 0,
+    "min_samples_split": 1,
+    "max_depth": 15,
+    "categorical_feature_indices": [
+      2
+    ],
+    "bounds": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4.5
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "std_ddof": 1,
+  "paired_ci": "normal 95% CI across users for DT minus score-scale",
+  "elapsed_seconds": 9.293870734982193,
+  "sha256": {
+    "/tmp/dt-pbo-sushi-data/sushi3.idata": "568d73580f82a9ffba7ee1a3750506a0517c9ce904eec41559fe4ab573911fde",
+    "/tmp/dt-pbo-sushi-data/sushi3a.5000.10.order": "c56da325c0f58f9a38bafc650ed699b48dd2fb9f6ad64ba61ffc288d1ae4cc24",
+    "use_cases/sushi_application/paired_static_score_baseline.py": "cc0bfe759df4082bc07b6f400fd6375780d6a39ac1c65899be77404cddf7a3fd",
+    "PC_BDT.py": "ea783c9f70ffd775d1a446461f0f01254be7f295a5eb8c400b9076068ed8cfba",
+    "use_cases/sushi_application/sushi_pref_no_user.py": "c9b0f19a1789a0fbb222210e526b8f7321ae551e9c01f067b8738e5828811d0c",
+    "use_cases/sushi_application/sushi_utils.py": "b3c89ae4c59a0a56a4ddcd1f38f2f4cb170ade491d4e5678d688710614ebce31"
+  }
+}

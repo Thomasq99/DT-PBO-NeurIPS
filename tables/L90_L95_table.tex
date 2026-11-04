@@ -1,0 +1,20 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering
+\caption{Complexity required for faithful GP-qEUBO distillation. $L90$ and $L95$ are linearly interpolated first crossings of 0.90 and 0.95 pairwise preference agreement; censored runs did not cross by the largest tested budget of 4096 leaves.}
+\label{tab:l90_l95}
+\begin{tabular}{lrrr}
+\toprule
+Problem & DT-PBO leaves & GP $L90$ & GP $L95$ \\
+\midrule
+Branin 2D & $11.95 \pm 4.72$ & $30.34 \pm 21.89$ & $122.20 \pm 99.04$ \\
+De Jong N.5 2D & $19.80 \pm 3.17$ & $22.31 \pm 4.24$ & $90.46 \pm 17.40$ \\
+Holder 2D & $13.65 \pm 4.26$ & $27.28 \pm 9.24$ & $110.36 \pm 42.63$ \\
+Levy 2D & $16.50 \pm 4.02$ & $58.22 \pm 64.84$ & $236.39 \pm 270.44$ \\
+Michalewicz 5D & $18.80 \pm 3.06$ & $653.52 \pm 901.07$ & $1787.62 \pm 1079.49$; $>4096$ for 13/20 \\
+Rosenbrock 5D & $20.80 \pm 1.96$ & $222.62 \pm 250.47$; $>4096$ for 2/20 & $3150.71 \pm 704.27$; $>4096$ for 14/20 \\
+Schwefel 5D & $16.50 \pm 6.94$ & $374.42 \pm 377.38$ & $2121.15 \pm 1052.92$; $>4096$ for 12/20 \\
+Hartmann 6D & $20.45 \pm 2.42$ & $1139.77 \pm 1199.12$; $>4096$ for 4/20 & $>4096$ (all) \\
+\bottomrule
+\end{tabular}
+\end{table}

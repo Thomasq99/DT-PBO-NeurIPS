@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-10-09T08:06:19.066038+00:00",
+  "config": {
+    "kernels": [
+      "rbf",
+      "matern32",
+      "matern12"
+    ],
+    "seeds": 20,
+    "iterations": 200,
+    "n_initial": 20,
+    "noise_ratio": 0.0,
+    "hparams": "default"
+  },
+  "sha256": {
+    "baselines_comparison/run_popbo.py": "4decab20481777331353cefe1ed8f5cd15b1a02131aa927f469b565707e3e704",
+    "baselines_comparison/popbo_kernels.py": "abc43025907af893779445604fe6a6d16bc5285a37e840bd168eb2bb207ef299",
+    "baselines_comparison/protocol.py": "8dc3485d949eb3992693d4071e6e0fae43325df1b00d706d4ba0e522e9618311",
+    "optimization_test_functions.py": "4a21f80e8d8aa49ce1526b4667dcdc1e3f0593054f0bf4964049daba12abdc6a",
+    "upstream_popbo/popbo.py": "8a7bd7f5ef2b99e6b9d68911397b1abe825d24771524b464c26e5b4a618f208d"
+  },
+  "python": "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]",
+  "executable": "~/miniconda3/envs/popbo_cmp/bin/python",
+  "versions": {
+    "casadi": "3.6.5",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.5"
+  },
+  "radial_epsilon": 1e-08
+}

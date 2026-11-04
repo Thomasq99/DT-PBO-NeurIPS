@@ -1,0 +1,505 @@
+
+Started 2026-10-28T10:09:41.346301+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems DeJong2D --noise-ratio 0.1 --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on DeJong2D (noise=0.15, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 14] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 16] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 6] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 10] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 15] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 14] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 18] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 1] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] DeJong2D: comparison 30/220 elapsed=18s rss=0.32GB
+[seed 8] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 14] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 1] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 18] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 4] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 0] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 6] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 11] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 7] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 5] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 13] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 10] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 9] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 16] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 17] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 15] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 12] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 3] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 2] DeJong2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 8] DeJong2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 18] DeJong2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 7] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 1] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 14] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 12] DeJong2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 4] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 11] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 17] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 9] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 10] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 15] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 0] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 19] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 16] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 5] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 13] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 3] DeJong2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 6] DeJong2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 7] DeJong2D: comparison 50/220 elapsed=64s rss=0.32GB
+[seed 2] DeJong2D: comparison 50/220 elapsed=65s rss=0.32GB
+[seed 18] DeJong2D: comparison 50/220 elapsed=67s rss=0.32GB
+[seed 8] DeJong2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 14] DeJong2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 17] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 12] DeJong2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 15] DeJong2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 13] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 9] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 16] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 1] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 5] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 0] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 19] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 11] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 4] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 3] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 10] DeJong2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 6] DeJong2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 2] DeJong2D: comparison 60/220 elapsed=120s rss=0.45GB
+[seed 7] DeJong2D: comparison 60/220 elapsed=121s rss=0.45GB
+[seed 18] DeJong2D: comparison 60/220 elapsed=123s rss=0.45GB
+[seed 9] DeJong2D: comparison 60/220 elapsed=124s rss=0.45GB
+[seed 12] DeJong2D: comparison 60/220 elapsed=127s rss=0.53GB
+[seed 8] DeJong2D: comparison 60/220 elapsed=127s rss=0.45GB
+[seed 14] DeJong2D: comparison 60/220 elapsed=127s rss=0.45GB
+[seed 5] DeJong2D: comparison 60/220 elapsed=129s rss=0.45GB
+[seed 3] DeJong2D: comparison 60/220 elapsed=129s rss=0.45GB
+[seed 17] DeJong2D: comparison 60/220 elapsed=130s rss=0.45GB
+[seed 15] DeJong2D: comparison 60/220 elapsed=130s rss=0.53GB
+[seed 16] DeJong2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 13] DeJong2D: comparison 60/220 elapsed=132s rss=0.45GB
+[seed 4] DeJong2D: comparison 60/220 elapsed=132s rss=0.45GB
+[seed 1] DeJong2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 11] DeJong2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 19] DeJong2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 10] DeJong2D: comparison 60/220 elapsed=137s rss=0.53GB
+[seed 0] DeJong2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 6] DeJong2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 7] DeJong2D: comparison 70/220 elapsed=202s rss=0.45GB
+[seed 9] DeJong2D: comparison 70/220 elapsed=202s rss=0.45GB
+[seed 2] DeJong2D: comparison 70/220 elapsed=204s rss=0.45GB
+[seed 18] DeJong2D: comparison 70/220 elapsed=205s rss=0.45GB
+[seed 16] DeJong2D: comparison 70/220 elapsed=206s rss=0.45GB
+[seed 12] DeJong2D: comparison 70/220 elapsed=206s rss=0.53GB
+[seed 15] DeJong2D: comparison 70/220 elapsed=207s rss=0.45GB
+[seed 3] DeJong2D: comparison 70/220 elapsed=208s rss=0.45GB
+[seed 4] DeJong2D: comparison 70/220 elapsed=211s rss=0.45GB
+[seed 14] DeJong2D: comparison 70/220 elapsed=211s rss=0.45GB
+[seed 13] DeJong2D: comparison 70/220 elapsed=213s rss=0.45GB
+[seed 5] DeJong2D: comparison 70/220 elapsed=218s rss=0.45GB
+[seed 19] DeJong2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 10] DeJong2D: comparison 70/220 elapsed=220s rss=0.53GB
+[seed 8] DeJong2D: comparison 70/220 elapsed=221s rss=0.45GB
+[seed 6] DeJong2D: comparison 70/220 elapsed=221s rss=0.45GB
+[seed 0] DeJong2D: comparison 70/220 elapsed=223s rss=0.45GB
+[seed 1] DeJong2D: comparison 70/220 elapsed=225s rss=0.45GB
+[seed 17] DeJong2D: comparison 70/220 elapsed=225s rss=0.45GB
+[seed 11] DeJong2D: comparison 70/220 elapsed=225s rss=0.45GB
+[seed 9] DeJong2D: comparison 80/220 elapsed=309s rss=0.45GB
+[seed 18] DeJong2D: comparison 80/220 elapsed=316s rss=0.45GB
+[seed 13] DeJong2D: comparison 80/220 elapsed=318s rss=0.45GB
+[seed 4] DeJong2D: comparison 80/220 elapsed=322s rss=0.45GB
+[seed 16] DeJong2D: comparison 80/220 elapsed=323s rss=0.45GB
+[seed 3] DeJong2D: comparison 80/220 elapsed=327s rss=0.45GB
+[seed 14] DeJong2D: comparison 80/220 elapsed=331s rss=0.45GB
+[seed 10] DeJong2D: comparison 80/220 elapsed=334s rss=0.53GB
+[seed 7] DeJong2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 15] DeJong2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 0] DeJong2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 5] DeJong2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 1] DeJong2D: comparison 80/220 elapsed=338s rss=0.45GB
+[seed 2] DeJong2D: comparison 80/220 elapsed=339s rss=0.45GB
+[seed 12] DeJong2D: comparison 80/220 elapsed=341s rss=0.45GB
+[seed 19] DeJong2D: comparison 80/220 elapsed=345s rss=0.45GB
+[seed 11] DeJong2D: comparison 80/220 elapsed=346s rss=0.45GB
+[seed 8] DeJong2D: comparison 80/220 elapsed=346s rss=0.45GB
+[seed 6] DeJong2D: comparison 80/220 elapsed=350s rss=0.45GB
+[seed 17] DeJong2D: comparison 80/220 elapsed=353s rss=0.45GB
+[seed 9] DeJong2D: comparison 90/220 elapsed=482s rss=1.00GB
+[seed 13] DeJong2D: comparison 90/220 elapsed=488s rss=1.00GB
+[seed 16] DeJong2D: comparison 90/220 elapsed=489s rss=1.00GB
+[seed 18] DeJong2D: comparison 90/220 elapsed=493s rss=1.00GB
+[seed 14] DeJong2D: comparison 90/220 elapsed=494s rss=1.00GB
+[seed 4] DeJong2D: comparison 90/220 elapsed=494s rss=1.00GB
+[seed 10] DeJong2D: comparison 90/220 elapsed=505s rss=1.00GB
+[seed 5] DeJong2D: comparison 90/220 elapsed=506s rss=1.00GB
+[seed 0] DeJong2D: comparison 90/220 elapsed=510s rss=1.00GB
+[seed 7] DeJong2D: comparison 90/220 elapsed=511s rss=1.00GB
+[seed 2] DeJong2D: comparison 90/220 elapsed=513s rss=1.00GB
+[seed 15] DeJong2D: comparison 90/220 elapsed=514s rss=1.00GB
+[seed 11] DeJong2D: comparison 90/220 elapsed=517s rss=1.00GB
+[seed 3] DeJong2D: comparison 90/220 elapsed=517s rss=1.00GB
+[seed 1] DeJong2D: comparison 90/220 elapsed=523s rss=1.00GB
+[seed 8] DeJong2D: comparison 90/220 elapsed=528s rss=1.00GB
+[seed 19] DeJong2D: comparison 90/220 elapsed=534s rss=1.00GB
+[seed 12] DeJong2D: comparison 90/220 elapsed=534s rss=1.00GB
+[seed 17] DeJong2D: comparison 90/220 elapsed=541s rss=1.00GB
+[seed 6] DeJong2D: comparison 90/220 elapsed=559s rss=1.00GB
+[seed 16] DeJong2D: comparison 100/220 elapsed=696s rss=1.00GB
+[seed 9] DeJong2D: comparison 100/220 elapsed=696s rss=1.00GB
+[seed 13] DeJong2D: comparison 100/220 elapsed=697s rss=1.00GB
+[seed 18] DeJong2D: comparison 100/220 elapsed=700s rss=1.00GB
+[seed 4] DeJong2D: comparison 100/220 elapsed=700s rss=1.00GB
+[seed 5] DeJong2D: comparison 100/220 elapsed=702s rss=1.00GB
+[seed 14] DeJong2D: comparison 100/220 elapsed=706s rss=1.00GB
+[seed 10] DeJong2D: comparison 100/220 elapsed=708s rss=1.00GB
+[seed 11] DeJong2D: comparison 100/220 elapsed=715s rss=1.00GB
+[seed 0] DeJong2D: comparison 100/220 elapsed=717s rss=1.00GB
+[seed 7] DeJong2D: comparison 100/220 elapsed=719s rss=1.00GB
+[seed 8] DeJong2D: comparison 100/220 elapsed=724s rss=1.00GB
+[seed 2] DeJong2D: comparison 100/220 elapsed=730s rss=1.00GB
+[seed 1] DeJong2D: comparison 100/220 elapsed=731s rss=1.00GB
+[seed 3] DeJong2D: comparison 100/220 elapsed=735s rss=1.00GB
+[seed 15] DeJong2D: comparison 100/220 elapsed=736s rss=1.00GB
+[seed 12] DeJong2D: comparison 100/220 elapsed=743s rss=1.00GB
+[seed 19] DeJong2D: comparison 100/220 elapsed=748s rss=1.00GB
+[seed 17] DeJong2D: comparison 100/220 elapsed=749s rss=1.00GB
+[seed 6] DeJong2D: comparison 100/220 elapsed=769s rss=1.00GB
+[seed 13] DeJong2D: comparison 110/220 elapsed=964s rss=1.00GB
+[seed 9] DeJong2D: comparison 110/220 elapsed=968s rss=1.00GB
+[seed 5] DeJong2D: comparison 110/220 elapsed=971s rss=1.00GB
+[seed 4] DeJong2D: comparison 110/220 elapsed=978s rss=1.00GB
+[seed 11] DeJong2D: comparison 110/220 elapsed=980s rss=1.00GB
+[seed 10] DeJong2D: comparison 110/220 elapsed=983s rss=1.00GB
+[seed 18] DeJong2D: comparison 110/220 elapsed=983s rss=1.00GB
+[seed 16] DeJong2D: comparison 110/220 elapsed=984s rss=1.00GB
+[seed 7] DeJong2D: comparison 110/220 elapsed=988s rss=1.00GB
+[seed 0] DeJong2D: comparison 110/220 elapsed=989s rss=1.00GB
+[seed 14] DeJong2D: comparison 110/220 elapsed=991s rss=1.00GB
+[seed 2] DeJong2D: comparison 110/220 elapsed=1006s rss=1.00GB
+[seed 12] DeJong2D: comparison 110/220 elapsed=1006s rss=1.00GB
+[seed 8] DeJong2D: comparison 110/220 elapsed=1007s rss=1.00GB
+[seed 1] DeJong2D: comparison 110/220 elapsed=1008s rss=1.00GB
+[seed 3] DeJong2D: comparison 110/220 elapsed=1017s rss=1.00GB
+[seed 17] DeJong2D: comparison 110/220 elapsed=1023s rss=1.00GB
+[seed 15] DeJong2D: comparison 110/220 elapsed=1023s rss=1.00GB
+[seed 19] DeJong2D: comparison 110/220 elapsed=1029s rss=1.00GB
+[seed 6] DeJong2D: comparison 110/220 elapsed=1038s rss=1.00GB
+[seed 13] DeJong2D: comparison 120/220 elapsed=1341s rss=1.91GB
+[seed 9] DeJong2D: comparison 120/220 elapsed=1341s rss=1.91GB
+[seed 5] DeJong2D: comparison 120/220 elapsed=1349s rss=1.91GB
+[seed 11] DeJong2D: comparison 120/220 elapsed=1350s rss=1.91GB
+[seed 4] DeJong2D: comparison 120/220 elapsed=1350s rss=1.90GB
+[seed 7] DeJong2D: comparison 120/220 elapsed=1359s rss=1.91GB
+[seed 16] DeJong2D: comparison 120/220 elapsed=1366s rss=1.91GB
+[seed 8] DeJong2D: comparison 120/220 elapsed=1366s rss=1.91GB
+[seed 14] DeJong2D: comparison 120/220 elapsed=1366s rss=1.91GB
+[seed 18] DeJong2D: comparison 120/220 elapsed=1372s rss=1.91GB
+[seed 10] DeJong2D: comparison 120/220 elapsed=1375s rss=1.91GB
+[seed 1] DeJong2D: comparison 120/220 elapsed=1378s rss=1.91GB
+[seed 0] DeJong2D: comparison 120/220 elapsed=1380s rss=1.91GB
+[seed 12] DeJong2D: comparison 120/220 elapsed=1390s rss=1.91GB
+[seed 2] DeJong2D: comparison 120/220 elapsed=1390s rss=1.91GB
+[seed 17] DeJong2D: comparison 120/220 elapsed=1391s rss=1.91GB
+[seed 3] DeJong2D: comparison 120/220 elapsed=1397s rss=1.91GB
+[seed 6] DeJong2D: comparison 120/220 elapsed=1422s rss=1.91GB
+[seed 15] DeJong2D: comparison 120/220 elapsed=1423s rss=1.91GB
+[seed 19] DeJong2D: comparison 120/220 elapsed=1430s rss=1.91GB
+[seed 4] DeJong2D: comparison 130/220 elapsed=1771s rss=1.91GB
+[seed 9] DeJong2D: comparison 130/220 elapsed=1773s rss=1.91GB
+[seed 11] DeJong2D: comparison 130/220 elapsed=1783s rss=1.91GB
+[seed 13] DeJong2D: comparison 130/220 elapsed=1785s rss=1.91GB
+[seed 18] DeJong2D: comparison 130/220 elapsed=1794s rss=1.91GB
+[seed 7] DeJong2D: comparison 130/220 elapsed=1804s rss=1.91GB
+[seed 5] DeJong2D: comparison 130/220 elapsed=1804s rss=1.91GB
+[seed 12] DeJong2D: comparison 130/220 elapsed=1829s rss=1.91GB
+[seed 8] DeJong2D: comparison 130/220 elapsed=1829s rss=1.91GB
+[seed 16] DeJong2D: comparison 130/220 elapsed=1830s rss=1.91GB
+[seed 14] DeJong2D: comparison 130/220 elapsed=1833s rss=1.91GB
+[seed 2] DeJong2D: comparison 130/220 elapsed=1833s rss=1.91GB
+[seed 0] DeJong2D: comparison 130/220 elapsed=1836s rss=1.91GB
+[seed 3] DeJong2D: comparison 130/220 elapsed=1836s rss=1.91GB
+[seed 10] DeJong2D: comparison 130/220 elapsed=1836s rss=1.91GB
+[seed 1] DeJong2D: comparison 130/220 elapsed=1839s rss=1.91GB
+[seed 17] DeJong2D: comparison 130/220 elapsed=1862s rss=1.91GB
+[seed 15] DeJong2D: comparison 130/220 elapsed=1880s rss=1.91GB
+[seed 19] DeJong2D: comparison 130/220 elapsed=1886s rss=1.91GB
+[seed 6] DeJong2D: comparison 130/220 elapsed=1895s rss=1.91GB
+[seed 18] DeJong2D: comparison 140/220 elapsed=2437s rss=3.36GB
+[seed 13] DeJong2D: comparison 140/220 elapsed=2445s rss=3.36GB
+[seed 4] DeJong2D: comparison 140/220 elapsed=2453s rss=3.36GB
+[seed 9] DeJong2D: comparison 140/220 elapsed=2455s rss=3.36GB
+[seed 8] DeJong2D: comparison 140/220 elapsed=2457s rss=3.36GB
+[seed 11] DeJong2D: comparison 140/220 elapsed=2465s rss=3.36GB
+[seed 0] DeJong2D: comparison 140/220 elapsed=2477s rss=3.36GB
+[seed 3] DeJong2D: comparison 140/220 elapsed=2494s rss=3.36GB
+[seed 7] DeJong2D: comparison 140/220 elapsed=2495s rss=3.36GB
+[seed 10] DeJong2D: comparison 140/220 elapsed=2501s rss=3.36GB
+[seed 14] DeJong2D: comparison 140/220 elapsed=2502s rss=3.36GB
+[seed 5] DeJong2D: comparison 140/220 elapsed=2504s rss=3.36GB
+[seed 16] DeJong2D: comparison 140/220 elapsed=2506s rss=3.36GB
+[seed 2] DeJong2D: comparison 140/220 elapsed=2509s rss=3.36GB
+[seed 12] DeJong2D: comparison 140/220 elapsed=2511s rss=3.36GB
+[seed 1] DeJong2D: comparison 140/220 elapsed=2519s rss=3.36GB
+[seed 17] DeJong2D: comparison 140/220 elapsed=2521s rss=3.36GB
+[seed 15] DeJong2D: comparison 140/220 elapsed=2533s rss=3.36GB
+[seed 6] DeJong2D: comparison 140/220 elapsed=2547s rss=3.36GB
+[seed 19] DeJong2D: comparison 140/220 elapsed=2552s rss=3.36GB
+[seed 9] DeJong2D: comparison 150/220 elapsed=3054s rss=2.27GB
+[seed 18] DeJong2D: comparison 150/220 elapsed=3062s rss=2.27GB
+[seed 13] DeJong2D: comparison 150/220 elapsed=3074s rss=2.27GB
+[seed 4] DeJong2D: comparison 150/220 elapsed=3091s rss=2.27GB
+[seed 8] DeJong2D: comparison 150/220 elapsed=3104s rss=2.27GB
+[seed 11] DeJong2D: comparison 150/220 elapsed=3107s rss=2.27GB
+[seed 0] DeJong2D: comparison 150/220 elapsed=3107s rss=2.27GB
+[seed 7] DeJong2D: comparison 150/220 elapsed=3138s rss=2.27GB
+[seed 14] DeJong2D: comparison 150/220 elapsed=3140s rss=2.27GB
+[seed 16] DeJong2D: comparison 150/220 elapsed=3156s rss=2.27GB
+[seed 2] DeJong2D: comparison 150/220 elapsed=3156s rss=2.27GB
+[seed 5] DeJong2D: comparison 150/220 elapsed=3157s rss=2.27GB
+[seed 10] DeJong2D: comparison 150/220 elapsed=3160s rss=2.27GB
+[seed 3] DeJong2D: comparison 150/220 elapsed=3169s rss=2.27GB
+[seed 17] DeJong2D: comparison 150/220 elapsed=3174s rss=2.27GB
+[seed 12] DeJong2D: comparison 150/220 elapsed=3176s rss=3.36GB
+[seed 1] DeJong2D: comparison 150/220 elapsed=3181s rss=2.27GB
+[seed 15] DeJong2D: comparison 150/220 elapsed=3196s rss=2.27GB
+[seed 6] DeJong2D: comparison 150/220 elapsed=3197s rss=3.36GB
+[seed 19] DeJong2D: comparison 150/220 elapsed=3209s rss=2.27GB
+[seed 9] DeJong2D: comparison 160/220 elapsed=3775s rss=2.27GB
+[seed 18] DeJong2D: comparison 160/220 elapsed=3828s rss=2.27GB
+[seed 8] DeJong2D: comparison 160/220 elapsed=3862s rss=2.27GB
+[seed 4] DeJong2D: comparison 160/220 elapsed=3865s rss=2.27GB
+[seed 0] DeJong2D: comparison 160/220 elapsed=3867s rss=2.27GB
+[seed 13] DeJong2D: comparison 160/220 elapsed=3880s rss=2.27GB
+[seed 11] DeJong2D: comparison 160/220 elapsed=3883s rss=2.27GB
+[seed 5] DeJong2D: comparison 160/220 elapsed=3913s rss=2.27GB
+[seed 7] DeJong2D: comparison 160/220 elapsed=3921s rss=2.27GB
+[seed 14] DeJong2D: comparison 160/220 elapsed=3925s rss=2.27GB
+[seed 2] DeJong2D: comparison 160/220 elapsed=3930s rss=2.27GB
+[seed 10] DeJong2D: comparison 160/220 elapsed=3934s rss=2.27GB
+[seed 12] DeJong2D: comparison 160/220 elapsed=3936s rss=3.36GB
+[seed 17] DeJong2D: comparison 160/220 elapsed=3950s rss=2.27GB
+[seed 3] DeJong2D: comparison 160/220 elapsed=3951s rss=2.27GB
+[seed 16] DeJong2D: comparison 160/220 elapsed=3954s rss=2.27GB
+[seed 19] DeJong2D: comparison 160/220 elapsed=3969s rss=2.27GB
+[seed 1] DeJong2D: comparison 160/220 elapsed=3976s rss=2.27GB
+[seed 15] DeJong2D: comparison 160/220 elapsed=3985s rss=2.27GB
+[seed 6] DeJong2D: comparison 160/220 elapsed=4000s rss=3.36GB
+[seed 9] DeJong2D: comparison 170/220 elapsed=4792s rss=5.48GB
+[seed 18] DeJong2D: comparison 170/220 elapsed=4839s rss=5.48GB
+[seed 0] DeJong2D: comparison 170/220 elapsed=4857s rss=5.48GB
+[seed 8] DeJong2D: comparison 170/220 elapsed=4891s rss=5.49GB
+[seed 4] DeJong2D: comparison 170/220 elapsed=4928s rss=5.48GB
+[seed 11] DeJong2D: comparison 170/220 elapsed=4936s rss=5.48GB
+[seed 5] DeJong2D: comparison 170/220 elapsed=4952s rss=1.91GB
+[seed 13] DeJong2D: comparison 170/220 elapsed=4952s rss=5.48GB
+[seed 14] DeJong2D: comparison 170/220 elapsed=4966s rss=5.48GB
+[seed 19] DeJong2D: comparison 170/220 elapsed=4968s rss=1.95GB
+[seed 2] DeJong2D: comparison 170/220 elapsed=4978s rss=1.96GB
+[seed 3] DeJong2D: comparison 170/220 elapsed=4980s rss=3.27GB
+[seed 10] DeJong2D: comparison 170/220 elapsed=4982s rss=5.48GB
+[seed 7] DeJong2D: comparison 170/220 elapsed=4984s rss=3.27GB
+[seed 12] DeJong2D: comparison 170/220 elapsed=5000s rss=1.91GB
+[seed 15] DeJong2D: comparison 170/220 elapsed=5028s rss=1.93GB
+[seed 16] DeJong2D: comparison 170/220 elapsed=5028s rss=3.27GB
+[seed 17] DeJong2D: comparison 170/220 elapsed=5030s rss=5.48GB
+[seed 6] DeJong2D: comparison 170/220 elapsed=5055s rss=3.27GB
+[seed 1] DeJong2D: comparison 170/220 elapsed=5062s rss=5.48GB
+[seed 9] DeJong2D: comparison 180/220 elapsed=5828s rss=2.23GB
+[seed 18] DeJong2D: comparison 180/220 elapsed=5875s rss=5.48GB
+[seed 0] DeJong2D: comparison 180/220 elapsed=5918s rss=5.48GB
+[seed 8] DeJong2D: comparison 180/220 elapsed=5936s rss=3.27GB
+[seed 4] DeJong2D: comparison 180/220 elapsed=5991s rss=5.48GB
+[seed 11] DeJong2D: comparison 180/220 elapsed=5997s rss=5.48GB
+[seed 19] DeJong2D: comparison 180/220 elapsed=6016s rss=1.95GB
+[seed 13] DeJong2D: comparison 180/220 elapsed=6021s rss=5.48GB
+[seed 5] DeJong2D: comparison 180/220 elapsed=6024s rss=1.91GB
+[seed 7] DeJong2D: comparison 180/220 elapsed=6038s rss=1.91GB
+[seed 2] DeJong2D: comparison 180/220 elapsed=6044s rss=1.96GB
+[seed 3] DeJong2D: comparison 180/220 elapsed=6048s rss=3.27GB
+[seed 10] DeJong2D: comparison 180/220 elapsed=6066s rss=5.48GB
+[seed 12] DeJong2D: comparison 180/220 elapsed=6079s rss=1.91GB
+[seed 14] DeJong2D: comparison 180/220 elapsed=6081s rss=5.48GB
+[seed 1] DeJong2D: comparison 180/220 elapsed=6095s rss=5.48GB
+[seed 16] DeJong2D: comparison 180/220 elapsed=6103s rss=3.27GB
+[seed 17] DeJong2D: comparison 180/220 elapsed=6106s rss=5.48GB
+[seed 15] DeJong2D: comparison 180/220 elapsed=6119s rss=1.93GB
+[seed 6] DeJong2D: comparison 180/220 elapsed=6133s rss=3.27GB
+[seed 9] DeJong2D: comparison 190/220 elapsed=7041s rss=2.23GB
+[seed 18] DeJong2D: comparison 190/220 elapsed=7066s rss=3.27GB
+[seed 0] DeJong2D: comparison 190/220 elapsed=7151s rss=5.48GB
+[seed 8] DeJong2D: comparison 190/220 elapsed=7195s rss=3.27GB
+[seed 4] DeJong2D: comparison 190/220 elapsed=7246s rss=5.48GB
+[seed 5] DeJong2D: comparison 190/220 elapsed=7254s rss=1.91GB
+[seed 19] DeJong2D: comparison 190/220 elapsed=7259s rss=1.95GB
+[seed 13] DeJong2D: comparison 190/220 elapsed=7259s rss=5.48GB
+[seed 11] DeJong2D: comparison 190/220 elapsed=7270s rss=5.48GB
+[seed 2] DeJong2D: comparison 190/220 elapsed=7293s rss=1.96GB
+[seed 7] DeJong2D: comparison 190/220 elapsed=7308s rss=1.91GB
+[seed 10] DeJong2D: comparison 190/220 elapsed=7309s rss=3.27GB
+[seed 3] DeJong2D: comparison 190/220 elapsed=7328s rss=3.27GB
+[seed 12] DeJong2D: comparison 190/220 elapsed=7344s rss=1.91GB
+[seed 6] DeJong2D: comparison 190/220 elapsed=7358s rss=3.27GB
+[seed 1] DeJong2D: comparison 190/220 elapsed=7363s rss=5.48GB
+[seed 14] DeJong2D: comparison 190/220 elapsed=7378s rss=5.48GB
+[seed 17] DeJong2D: comparison 190/220 elapsed=7378s rss=3.27GB
+[seed 16] DeJong2D: comparison 190/220 elapsed=7387s rss=3.27GB
+[seed 15] DeJong2D: comparison 190/220 elapsed=7403s rss=1.93GB
+[seed 9] DeJong2D: comparison 200/220 elapsed=8663s rss=5.78GB
+[seed 18] DeJong2D: comparison 200/220 elapsed=8664s rss=5.78GB
+[seed 0] DeJong2D: comparison 200/220 elapsed=8789s rss=8.41GB
+[seed 8] DeJong2D: comparison 200/220 elapsed=8857s rss=8.41GB
+[seed 5] DeJong2D: comparison 200/220 elapsed=8873s rss=8.41GB
+[seed 11] DeJong2D: comparison 200/220 elapsed=8911s rss=8.41GB
+[seed 4] DeJong2D: comparison 200/220 elapsed=8926s rss=5.78GB
+[seed 19] DeJong2D: comparison 200/220 elapsed=8927s rss=5.78GB
+[seed 13] DeJong2D: comparison 200/220 elapsed=8928s rss=5.78GB
+[seed 2] DeJong2D: comparison 200/220 elapsed=8951s rss=5.78GB
+[seed 7] DeJong2D: comparison 200/220 elapsed=8977s rss=8.41GB
+[seed 10] DeJong2D: comparison 200/220 elapsed=8987s rss=5.78GB
+[seed 3] DeJong2D: comparison 200/220 elapsed=9000s rss=5.78GB
+[seed 12] DeJong2D: comparison 200/220 elapsed=9001s rss=5.78GB
+[seed 6] DeJong2D: comparison 200/220 elapsed=9023s rss=5.78GB
+[seed 1] DeJong2D: comparison 200/220 elapsed=9029s rss=5.78GB
+[seed 14] DeJong2D: comparison 200/220 elapsed=9043s rss=5.78GB
+[seed 15] DeJong2D: comparison 200/220 elapsed=9070s rss=8.41GB
+[seed 17] DeJong2D: comparison 200/220 elapsed=9083s rss=5.78GB
+[seed 16] DeJong2D: comparison 200/220 elapsed=9089s rss=5.78GB
+[seed 9] DeJong2D: comparison 210/220 elapsed=10368s rss=5.78GB
+[seed 18] DeJong2D: comparison 210/220 elapsed=10394s rss=5.78GB
+[seed 0] DeJong2D: comparison 210/220 elapsed=10526s rss=8.41GB
+[seed 8] DeJong2D: comparison 210/220 elapsed=10569s rss=8.41GB
+[seed 5] DeJong2D: comparison 210/220 elapsed=10585s rss=8.41GB
+[seed 13] DeJong2D: comparison 210/220 elapsed=10625s rss=5.78GB
+[seed 11] DeJong2D: comparison 210/220 elapsed=10679s rss=8.41GB
+[seed 19] DeJong2D: comparison 210/220 elapsed=10687s rss=5.78GB
+[seed 4] DeJong2D: comparison 210/220 elapsed=10696s rss=5.78GB
+[seed 3] DeJong2D: comparison 210/220 elapsed=10705s rss=5.78GB
+[seed 2] DeJong2D: comparison 210/220 elapsed=10706s rss=5.78GB
+[seed 10] DeJong2D: comparison 210/220 elapsed=10720s rss=5.78GB
+[seed 7] DeJong2D: comparison 210/220 elapsed=10725s rss=8.41GB
+[seed 12] DeJong2D: comparison 210/220 elapsed=10736s rss=5.78GB
+[seed 6] DeJong2D: comparison 210/220 elapsed=10748s rss=5.78GB
+[seed 1] DeJong2D: comparison 210/220 elapsed=10764s rss=5.78GB
+[seed 14] DeJong2D: comparison 210/220 elapsed=10789s rss=5.78GB
+[seed 15] DeJong2D: comparison 210/220 elapsed=10795s rss=8.41GB
+[seed 17] DeJong2D: comparison 210/220 elapsed=10842s rss=5.78GB
+[seed 16] DeJong2D: comparison 210/220 elapsed=10849s rss=5.78GB
+[seed 9] DeJong2D: comparison 220/220 elapsed=12381s rss=5.78GB
+  [DeJong2D] seed 9 done (1/20)
+[seed 18] DeJong2D: comparison 220/220 elapsed=12382s rss=5.78GB
+  [DeJong2D] seed 18 done (2/20)
+[seed 0] DeJong2D: comparison 220/220 elapsed=12501s rss=8.41GB
+  [DeJong2D] seed 0 done (3/20)
+[seed 8] DeJong2D: comparison 220/220 elapsed=12551s rss=8.41GB
+  [DeJong2D] seed 8 done (4/20)
+[seed 13] DeJong2D: comparison 220/220 elapsed=12633s rss=5.78GB
+  [DeJong2D] seed 13 done (5/20)
+[seed 5] DeJong2D: comparison 220/220 elapsed=12675s rss=8.41GB
+  [DeJong2D] seed 5 done (6/20)
+[seed 19] DeJong2D: comparison 220/220 elapsed=12683s rss=5.78GB
+  [DeJong2D] seed 19 done (7/20)
+[seed 11] DeJong2D: comparison 220/220 elapsed=12710s rss=8.41GB
+  [DeJong2D] seed 11 done (8/20)
+[seed 2] DeJong2D: comparison 220/220 elapsed=12724s rss=5.78GB
+  [DeJong2D] seed 2 done (9/20)
+[seed 3] DeJong2D: comparison 220/220 elapsed=12733s rss=5.78GB
+  [DeJong2D] seed 3 done (10/20)
+[seed 1] DeJong2D: comparison 220/220 elapsed=12765s rss=5.78GB
+  [DeJong2D] seed 1 done (11/20)
+[seed 15] DeJong2D: comparison 220/220 elapsed=12779s rss=8.41GB
+  [DeJong2D] seed 15 done (12/20)
+[seed 6] DeJong2D: comparison 220/220 elapsed=12797s rss=5.78GB
+  [DeJong2D] seed 6 done (13/20)
+[seed 12] DeJong2D: comparison 220/220 elapsed=12803s rss=5.78GB
+  [DeJong2D] seed 12 done (14/20)
+[seed 10] DeJong2D: comparison 220/220 elapsed=12812s rss=5.78GB
+  [DeJong2D] seed 10 done (15/20)
+[seed 7] DeJong2D: comparison 220/220 elapsed=12819s rss=8.41GB
+  [DeJong2D] seed 7 done (16/20)
+[seed 4] DeJong2D: comparison 220/220 elapsed=12819s rss=5.78GB
+  [DeJong2D] seed 4 done (17/20)
+[seed 14] DeJong2D: comparison 220/220 elapsed=12904s rss=5.78GB
+  [DeJong2D] seed 14 done (18/20)
+[seed 17] DeJong2D: comparison 220/220 elapsed=12928s rss=5.78GB
+  [DeJong2D] seed 17 done (19/20)
+[seed 16] DeJong2D: comparison 220/220 elapsed=12977s rss=5.78GB
+  [DeJong2D] seed 16 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_DeJong2D_noise=0.15.csv

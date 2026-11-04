@@ -1,0 +1,306 @@
+{
+  "schema_version": "e2ba2eb58e6ea527",
+  "features": [
+    {
+      "name": "symptom_trajectory",
+      "type": "categorical",
+      "extraction_instruction": "Identify explicit trajectory language for the current issue. Use not_specified when no comparison with prior state is given.",
+      "allowed_values": [
+        "rapidly_worsening",
+        "worsening",
+        "stable",
+        "improving",
+        "fluctuating",
+        "resolved",
+        "not_specified"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "The rationales often separate active deterioration from stable or resolved complaints. Worsening symptoms, spreading rash, progressive swelling, or escalating neck pain carry more urgency than symptoms that are stable, improving, or already resolved."
+    },
+    {
+      "name": "red_flag_syndrome",
+      "type": "multi_hot",
+      "extraction_instruction": "Identify explicit or strongly implied red-flag syndromes in the current complaint. Do not mark a value for a remote history unless it is relevant to the current message.",
+      "allowed_values": [
+        "acute_neuromuscular_weakness",
+        "new_neurologic_deficit",
+        "syncope_or_near_syncope",
+        "neck_stiffness_with_throat_symptoms",
+        "systemic_febrile_illness",
+        "respiratory_distress_or_wheezing",
+        "chest_pain_or_possible_arrhythmia",
+        "new_bilateral_leg_edema",
+        "anaphylaxis_or_airway_allergy",
+        "significant_fall_or_trauma",
+        "rapidly_spreading_rash",
+        "possible_dehydration_or_poor_intake"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "These syndromes account for the strongest high-certainty rationales: acute weakness, syncope/presyncope, neck stiffness with sore throat, fever/chills, dyspnea/wheezing, cardiac symptoms, bilateral edema, anaphylaxis, traumatic injury, and rapidly evolving rash."
+    },
+    {
+      "name": "vascular_thrombotic_risk_context",
+      "type": "multi_hot",
+      "extraction_instruction": "Extract vascular or thrombotic risk factors relevant to the current complaint.",
+      "allowed_values": [
+        "prior_dvt_or_pe",
+        "known_jugular_or_unusual_site_thrombosis",
+        "anticoagulant_use",
+        "recent_flight_or_immobility",
+        "varicose_or_venous_disease",
+        "recent_surgery_or_hospitalization",
+        "active_or_recent_cancer",
+        "new_unilateral_limb_symptom"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Several prioritizations hinge on prior PE/DVT, internal jugular thrombosis, anticoagulation, flights, cancer history, or vascular disease changing how to interpret rash, limb symptoms, neck pain, swelling, syncope, or dyspnea."
+    },
+    {
+      "name": "infection_risk_context",
+      "type": "multi_hot",
+      "extraction_instruction": "Extract infection-related vulnerability or exposure context from the EHR and current message.",
+      "allowed_values": [
+        "immunosuppressive_medication",
+        "chronic_steroid_use",
+        "diabetes_or_obesity",
+        "recent_urinary_or_genital_infection",
+        "recent_respiratory_infection",
+        "contagion_or_household_exposure_concern",
+        "possible_deep_neck_or_meningeal_source",
+        "older_age_with_fever"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "The expert rationales give special weight to fever, sore throat, neck stiffness, sweats, body aches, dysuria history, immunosuppression, chronic steroids, obesity/diabetes, and contagion questions because they affect both urgency and management."
+    },
+    {
+      "name": "medication_complication_context",
+      "type": "multi_hot",
+      "extraction_instruction": "Mark medications or medication classes in the EHR/message that could plausibly contribute to the current complaint or increase triage risk.",
+      "allowed_values": [
+        "sedating_or_fall_risk_medication",
+        "anticoagulant_or_bleeding_risk",
+        "steroid_or_immunosuppressant",
+        "beta_blocker_or_rate_control",
+        "diuretic_or_electrolyte_affecting",
+        "ace_arb_or_potassium_affecting",
+        "statin_or_myopathy_risk",
+        "gabapentinoid_or_edema_sedation_risk",
+        "glp1_or_metabolic_medication",
+        "polypharmacy"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Medication context is repeatedly cited as a reason to escalate or reinterpret symptoms, including benzodiazepines, cyclobenzaprine, prednisone, ixekizumab, anticoagulants, metoprolol, spironolactone, losartan, gabapentin, statins, and GLP-1 therapy."
+    },
+    {
+      "name": "comorbidity_burden",
+      "type": "ordinal",
+      "extraction_instruction": "Estimate the burden of clinically relevant chronic disease for triage. Count only conditions that materially affect risk for the current complaint.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [
+        "none_or_minimal",
+        "single_relevant_condition",
+        "multiple_relevant_conditions",
+        "severe_multisystem"
+      ],
+      "rationale": "The explanations repeatedly favor patients with multiple relevant comorbidities over patients with isolated low-risk complaints, especially when age, heart disease, lung disease, anemia, diabetes, cancer, thrombosis, CKD, or immunosuppression are present."
+    },
+    {
+      "name": "frailty_or_fall_harm_risk",
+      "type": "ordinal",
+      "extraction_instruction": "Assess risk of fall or harm from reduced mobility using current symptoms, age, medications, and EHR context.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [
+        "none",
+        "mild",
+        "moderate",
+        "high"
+      ],
+      "rationale": "Falls and fall consequences recur across acute weakness, sedating medications, syncope, presyncope, delayed traumatic pain, alcoholism history, obesity, elderly age, and neuromuscular disease."
+    },
+    {
+      "name": "diagnostic_uncertainty",
+      "type": "ordinal",
+      "extraction_instruction": "Estimate how broad or consequential the differential diagnosis is for the current complaint based on explicit symptoms and EHR context.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [
+        "low",
+        "moderate",
+        "high"
+      ],
+      "rationale": "Expert reasoning frequently prioritizes cases because serious etiologies must be excluded: stroke/cord pathology, meningitis, thrombosis, heart failure, arrhythmia, PE, pneumonia, anemia, adrenal suppression, malignancy, or occult fracture."
+    },
+    {
+      "name": "patient_requested_action",
+      "type": "categorical",
+      "extraction_instruction": "Classify the most time-sensitive action explicitly requested by the patient or sender.",
+      "allowed_values": [
+        "same_day_call_or_reply",
+        "same_day_visit_or_triage",
+        "pre_event_guidance",
+        "asks_whether_to_come_in",
+        "general_question_or_reassurance",
+        "informational_fyi",
+        "no_clear_request"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Medium-certainty examples often turn less on pure clinical acuity and more on message actionability: same-day call requests, pre-tournament guidance, direct questions, and whether the sender is merely keeping the clinician posted."
+    },
+    {
+      "name": "explicit_urgency_language",
+      "type": "boolean",
+      "extraction_instruction": "True if the message explicitly uses urgent, emergency, same-day, cannot-wait, or equivalent time-pressure language. False otherwise.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "The reasoning repeatedly notes that explicit same-day or urgent language changes workflow priority even when clinical severity is not extreme."
+    },
+    {
+      "name": "message_actionability",
+      "type": "ordinal",
+      "extraction_instruction": "Assess how much clinician action is needed now from the content of the message, not from the pair label.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [
+        "none_or_fyi",
+        "asynchronous_advice",
+        "schedule_routine_visit_or_labs",
+        "same_day_triage_or_call",
+        "emergency_or_immediate_evaluation"
+      ],
+      "rationale": "This captures the split between FYI/resolved/reassurance messages, routine follow-up, direct same-day triage tasks, and messages describing problems that warrant immediate evaluation."
+    },
+    {
+      "name": "resolved_or_retrospective",
+      "type": "boolean",
+      "extraction_instruction": "True if the concerning event is already resolved or the message is primarily retrospective/educational with no active symptoms. False if symptoms are active, worsening, or unclear.",
+      "allowed_values": [],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Low- and medium-certainty examples often discuss events such as resolved anaphylaxis-like reactions, stable febrile illness updates, or retrospective questions as de-escalators compared with active deterioration."
+    },
+    {
+      "name": "benign_pattern_present",
+      "type": "multi_hot",
+      "extraction_instruction": "Mark common low-acuity patterns that are explicitly supported by the message and EHR. Do not use this to override red flags if present.",
+      "allowed_values": [
+        "mechanical_low_back_strain",
+        "overuse_tendinopathy",
+        "allergic_rhinitis_or_watery_eyes",
+        "mild_upper_respiratory_symptoms",
+        "self_limited_palpitations_with_clear_trigger",
+        "positional_or_postural_chronic_pain",
+        "routine_allergy_testing_question",
+        "nonurgent_skin_question"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "The expert rationales repeatedly down-rank classic mechanical strain, tennis elbow, allergic rhinitis, mild URI symptoms, resolved stimulant-triggered palpitations, and routine questions when no red flags are present."
+    },
+    {
+      "name": "trauma_or_mechanical_context",
+      "type": "categorical",
+      "extraction_instruction": "Classify the mechanism for pain or injury complaints. Use not_applicable if there is no injury or mechanical pain issue.",
+      "allowed_values": [
+        "not_applicable",
+        "minor_lifting_or_overuse",
+        "sports_or_activity_overuse",
+        "fall_from_standing",
+        "fall_down_stairs_or_high_energy",
+        "delayed_pain_after_trauma",
+        "spontaneous_or_unknown"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "The reasoned examples distinguish benign lifting injuries and overuse tendonitis from delayed shoulder pain after a fall down stairs, occult fracture risk, and trauma in patients with higher harm risk."
+    },
+    {
+      "name": "high_risk_recent_context",
+      "type": "multi_hot",
+      "extraction_instruction": "Extract recent contextual events that increase triage concern for the current complaint.",
+      "allowed_values": [
+        "recent_flight_or_travel",
+        "recent_fall_or_injury",
+        "recent_new_exposure_or_allergen",
+        "recent_infection_or_positive_test",
+        "recent_abnormal_test_or_workup",
+        "recent_medication_change_or_new_medication",
+        "recent_physician_warning_to_report_symptom",
+        "upcoming_event_with_time_limit"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Recent context is repeatedly used by the experts: flight before rash/swelling, fall before delayed pain, attic/mold or shrimp exposure, recent abnormal EKG/chest pain workup, physician instruction to report swelling, and tournaments where delayed advice loses value."
+    },
+    {
+      "name": "symptom_distribution_or_spread",
+      "type": "categorical",
+      "extraction_instruction": "Classify whether symptoms are localized, bilateral/symmetric, systemic, spreading, or not specified.",
+      "allowed_values": [
+        "localized",
+        "bilateral_or_symmetric",
+        "systemic",
+        "spreading_or_migrating",
+        "not_specified"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Bilateral proximal weakness, bilateral leg edema, systemic fever/chills, and spreading rash are repeatedly treated as more concerning than isolated localized symptoms."
+    },
+    {
+      "name": "same_issue_recently_evaluated",
+      "type": "categorical",
+      "extraction_instruction": "Determine whether the EHR or message indicates the same issue was recently evaluated, monitored, or explicitly flagged by a clinician.",
+      "allowed_values": [
+        "no_or_unknown",
+        "recently_evaluated_reassuring",
+        "recently_evaluated_unresolved",
+        "clinician_warned_to_report",
+        "active_follow_up_or_workup"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "A recent reassuring evaluation can lower urgency, while an active workup or clinician warning to report symptoms can raise urgency, as seen in swelling, chest/EKG, respiratory, and recurrent complaint examples."
+    },
+    {
+      "name": "acuity_conflict",
+      "type": "categorical",
+      "extraction_instruction": "Classify whether the apparent urgency of the patient's wording conflicts with the clinical content. Use none when wording and content align or there is no clear urgency signal.",
+      "allowed_values": [
+        "none",
+        "urgent_wording_low_acuity_content",
+        "calm_wording_high_acuity_content",
+        "resolved_event_but_high_risk_history"
+      ],
+      "minimum": null,
+      "maximum": null,
+      "ordered_values": [],
+      "rationale": "Several rationales note counterintuitive prioritizations where explicit urgency language, calm FYI wording, or retrospective/resolved high-risk events do not perfectly match clinical acuity."
+    }
+  ]
+}

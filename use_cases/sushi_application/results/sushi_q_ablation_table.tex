@@ -1,0 +1,19 @@
+% Best-of-q queries on SUSHI-A. A best-of-q answer is fed back as q-1 pairwise
+% comparisons; the preference model is unchanged, only the acquisition generalizes.
+% "mean" averages over the whole query budget; n is the number of answered queries.
+% +- is the 95% CI of the mean over paired runs; deltas are tested vs q=2.
+\begin{tabular}{llcccccccc}
+\toprule
+& & \multicolumn{4}{c}{$\rho$-regret} & \multicolumn{4}{c}{Top-1 rank error} \\
+\cmidrule(lr){3-6} \cmidrule(lr){7-10}
+model & $q$ & mean & $n{=}5$ & $n{=}10$ & $n{=}20$ & mean & $n{=}5$ & $n{=}10$ & $n{=}20$ \\
+\midrule
+GP qEUBO & 2 & 0.571 $\pm$ 0.068 & 0.881 & 0.625 & 0.151 & 0.541 $\pm$ 0.135 & 0.880 & 0.390 & 0.010 \\
+ & 3 & 0.801 $\pm$ 0.110 & 0.821 & 0.750 & 0.707 & 0.334 $\pm$ 0.089 & 0.410 & 0.080 & 0.020 \\
+ & 4 & 0.837 $\pm$ 0.111 & 0.841 & 0.771 & 0.780 & 0.268 $\pm$ 0.081 & 0.250 & 0.050 & 0.020 \\
+\midrule
+DT qEUBO & 2 & 1.008 $\pm$ 0.097 & 1.231 & 0.975 & 0.525 & 1.369 $\pm$ 0.206 & 1.670 & 1.250 & 0.650 \\
+ & 3 & 0.949 $\pm$ 0.118 & 1.163 & 0.800 & 0.661 & 1.568 $\pm$ 0.194 & 2.300 & 1.180 & 0.870 \\
+ & 4 & 0.924 $\pm$ 0.136 & 0.882 & 0.811 & 0.752 & 0.779 $\pm$ 0.118 & 1.040 & 0.340 & 0.190 \\
+\bottomrule
+\end{tabular}

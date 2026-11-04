@@ -1,0 +1,19 @@
+{
+  "users": 5000,
+  "shared_histories": 5000,
+  "comparison_records_including_holdouts": 225000,
+  "model_budget_records": 40000,
+  "score_recomputations": 20000,
+  "matched_prefix_hashes": 40000,
+  "sequential_refit_checked_users": [
+    0,
+    1234,
+    4999
+  ],
+  "sequential_refit_endpoints_checked": 12,
+  "all_paired_delta_ci95_upper_bounds_below_zero": true,
+  "python": "3.13.9",
+  "numpy": "2.4.3",
+  "pandas": "3.0.1",
+  "scipy": "1.17.1"
+}

@@ -1,0 +1,15 @@
+{
+  "metric_seed_policy": "1000 + run_id",
+  "n_artifacts": 320,
+  "problems": [
+    "Branin2D",
+    "DeJong2D",
+    "Holder2D",
+    "Levy2D",
+    "Michalewicz5D",
+    "Rosenbrock5D",
+    "Schwefel5D",
+    "hart6D"
+  ],
+  "skewgp_in_scope": false
+}

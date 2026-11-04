@@ -1,0 +1,17 @@
+problem,model,path,status,n_runs,n_iterations,has_final_comparisons,has_seed_ids
+hart6D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_hart6D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+hart6D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_hart6D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Rosenbrock5D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_Rosenbrock5D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Rosenbrock5D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_Rosenbrock5D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Branin2D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_Branin2D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Branin2D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_Branin2D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Schwefel5D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_schwefel5D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Schwefel5D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_schwefel5D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Levy2D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_Levy2D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Levy2D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_Levy2D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Michalewicz5D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_Michalewicz5D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Michalewicz5D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_Michalewicz5D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+Holder2D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_Holder2D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+Holder2D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_Holder2D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False
+DeJong2D,DT-PBO,experimental_results/DT_results/regret/results_DT_EUBO_DeJong2D_ratio=0.25_noise=0.0.csv,trajectory_only,20,200,False,False
+DeJong2D,GP-qEUBO,experimental_results/GP_results/regret/results_GP_EUBO_DeJong2D_kernel=RBF_noise=0.0.csv,trajectory_only,20,200,False,False

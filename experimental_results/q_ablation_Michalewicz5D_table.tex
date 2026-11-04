@@ -1,0 +1,15 @@
+% Best-of-q queries on Michalewicz5D. A best-of-q answer is fed back as q-1 pairwise
+% comparisons; the preference model is unchanged, only the acquisition generalizes.
+% +- is the 95% CI of the mean over paired repetitions; deltas are tested vs q=2
+% by a paired Wilcoxon signed-rank test.
+\begin{tabular}{cccccc}
+\toprule
+& \multicolumn{3}{c}{regret after $n$ queries} & \multicolumn{2}{c}{cost matched} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-6}
+$q$ & $n{=}50$ & $n{=}100$ & $n{=}200$ & queries & regret @ 220 cmp \\
+\midrule
+2 & 2.166 & 2.020 & 1.655 & 200 & 1.655 $\pm$ 0.140 \\
+3 & 2.086 & 1.747 & 1.498 & 100 & 1.747 $\pm$ 0.164 \\
+4 & 1.982 & 1.716 & 1.169 & 66 & 1.859 $\pm$ 0.111 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,506 @@
+
+Started 2026-10-31T18:00:17.527495+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Michalewicz2D --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Michalewicz2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 12] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 5] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 16] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 19] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 4] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 18] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Michalewicz2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Michalewicz2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 6] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 5] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Michalewicz2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Michalewicz2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 4] Michalewicz2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 6] Michalewicz2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 12] Michalewicz2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 15] Michalewicz2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 8] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 10] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 2] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 0] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 16] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 14] Michalewicz2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 18] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 11] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 5] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 17] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 4] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 19] Michalewicz2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 1] Michalewicz2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 7] Michalewicz2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 3] Michalewicz2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 9] Michalewicz2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 13] Michalewicz2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 15] Michalewicz2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 12] Michalewicz2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 6] Michalewicz2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 9] Michalewicz2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 8] Michalewicz2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 10] Michalewicz2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 16] Michalewicz2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 18] Michalewicz2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 0] Michalewicz2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 2] Michalewicz2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 3] Michalewicz2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 14] Michalewicz2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 7] Michalewicz2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 19] Michalewicz2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 5] Michalewicz2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 11] Michalewicz2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 17] Michalewicz2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 4] Michalewicz2D: comparison 40/220 elapsed=46s rss=0.32GB
+[seed 1] Michalewicz2D: comparison 40/220 elapsed=47s rss=0.32GB
+[seed 13] Michalewicz2D: comparison 40/220 elapsed=49s rss=0.32GB
+[seed 9] Michalewicz2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 15] Michalewicz2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 18] Michalewicz2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 0] Michalewicz2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 10] Michalewicz2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 8] Michalewicz2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 12] Michalewicz2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 2] Michalewicz2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 6] Michalewicz2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 7] Michalewicz2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 14] Michalewicz2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 3] Michalewicz2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 17] Michalewicz2D: comparison 50/220 elapsed=82s rss=0.32GB
+[seed 16] Michalewicz2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 5] Michalewicz2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 19] Michalewicz2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 11] Michalewicz2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 1] Michalewicz2D: comparison 50/220 elapsed=85s rss=0.32GB
+[seed 4] Michalewicz2D: comparison 50/220 elapsed=86s rss=0.32GB
+[seed 13] Michalewicz2D: comparison 50/220 elapsed=87s rss=0.32GB
+[seed 9] Michalewicz2D: comparison 60/220 elapsed=137s rss=0.45GB
+[seed 0] Michalewicz2D: comparison 60/220 elapsed=139s rss=0.45GB
+[seed 10] Michalewicz2D: comparison 60/220 elapsed=140s rss=0.53GB
+[seed 3] Michalewicz2D: comparison 60/220 elapsed=141s rss=0.45GB
+[seed 18] Michalewicz2D: comparison 60/220 elapsed=143s rss=0.45GB
+[seed 6] Michalewicz2D: comparison 60/220 elapsed=144s rss=0.45GB
+[seed 2] Michalewicz2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 17] Michalewicz2D: comparison 60/220 elapsed=145s rss=0.53GB
+[seed 7] Michalewicz2D: comparison 60/220 elapsed=146s rss=0.45GB
+[seed 15] Michalewicz2D: comparison 60/220 elapsed=146s rss=0.45GB
+[seed 5] Michalewicz2D: comparison 60/220 elapsed=148s rss=0.45GB
+[seed 14] Michalewicz2D: comparison 60/220 elapsed=148s rss=0.45GB
+[seed 16] Michalewicz2D: comparison 60/220 elapsed=150s rss=0.45GB
+[seed 12] Michalewicz2D: comparison 60/220 elapsed=150s rss=0.45GB
+[seed 8] Michalewicz2D: comparison 60/220 elapsed=150s rss=0.45GB
+[seed 13] Michalewicz2D: comparison 60/220 elapsed=151s rss=0.45GB
+[seed 4] Michalewicz2D: comparison 60/220 elapsed=152s rss=0.45GB
+[seed 11] Michalewicz2D: comparison 60/220 elapsed=153s rss=0.53GB
+[seed 1] Michalewicz2D: comparison 60/220 elapsed=155s rss=0.45GB
+[seed 19] Michalewicz2D: comparison 60/220 elapsed=159s rss=0.45GB
+[seed 0] Michalewicz2D: comparison 70/220 elapsed=227s rss=0.45GB
+[seed 10] Michalewicz2D: comparison 70/220 elapsed=229s rss=0.53GB
+[seed 18] Michalewicz2D: comparison 70/220 elapsed=229s rss=0.45GB
+[seed 9] Michalewicz2D: comparison 70/220 elapsed=229s rss=0.45GB
+[seed 3] Michalewicz2D: comparison 70/220 elapsed=233s rss=0.45GB
+[seed 17] Michalewicz2D: comparison 70/220 elapsed=234s rss=0.53GB
+[seed 5] Michalewicz2D: comparison 70/220 elapsed=236s rss=0.45GB
+[seed 6] Michalewicz2D: comparison 70/220 elapsed=236s rss=0.45GB
+[seed 2] Michalewicz2D: comparison 70/220 elapsed=240s rss=0.45GB
+[seed 16] Michalewicz2D: comparison 70/220 elapsed=241s rss=0.45GB
+[seed 14] Michalewicz2D: comparison 70/220 elapsed=241s rss=0.45GB
+[seed 12] Michalewicz2D: comparison 70/220 elapsed=242s rss=0.45GB
+[seed 7] Michalewicz2D: comparison 70/220 elapsed=244s rss=0.45GB
+[seed 13] Michalewicz2D: comparison 70/220 elapsed=245s rss=0.45GB
+[seed 4] Michalewicz2D: comparison 70/220 elapsed=245s rss=0.45GB
+[seed 11] Michalewicz2D: comparison 70/220 elapsed=246s rss=0.53GB
+[seed 15] Michalewicz2D: comparison 70/220 elapsed=249s rss=0.45GB
+[seed 1] Michalewicz2D: comparison 70/220 elapsed=251s rss=0.45GB
+[seed 8] Michalewicz2D: comparison 70/220 elapsed=252s rss=0.45GB
+[seed 19] Michalewicz2D: comparison 70/220 elapsed=257s rss=0.45GB
+[seed 0] Michalewicz2D: comparison 80/220 elapsed=344s rss=0.45GB
+[seed 17] Michalewicz2D: comparison 80/220 elapsed=356s rss=0.53GB
+[seed 9] Michalewicz2D: comparison 80/220 elapsed=359s rss=0.45GB
+[seed 10] Michalewicz2D: comparison 80/220 elapsed=361s rss=0.53GB
+[seed 6] Michalewicz2D: comparison 80/220 elapsed=364s rss=0.45GB
+[seed 3] Michalewicz2D: comparison 80/220 elapsed=365s rss=0.45GB
+[seed 5] Michalewicz2D: comparison 80/220 elapsed=365s rss=0.45GB
+[seed 18] Michalewicz2D: comparison 80/220 elapsed=366s rss=0.45GB
+[seed 14] Michalewicz2D: comparison 80/220 elapsed=366s rss=0.45GB
+[seed 16] Michalewicz2D: comparison 80/220 elapsed=372s rss=0.45GB
+[seed 11] Michalewicz2D: comparison 80/220 elapsed=373s rss=0.45GB
+[seed 12] Michalewicz2D: comparison 80/220 elapsed=373s rss=0.45GB
+[seed 7] Michalewicz2D: comparison 80/220 elapsed=376s rss=0.45GB
+[seed 4] Michalewicz2D: comparison 80/220 elapsed=378s rss=0.45GB
+[seed 2] Michalewicz2D: comparison 80/220 elapsed=379s rss=0.45GB
+[seed 13] Michalewicz2D: comparison 80/220 elapsed=379s rss=0.45GB
+[seed 1] Michalewicz2D: comparison 80/220 elapsed=384s rss=0.45GB
+[seed 8] Michalewicz2D: comparison 80/220 elapsed=390s rss=0.45GB
+[seed 15] Michalewicz2D: comparison 80/220 elapsed=395s rss=0.45GB
+[seed 19] Michalewicz2D: comparison 80/220 elapsed=402s rss=0.45GB
+[seed 0] Michalewicz2D: comparison 90/220 elapsed=524s rss=1.00GB
+[seed 17] Michalewicz2D: comparison 90/220 elapsed=545s rss=1.00GB
+[seed 10] Michalewicz2D: comparison 90/220 elapsed=548s rss=1.00GB
+[seed 5] Michalewicz2D: comparison 90/220 elapsed=557s rss=1.00GB
+[seed 6] Michalewicz2D: comparison 90/220 elapsed=558s rss=1.00GB
+[seed 3] Michalewicz2D: comparison 90/220 elapsed=560s rss=1.00GB
+[seed 14] Michalewicz2D: comparison 90/220 elapsed=561s rss=1.00GB
+[seed 9] Michalewicz2D: comparison 90/220 elapsed=565s rss=1.00GB
+[seed 16] Michalewicz2D: comparison 90/220 elapsed=565s rss=1.00GB
+[seed 18] Michalewicz2D: comparison 90/220 elapsed=566s rss=1.00GB
+[seed 11] Michalewicz2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 12] Michalewicz2D: comparison 90/220 elapsed=571s rss=1.00GB
+[seed 2] Michalewicz2D: comparison 90/220 elapsed=573s rss=1.00GB
+[seed 7] Michalewicz2D: comparison 90/220 elapsed=573s rss=1.00GB
+[seed 13] Michalewicz2D: comparison 90/220 elapsed=576s rss=1.00GB
+[seed 4] Michalewicz2D: comparison 90/220 elapsed=580s rss=1.00GB
+[seed 8] Michalewicz2D: comparison 90/220 elapsed=582s rss=1.00GB
+[seed 1] Michalewicz2D: comparison 90/220 elapsed=585s rss=1.00GB
+[seed 19] Michalewicz2D: comparison 90/220 elapsed=604s rss=1.00GB
+[seed 15] Michalewicz2D: comparison 90/220 elapsed=614s rss=1.00GB
+[seed 0] Michalewicz2D: comparison 100/220 elapsed=742s rss=1.00GB
+[seed 10] Michalewicz2D: comparison 100/220 elapsed=773s rss=1.00GB
+[seed 17] Michalewicz2D: comparison 100/220 elapsed=773s rss=1.00GB
+[seed 5] Michalewicz2D: comparison 100/220 elapsed=791s rss=1.00GB
+[seed 14] Michalewicz2D: comparison 100/220 elapsed=797s rss=1.00GB
+[seed 3] Michalewicz2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 6] Michalewicz2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 18] Michalewicz2D: comparison 100/220 elapsed=799s rss=1.00GB
+[seed 16] Michalewicz2D: comparison 100/220 elapsed=803s rss=1.00GB
+[seed 11] Michalewicz2D: comparison 100/220 elapsed=806s rss=1.00GB
+[seed 8] Michalewicz2D: comparison 100/220 elapsed=806s rss=1.00GB
+[seed 2] Michalewicz2D: comparison 100/220 elapsed=807s rss=1.00GB
+[seed 12] Michalewicz2D: comparison 100/220 elapsed=809s rss=1.00GB
+[seed 7] Michalewicz2D: comparison 100/220 elapsed=811s rss=1.00GB
+[seed 13] Michalewicz2D: comparison 100/220 elapsed=812s rss=1.00GB
+[seed 9] Michalewicz2D: comparison 100/220 elapsed=813s rss=1.00GB
+[seed 4] Michalewicz2D: comparison 100/220 elapsed=820s rss=1.00GB
+[seed 1] Michalewicz2D: comparison 100/220 elapsed=832s rss=1.00GB
+[seed 19] Michalewicz2D: comparison 100/220 elapsed=842s rss=1.00GB
+[seed 15] Michalewicz2D: comparison 100/220 elapsed=848s rss=1.00GB
+[seed 0] Michalewicz2D: comparison 110/220 elapsed=1036s rss=1.00GB
+CasADi - 2026-10-31 19:17:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 223, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 17] Michalewicz2D: comparison 110/220 elapsed=1065s rss=1.00GB
+[seed 10] Michalewicz2D: comparison 110/220 elapsed=1072s rss=1.00GB
+[seed 5] Michalewicz2D: comparison 110/220 elapsed=1090s rss=1.00GB
+[seed 8] Michalewicz2D: comparison 110/220 elapsed=1092s rss=1.00GB
+[seed 14] Michalewicz2D: comparison 110/220 elapsed=1097s rss=1.00GB
+[seed 18] Michalewicz2D: comparison 110/220 elapsed=1099s rss=1.00GB
+[seed 3] Michalewicz2D: comparison 110/220 elapsed=1100s rss=1.00GB
+[seed 6] Michalewicz2D: comparison 110/220 elapsed=1101s rss=1.00GB
+[seed 16] Michalewicz2D: comparison 110/220 elapsed=1103s rss=1.00GB
+[seed 11] Michalewicz2D: comparison 110/220 elapsed=1107s rss=1.00GB
+[seed 9] Michalewicz2D: comparison 110/220 elapsed=1109s rss=1.00GB
+[seed 12] Michalewicz2D: comparison 110/220 elapsed=1109s rss=1.00GB
+[seed 2] Michalewicz2D: comparison 110/220 elapsed=1111s rss=1.00GB
+[seed 7] Michalewicz2D: comparison 110/220 elapsed=1116s rss=1.00GB
+[seed 13] Michalewicz2D: comparison 110/220 elapsed=1118s rss=1.00GB
+[seed 4] Michalewicz2D: comparison 110/220 elapsed=1126s rss=1.00GB
+[seed 1] Michalewicz2D: comparison 110/220 elapsed=1132s rss=1.00GB
+[seed 15] Michalewicz2D: comparison 110/220 elapsed=1147s rss=1.00GB
+[seed 19] Michalewicz2D: comparison 110/220 elapsed=1148s rss=1.00GB
+[seed 0] Michalewicz2D: comparison 120/220 elapsed=1447s rss=1.91GB
+[seed 17] Michalewicz2D: comparison 120/220 elapsed=1478s rss=1.91GB
+[seed 10] Michalewicz2D: comparison 120/220 elapsed=1482s rss=1.91GB
+[seed 8] Michalewicz2D: comparison 120/220 elapsed=1486s rss=1.91GB
+[seed 5] Michalewicz2D: comparison 120/220 elapsed=1495s rss=1.90GB
+[seed 16] Michalewicz2D: comparison 120/220 elapsed=1505s rss=1.91GB
+[seed 14] Michalewicz2D: comparison 120/220 elapsed=1510s rss=1.91GB
+[seed 6] Michalewicz2D: comparison 120/220 elapsed=1512s rss=1.91GB
+[seed 18] Michalewicz2D: comparison 120/220 elapsed=1517s rss=1.91GB
+[seed 12] Michalewicz2D: comparison 120/220 elapsed=1518s rss=1.91GB
+[seed 3] Michalewicz2D: comparison 120/220 elapsed=1519s rss=1.91GB
+[seed 11] Michalewicz2D: comparison 120/220 elapsed=1520s rss=1.91GB
+[seed 2] Michalewicz2D: comparison 120/220 elapsed=1523s rss=1.91GB
+[seed 9] Michalewicz2D: comparison 120/220 elapsed=1524s rss=1.91GB
+[seed 13] Michalewicz2D: comparison 120/220 elapsed=1530s rss=1.91GB
+[seed 4] Michalewicz2D: comparison 120/220 elapsed=1541s rss=1.91GB
+[seed 7] Michalewicz2D: comparison 120/220 elapsed=1542s rss=1.91GB
+[seed 1] Michalewicz2D: comparison 120/220 elapsed=1546s rss=1.91GB
+[seed 15] Michalewicz2D: comparison 120/220 elapsed=1555s rss=1.91GB
+[seed 19] Michalewicz2D: comparison 120/220 elapsed=1561s rss=1.91GB
+[seed 0] Michalewicz2D: comparison 130/220 elapsed=1910s rss=1.91GB
+[seed 17] Michalewicz2D: comparison 130/220 elapsed=1934s rss=1.91GB
+[seed 8] Michalewicz2D: comparison 130/220 elapsed=1942s rss=1.91GB
+[seed 10] Michalewicz2D: comparison 130/220 elapsed=1949s rss=1.91GB
+[seed 5] Michalewicz2D: comparison 130/220 elapsed=1956s rss=1.91GB
+[seed 16] Michalewicz2D: comparison 130/220 elapsed=1962s rss=1.91GB
+[seed 18] Michalewicz2D: comparison 130/220 elapsed=1973s rss=1.91GB
+[seed 14] Michalewicz2D: comparison 130/220 elapsed=1974s rss=1.91GB
+[seed 6] Michalewicz2D: comparison 130/220 elapsed=1976s rss=1.91GB
+[seed 12] Michalewicz2D: comparison 130/220 elapsed=1982s rss=1.91GB
+[seed 2] Michalewicz2D: comparison 130/220 elapsed=1986s rss=1.91GB
+[seed 9] Michalewicz2D: comparison 130/220 elapsed=1989s rss=1.91GB
+[seed 11] Michalewicz2D: comparison 130/220 elapsed=1989s rss=1.91GB
+[seed 3] Michalewicz2D: comparison 130/220 elapsed=1989s rss=1.91GB
+[seed 13] Michalewicz2D: comparison 130/220 elapsed=1996s rss=1.91GB
+[seed 4] Michalewicz2D: comparison 130/220 elapsed=2003s rss=1.91GB
+[seed 1] Michalewicz2D: comparison 130/220 elapsed=2005s rss=1.91GB
+[seed 7] Michalewicz2D: comparison 130/220 elapsed=2012s rss=1.91GB
+[seed 15] Michalewicz2D: comparison 130/220 elapsed=2025s rss=1.91GB
+[seed 19] Michalewicz2D: comparison 130/220 elapsed=2030s rss=1.91GB
+[seed 0] Michalewicz2D: comparison 140/220 elapsed=2543s rss=3.36GB
+[seed 8] Michalewicz2D: comparison 140/220 elapsed=2573s rss=3.36GB
+[seed 5] Michalewicz2D: comparison 140/220 elapsed=2576s rss=3.36GB
+[seed 17] Michalewicz2D: comparison 140/220 elapsed=2578s rss=3.36GB
+[seed 10] Michalewicz2D: comparison 140/220 elapsed=2590s rss=3.36GB
+[seed 16] Michalewicz2D: comparison 140/220 elapsed=2602s rss=3.36GB
+[seed 6] Michalewicz2D: comparison 140/220 elapsed=2612s rss=3.36GB
+[seed 12] Michalewicz2D: comparison 140/220 elapsed=2616s rss=3.36GB
+[seed 18] Michalewicz2D: comparison 140/220 elapsed=2629s rss=3.36GB
+[seed 14] Michalewicz2D: comparison 140/220 elapsed=2635s rss=3.36GB
+[seed 11] Michalewicz2D: comparison 140/220 elapsed=2638s rss=3.36GB
+[seed 3] Michalewicz2D: comparison 140/220 elapsed=2643s rss=3.36GB
+[seed 4] Michalewicz2D: comparison 140/220 elapsed=2644s rss=3.36GB
+[seed 13] Michalewicz2D: comparison 140/220 elapsed=2644s rss=3.36GB
+[seed 2] Michalewicz2D: comparison 140/220 elapsed=2647s rss=3.36GB
+[seed 1] Michalewicz2D: comparison 140/220 elapsed=2648s rss=3.36GB
+[seed 9] Michalewicz2D: comparison 140/220 elapsed=2650s rss=3.36GB
+[seed 15] Michalewicz2D: comparison 140/220 elapsed=2657s rss=3.36GB
+[seed 7] Michalewicz2D: comparison 140/220 elapsed=2669s rss=3.36GB
+[seed 19] Michalewicz2D: comparison 140/220 elapsed=2680s rss=3.36GB
+[seed 0] Michalewicz2D: comparison 150/220 elapsed=3229s rss=2.27GB
+[seed 17] Michalewicz2D: comparison 150/220 elapsed=3257s rss=2.27GB
+[seed 5] Michalewicz2D: comparison 150/220 elapsed=3259s rss=2.27GB
+[seed 8] Michalewicz2D: comparison 150/220 elapsed=3260s rss=3.36GB
+[seed 10] Michalewicz2D: comparison 150/220 elapsed=3287s rss=2.27GB
+[seed 16] Michalewicz2D: comparison 150/220 elapsed=3289s rss=2.27GB
+[seed 6] Michalewicz2D: comparison 150/220 elapsed=3297s rss=2.27GB
+[seed 12] Michalewicz2D: comparison 150/220 elapsed=3299s rss=2.27GB
+[seed 18] Michalewicz2D: comparison 150/220 elapsed=3302s rss=3.36GB
+[seed 14] Michalewicz2D: comparison 150/220 elapsed=3316s rss=3.36GB
+[seed 3] Michalewicz2D: comparison 150/220 elapsed=3325s rss=2.27GB
+[seed 11] Michalewicz2D: comparison 150/220 elapsed=3327s rss=2.27GB
+[seed 13] Michalewicz2D: comparison 150/220 elapsed=3329s rss=3.36GB
+[seed 9] Michalewicz2D: comparison 150/220 elapsed=3337s rss=3.36GB
+[seed 4] Michalewicz2D: comparison 150/220 elapsed=3338s rss=3.36GB
+[seed 1] Michalewicz2D: comparison 150/220 elapsed=3340s rss=2.27GB
+[seed 2] Michalewicz2D: comparison 150/220 elapsed=3340s rss=2.27GB
+[seed 15] Michalewicz2D: comparison 150/220 elapsed=3352s rss=2.27GB
+[seed 19] Michalewicz2D: comparison 150/220 elapsed=3366s rss=3.36GB
+[seed 7] Michalewicz2D: comparison 150/220 elapsed=3386s rss=2.27GB
+[seed 0] Michalewicz2D: comparison 160/220 elapsed=4051s rss=2.27GB
+[seed 17] Michalewicz2D: comparison 160/220 elapsed=4060s rss=2.27GB
+[seed 5] Michalewicz2D: comparison 160/220 elapsed=4068s rss=2.27GB
+[seed 8] Michalewicz2D: comparison 160/220 elapsed=4068s rss=3.36GB
+[seed 18] Michalewicz2D: comparison 160/220 elapsed=4104s rss=3.36GB
+[seed 16] Michalewicz2D: comparison 160/220 elapsed=4109s rss=2.27GB
+[seed 10] Michalewicz2D: comparison 160/220 elapsed=4110s rss=2.27GB
+[seed 6] Michalewicz2D: comparison 160/220 elapsed=4111s rss=2.27GB
+[seed 12] Michalewicz2D: comparison 160/220 elapsed=4116s rss=2.27GB
+[seed 14] Michalewicz2D: comparison 160/220 elapsed=4124s rss=3.36GB
+[seed 3] Michalewicz2D: comparison 160/220 elapsed=4139s rss=2.27GB
+[seed 13] Michalewicz2D: comparison 160/220 elapsed=4146s rss=3.36GB
+[seed 11] Michalewicz2D: comparison 160/220 elapsed=4153s rss=2.27GB
+[seed 9] Michalewicz2D: comparison 160/220 elapsed=4154s rss=3.36GB
+[seed 1] Michalewicz2D: comparison 160/220 elapsed=4160s rss=2.27GB
+[seed 4] Michalewicz2D: comparison 160/220 elapsed=4162s rss=3.36GB
+[seed 15] Michalewicz2D: comparison 160/220 elapsed=4163s rss=2.27GB
+[seed 2] Michalewicz2D: comparison 160/220 elapsed=4169s rss=2.27GB
+[seed 19] Michalewicz2D: comparison 160/220 elapsed=4188s rss=3.36GB
+[seed 7] Michalewicz2D: comparison 160/220 elapsed=4209s rss=2.27GB
+[seed 0] Michalewicz2D: comparison 170/220 elapsed=5146s rss=5.49GB
+[seed 17] Michalewicz2D: comparison 170/220 elapsed=5148s rss=5.49GB
+[seed 5] Michalewicz2D: comparison 170/220 elapsed=5154s rss=5.48GB
+[seed 8] Michalewicz2D: comparison 170/220 elapsed=5161s rss=5.49GB
+[seed 6] Michalewicz2D: comparison 170/220 elapsed=5193s rss=5.48GB
+[seed 10] Michalewicz2D: comparison 170/220 elapsed=5197s rss=5.48GB
+[seed 12] Michalewicz2D: comparison 170/220 elapsed=5209s rss=5.48GB
+[seed 18] Michalewicz2D: comparison 170/220 elapsed=5214s rss=5.48GB
+[seed 16] Michalewicz2D: comparison 170/220 elapsed=5217s rss=5.48GB
+[seed 3] Michalewicz2D: comparison 170/220 elapsed=5229s rss=5.48GB
+[seed 14] Michalewicz2D: comparison 170/220 elapsed=5232s rss=5.49GB
+[seed 9] Michalewicz2D: comparison 170/220 elapsed=5243s rss=5.48GB
+[seed 11] Michalewicz2D: comparison 170/220 elapsed=5246s rss=1.91GB
+[seed 13] Michalewicz2D: comparison 170/220 elapsed=5258s rss=3.27GB
+[seed 4] Michalewicz2D: comparison 170/220 elapsed=5258s rss=1.91GB
+[seed 1] Michalewicz2D: comparison 170/220 elapsed=5258s rss=1.91GB
+[seed 15] Michalewicz2D: comparison 170/220 elapsed=5276s rss=5.48GB
+[seed 2] Michalewicz2D: comparison 170/220 elapsed=5286s rss=5.49GB
+[seed 19] Michalewicz2D: comparison 170/220 elapsed=5300s rss=5.48GB
+[seed 7] Michalewicz2D: comparison 170/220 elapsed=5336s rss=5.48GB
+[seed 17] Michalewicz2D: comparison 180/220 elapsed=6244s rss=5.49GB
+[seed 0] Michalewicz2D: comparison 180/220 elapsed=6262s rss=5.49GB
+[seed 8] Michalewicz2D: comparison 180/220 elapsed=6271s rss=5.49GB
+[seed 5] Michalewicz2D: comparison 180/220 elapsed=6275s rss=5.48GB
+[seed 6] Michalewicz2D: comparison 180/220 elapsed=6309s rss=5.48GB
+[seed 10] Michalewicz2D: comparison 180/220 elapsed=6316s rss=5.48GB
+[seed 12] Michalewicz2D: comparison 180/220 elapsed=6323s rss=5.48GB
+[seed 18] Michalewicz2D: comparison 180/220 elapsed=6324s rss=5.48GB
+[seed 14] Michalewicz2D: comparison 180/220 elapsed=6342s rss=5.49GB
+[seed 16] Michalewicz2D: comparison 180/220 elapsed=6344s rss=3.27GB
+[seed 3] Michalewicz2D: comparison 180/220 elapsed=6344s rss=3.27GB
+[seed 9] Michalewicz2D: comparison 180/220 elapsed=6367s rss=5.48GB
+[seed 1] Michalewicz2D: comparison 180/220 elapsed=6377s rss=1.91GB
+[seed 4] Michalewicz2D: comparison 180/220 elapsed=6379s rss=1.91GB
+[seed 11] Michalewicz2D: comparison 180/220 elapsed=6380s rss=1.91GB
+[seed 13] Michalewicz2D: comparison 180/220 elapsed=6381s rss=3.27GB
+[seed 15] Michalewicz2D: comparison 180/220 elapsed=6393s rss=3.27GB
+[seed 2] Michalewicz2D: comparison 180/220 elapsed=6398s rss=3.27GB
+[seed 19] Michalewicz2D: comparison 180/220 elapsed=6424s rss=5.48GB
+[seed 7] Michalewicz2D: comparison 180/220 elapsed=6454s rss=5.48GB
+[seed 17] Michalewicz2D: comparison 190/220 elapsed=7526s rss=5.49GB
+[seed 0] Michalewicz2D: comparison 190/220 elapsed=7563s rss=5.49GB
+[seed 8] Michalewicz2D: comparison 190/220 elapsed=7579s rss=5.49GB
+[seed 5] Michalewicz2D: comparison 190/220 elapsed=7587s rss=5.48GB
+[seed 6] Michalewicz2D: comparison 190/220 elapsed=7606s rss=5.48GB
+[seed 18] Michalewicz2D: comparison 190/220 elapsed=7619s rss=3.35GB
+[seed 12] Michalewicz2D: comparison 190/220 elapsed=7632s rss=1.91GB
+[seed 10] Michalewicz2D: comparison 190/220 elapsed=7636s rss=3.27GB
+[seed 14] Michalewicz2D: comparison 190/220 elapsed=7637s rss=5.49GB
+[seed 3] Michalewicz2D: comparison 190/220 elapsed=7644s rss=3.27GB
+[seed 16] Michalewicz2D: comparison 190/220 elapsed=7648s rss=3.27GB
+[seed 9] Michalewicz2D: comparison 190/220 elapsed=7663s rss=3.35GB
+[seed 2] Michalewicz2D: comparison 190/220 elapsed=7688s rss=3.27GB
+[seed 15] Michalewicz2D: comparison 190/220 elapsed=7688s rss=3.27GB
+[seed 11] Michalewicz2D: comparison 190/220 elapsed=7694s rss=1.91GB
+[seed 1] Michalewicz2D: comparison 190/220 elapsed=7695s rss=1.91GB
+[seed 13] Michalewicz2D: comparison 190/220 elapsed=7697s rss=3.27GB
+[seed 4] Michalewicz2D: comparison 190/220 elapsed=7702s rss=1.91GB
+[seed 19] Michalewicz2D: comparison 190/220 elapsed=7739s rss=1.91GB
+[seed 7] Michalewicz2D: comparison 190/220 elapsed=7764s rss=3.27GB
+[seed 0] Michalewicz2D: comparison 200/220 elapsed=9268s rss=8.41GB
+[seed 17] Michalewicz2D: comparison 200/220 elapsed=9284s rss=8.41GB
+[seed 8] Michalewicz2D: comparison 200/220 elapsed=9301s rss=5.78GB
+[seed 6] Michalewicz2D: comparison 200/220 elapsed=9307s rss=8.41GB
+[seed 5] Michalewicz2D: comparison 200/220 elapsed=9315s rss=5.78GB
+[seed 10] Michalewicz2D: comparison 200/220 elapsed=9328s rss=5.78GB
+[seed 12] Michalewicz2D: comparison 200/220 elapsed=9333s rss=5.78GB
+[seed 3] Michalewicz2D: comparison 200/220 elapsed=9369s rss=5.78GB
+[seed 9] Michalewicz2D: comparison 200/220 elapsed=9370s rss=5.78GB
+[seed 16] Michalewicz2D: comparison 200/220 elapsed=9383s rss=5.78GB
+[seed 18] Michalewicz2D: comparison 200/220 elapsed=9385s rss=8.41GB
+[seed 15] Michalewicz2D: comparison 200/220 elapsed=9392s rss=5.78GB
+[seed 14] Michalewicz2D: comparison 200/220 elapsed=9393s rss=8.41GB
+[seed 2] Michalewicz2D: comparison 200/220 elapsed=9405s rss=5.78GB
+[seed 11] Michalewicz2D: comparison 200/220 elapsed=9412s rss=5.78GB
+[seed 4] Michalewicz2D: comparison 200/220 elapsed=9433s rss=8.41GB
+[seed 1] Michalewicz2D: comparison 200/220 elapsed=9435s rss=5.78GB
+[seed 13] Michalewicz2D: comparison 200/220 elapsed=9438s rss=5.78GB
+[seed 19] Michalewicz2D: comparison 200/220 elapsed=9497s rss=8.41GB
+[seed 7] Michalewicz2D: comparison 200/220 elapsed=9523s rss=8.41GB
+[seed 17] Michalewicz2D: comparison 210/220 elapsed=11016s rss=8.41GB
+[seed 0] Michalewicz2D: comparison 210/220 elapsed=11019s rss=8.41GB
+[seed 8] Michalewicz2D: comparison 210/220 elapsed=11036s rss=5.78GB
+[seed 6] Michalewicz2D: comparison 210/220 elapsed=11042s rss=8.41GB
+[seed 5] Michalewicz2D: comparison 210/220 elapsed=11056s rss=5.78GB
+[seed 12] Michalewicz2D: comparison 210/220 elapsed=11071s rss=5.78GB
+[seed 10] Michalewicz2D: comparison 210/220 elapsed=11073s rss=5.78GB
+[seed 18] Michalewicz2D: comparison 210/220 elapsed=11097s rss=8.41GB
+[seed 3] Michalewicz2D: comparison 210/220 elapsed=11110s rss=5.78GB
+[seed 9] Michalewicz2D: comparison 210/220 elapsed=11119s rss=5.78GB
+[seed 14] Michalewicz2D: comparison 210/220 elapsed=11120s rss=8.41GB
+[seed 15] Michalewicz2D: comparison 210/220 elapsed=11123s rss=5.78GB
+[seed 16] Michalewicz2D: comparison 210/220 elapsed=11130s rss=5.78GB
+[seed 2] Michalewicz2D: comparison 210/220 elapsed=11156s rss=5.78GB
+[seed 11] Michalewicz2D: comparison 210/220 elapsed=11165s rss=5.78GB
+[seed 4] Michalewicz2D: comparison 210/220 elapsed=11186s rss=8.41GB
+[seed 1] Michalewicz2D: comparison 210/220 elapsed=11190s rss=5.78GB
+[seed 13] Michalewicz2D: comparison 210/220 elapsed=11195s rss=5.78GB
+[seed 19] Michalewicz2D: comparison 210/220 elapsed=11256s rss=8.41GB
+[seed 7] Michalewicz2D: comparison 210/220 elapsed=11264s rss=5.78GB
+[seed 17] Michalewicz2D: comparison 220/220 elapsed=12994s rss=8.41GB
+  [Michalewicz2D] seed 17 done (1/20)
+[seed 0] Michalewicz2D: comparison 220/220 elapsed=13005s rss=8.41GB
+  [Michalewicz2D] seed 0 done (2/20)
+[seed 8] Michalewicz2D: comparison 220/220 elapsed=13013s rss=5.78GB
+  [Michalewicz2D] seed 8 done (3/20)
+[seed 6] Michalewicz2D: comparison 220/220 elapsed=13020s rss=8.41GB
+  [Michalewicz2D] seed 6 done (4/20)
+[seed 5] Michalewicz2D: comparison 220/220 elapsed=13050s rss=5.78GB
+  [Michalewicz2D] seed 5 done (5/20)
+[seed 12] Michalewicz2D: comparison 220/220 elapsed=13052s rss=5.78GB
+  [Michalewicz2D] seed 12 done (6/20)
+[seed 10] Michalewicz2D: comparison 220/220 elapsed=13059s rss=5.78GB
+  [Michalewicz2D] seed 10 done (7/20)
+[seed 18] Michalewicz2D: comparison 220/220 elapsed=13079s rss=8.41GB
+  [Michalewicz2D] seed 18 done (8/20)
+[seed 3] Michalewicz2D: comparison 220/220 elapsed=13090s rss=5.78GB
+  [Michalewicz2D] seed 3 done (9/20)
+[seed 14] Michalewicz2D: comparison 220/220 elapsed=13106s rss=5.78GB
+  [Michalewicz2D] seed 14 done (10/20)
+[seed 9] Michalewicz2D: comparison 220/220 elapsed=13106s rss=5.78GB
+  [Michalewicz2D] seed 9 done (11/20)
+[seed 15] Michalewicz2D: comparison 220/220 elapsed=13107s rss=5.78GB
+  [Michalewicz2D] seed 15 done (12/20)
+[seed 16] Michalewicz2D: comparison 220/220 elapsed=13114s rss=5.78GB
+  [Michalewicz2D] seed 16 done (13/20)
+[seed 11] Michalewicz2D: comparison 220/220 elapsed=13148s rss=5.78GB
+  [Michalewicz2D] seed 11 done (14/20)
+[seed 2] Michalewicz2D: comparison 220/220 elapsed=13163s rss=5.78GB
+  [Michalewicz2D] seed 2 done (15/20)
+[seed 4] Michalewicz2D: comparison 220/220 elapsed=13182s rss=8.41GB
+  [Michalewicz2D] seed 4 done (16/20)
+[seed 1] Michalewicz2D: comparison 220/220 elapsed=13193s rss=5.78GB
+  [Michalewicz2D] seed 1 done (17/20)
+[seed 13] Michalewicz2D: comparison 220/220 elapsed=13196s rss=5.78GB
+  [Michalewicz2D] seed 13 done (18/20)
+[seed 19] Michalewicz2D: comparison 220/220 elapsed=13258s rss=8.41GB
+  [Michalewicz2D] seed 19 done (19/20)
+[seed 7] Michalewicz2D: comparison 220/220 elapsed=13274s rss=5.78GB
+  [Michalewicz2D] seed 7 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_Michalewicz2D_noise=0.0.csv

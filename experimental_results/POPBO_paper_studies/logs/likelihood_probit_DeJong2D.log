@@ -1,0 +1,568 @@
+
+Started 2026-10-27T17:51:10.965347+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems DeJong2D --likelihood probit --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on DeJong2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 4] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 14] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 2] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 9] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 12] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] DeJong2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] DeJong2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 6] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 14] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 10] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 8] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 4] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 17] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 1] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 5] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 9] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 19] DeJong2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 7] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 0] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] DeJong2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] DeJong2D: comparison 30/220 elapsed=18s rss=0.32GB
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 14] DeJong2D: comparison 30/220 elapsed=18s rss=0.32GB
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:51:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 63, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] DeJong2D: comparison 30/220 elapsed=18s rss=0.32GB
+[seed 5] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 9] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 10] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 1] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 17] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 7] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 19] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 11] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 2] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 12] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 0] DeJong2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 15] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 16] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 8] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 3] DeJong2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 18] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 13] DeJong2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 7] DeJong2D: comparison 40/220 elapsed=35s rss=0.32GB
+[seed 4] DeJong2D: comparison 40/220 elapsed=35s rss=0.32GB
+[seed 2] DeJong2D: comparison 40/220 elapsed=35s rss=0.32GB
+[seed 0] DeJong2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 12] DeJong2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 6] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 11] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 9] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 14] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 15] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 10] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 19] DeJong2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 13] DeJong2D: comparison 40/220 elapsed=38s rss=0.32GB[seed 1] DeJong2D: comparison 40/220 elapsed=38s rss=0.32GB
+
+[seed 5] DeJong2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 3] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 16] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 8] DeJong2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 17] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 18] DeJong2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 7] DeJong2D: comparison 50/220 elapsed=61s rss=0.32GB
+[seed 4] DeJong2D: comparison 50/220 elapsed=62s rss=0.32GB
+[seed 2] DeJong2D: comparison 50/220 elapsed=65s rss=0.32GB
+[seed 0] DeJong2D: comparison 50/220 elapsed=67s rss=0.32GB
+[seed 3] DeJong2D: comparison 50/220 elapsed=67s rss=0.32GB
+[seed 14] DeJong2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 6] DeJong2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 12] DeJong2D: comparison 50/220 elapsed=69s rss=0.32GB
+[seed 11] DeJong2D: comparison 50/220 elapsed=69s rss=0.32GB
+[seed 13] DeJong2D: comparison 50/220 elapsed=69s rss=0.32GB
+[seed 5] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 10] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 19] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 1] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 9] DeJong2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 8] DeJong2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 18] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 15] DeJong2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 17] DeJong2D: comparison 50/220 elapsed=73s rss=0.32GB
+[seed 16] DeJong2D: comparison 50/220 elapsed=74s rss=0.32GB
+CasADi - 2026-10-27 18:52:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 113, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:52:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 113, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 4] DeJong2D: comparison 60/220 elapsed=115s rss=0.45GB
+[seed 7] DeJong2D: comparison 60/220 elapsed=118s rss=0.45GB
+[seed 2] DeJong2D: comparison 60/220 elapsed=121s rss=0.45GB
+[seed 0] DeJong2D: comparison 60/220 elapsed=123s rss=0.45GB
+[seed 6] DeJong2D: comparison 60/220 elapsed=124s rss=0.45GB
+[seed 3] DeJong2D: comparison 60/220 elapsed=125s rss=0.53GB
+[seed 14] DeJong2D: comparison 60/220 elapsed=126s rss=0.45GB
+[seed 8] DeJong2D: comparison 60/220 elapsed=126s rss=0.46GB
+[seed 11] DeJong2D: comparison 60/220 elapsed=126s rss=0.53GB
+[seed 9] DeJong2D: comparison 60/220 elapsed=127s rss=0.45GB
+[seed 1] DeJong2D: comparison 60/220 elapsed=127s rss=0.45GB
+[seed 13] DeJong2D: comparison 60/220 elapsed=129s rss=0.45GB
+[seed 12] DeJong2D: comparison 60/220 elapsed=129s rss=0.53GB
+[seed 17] DeJong2D: comparison 60/220 elapsed=130s rss=0.53GB
+[seed 5] DeJong2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 16] DeJong2D: comparison 60/220 elapsed=131s rss=0.53GB
+[seed 10] DeJong2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 19] DeJong2D: comparison 60/220 elapsed=132s rss=0.45GB
+[seed 18] DeJong2D: comparison 60/220 elapsed=134s rss=0.45GB
+[seed 15] DeJong2D: comparison 60/220 elapsed=141s rss=0.53GB
+[seed 4] DeJong2D: comparison 70/220 elapsed=190s rss=0.45GB
+[seed 9] DeJong2D: comparison 70/220 elapsed=198s rss=0.45GB
+[seed 2] DeJong2D: comparison 70/220 elapsed=198s rss=0.45GB
+[seed 7] DeJong2D: comparison 70/220 elapsed=199s rss=0.45GB
+[seed 8] DeJong2D: comparison 70/220 elapsed=199s rss=0.46GB
+[seed 14] DeJong2D: comparison 70/220 elapsed=200s rss=0.45GB
+[seed 0] DeJong2D: comparison 70/220 elapsed=202s rss=0.45GB
+[seed 11] DeJong2D: comparison 70/220 elapsed=204s rss=0.45GB
+[seed 16] DeJong2D: comparison 70/220 elapsed=205s rss=0.53GB
+[seed 6] DeJong2D: comparison 70/220 elapsed=207s rss=0.45GB
+[seed 3] DeJong2D: comparison 70/220 elapsed=207s rss=0.53GB
+[seed 17] DeJong2D: comparison 70/220 elapsed=208s rss=0.53GB
+[seed 5] DeJong2D: comparison 70/220 elapsed=209s rss=0.45GB
+[seed 12] DeJong2D: comparison 70/220 elapsed=213s rss=0.53GB
+[seed 19] DeJong2D: comparison 70/220 elapsed=214s rss=0.45GB
+[seed 13] DeJong2D: comparison 70/220 elapsed=216s rss=0.45GB
+[seed 1] DeJong2D: comparison 70/220 elapsed=217s rss=0.45GB
+[seed 18] DeJong2D: comparison 70/220 elapsed=223s rss=0.45GB
+[seed 10] DeJong2D: comparison 70/220 elapsed=224s rss=0.45GB
+[seed 15] DeJong2D: comparison 70/220 elapsed=234s rss=0.53GB
+[seed 2] DeJong2D: comparison 80/220 elapsed=301s rss=0.45GB
+[seed 4] DeJong2D: comparison 80/220 elapsed=303s rss=0.45GB
+[seed 8] DeJong2D: comparison 80/220 elapsed=308s rss=0.46GB
+[seed 7] DeJong2D: comparison 80/220 elapsed=310s rss=0.45GB
+[seed 14] DeJong2D: comparison 80/220 elapsed=312s rss=0.45GB
+[seed 16] DeJong2D: comparison 80/220 elapsed=316s rss=0.53GB
+[seed 0] DeJong2D: comparison 80/220 elapsed=318s rss=0.45GB
+[seed 9] DeJong2D: comparison 80/220 elapsed=319s rss=0.45GB
+[seed 11] DeJong2D: comparison 80/220 elapsed=319s rss=0.45GB
+[seed 6] DeJong2D: comparison 80/220 elapsed=322s rss=0.45GB
+[seed 17] DeJong2D: comparison 80/220 elapsed=324s rss=0.53GB
+[seed 3] DeJong2D: comparison 80/220 elapsed=327s rss=0.53GB
+[seed 19] DeJong2D: comparison 80/220 elapsed=342s rss=0.45GB
+[seed 5] DeJong2D: comparison 80/220 elapsed=342s rss=0.45GB
+[seed 10] DeJong2D: comparison 80/220 elapsed=345s rss=0.45GB
+[seed 13] DeJong2D: comparison 80/220 elapsed=347s rss=0.45GB
+[seed 1] DeJong2D: comparison 80/220 elapsed=349s rss=0.45GB
+[seed 12] DeJong2D: comparison 80/220 elapsed=352s rss=0.53GB
+[seed 18] DeJong2D: comparison 80/220 elapsed=357s rss=0.45GB
+[seed 15] DeJong2D: comparison 80/220 elapsed=357s rss=0.53GB
+[seed 2] DeJong2D: comparison 90/220 elapsed=453s rss=1.00GB
+[seed 7] DeJong2D: comparison 90/220 elapsed=476s rss=1.00GB
+[seed 8] DeJong2D: comparison 90/220 elapsed=477s rss=1.00GB
+[seed 4] DeJong2D: comparison 90/220 elapsed=481s rss=1.00GB
+[seed 14] DeJong2D: comparison 90/220 elapsed=482s rss=1.00GB
+[seed 0] DeJong2D: comparison 90/220 elapsed=491s rss=1.00GB
+[seed 17] DeJong2D: comparison 90/220 elapsed=492s rss=1.00GB
+[seed 6] DeJong2D: comparison 90/220 elapsed=496s rss=1.00GB
+[seed 9] DeJong2D: comparison 90/220 elapsed=504s rss=1.00GB
+[seed 11] DeJong2D: comparison 90/220 elapsed=505s rss=1.00GB
+[seed 16] DeJong2D: comparison 90/220 elapsed=508s rss=1.00GB
+[seed 3] DeJong2D: comparison 90/220 elapsed=517s rss=1.00GB
+[seed 13] DeJong2D: comparison 90/220 elapsed=529s rss=1.00GB
+[seed 19] DeJong2D: comparison 90/220 elapsed=539s rss=1.00GB
+[seed 5] DeJong2D: comparison 90/220 elapsed=540s rss=1.00GB
+[seed 15] DeJong2D: comparison 90/220 elapsed=545s rss=1.00GB
+[seed 12] DeJong2D: comparison 90/220 elapsed=547s rss=1.00GB
+[seed 10] DeJong2D: comparison 90/220 elapsed=550s rss=1.00GB
+[seed 18] DeJong2D: comparison 90/220 elapsed=551s rss=1.00GB
+[seed 1] DeJong2D: comparison 90/220 elapsed=563s rss=1.00GB
+CasADi - 2026-10-27 19:01:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 201, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 100/220 elapsed=649s rss=1.00GB
+[seed 7] DeJong2D: comparison 100/220 elapsed=673s rss=1.00GB
+[seed 8] DeJong2D: comparison 100/220 elapsed=684s rss=1.00GB
+[seed 14] DeJong2D: comparison 100/220 elapsed=696s rss=1.00GB
+[seed 4] DeJong2D: comparison 100/220 elapsed=697s rss=1.00GB
+[seed 17] DeJong2D: comparison 100/220 elapsed=701s rss=1.00GB
+[seed 0] DeJong2D: comparison 100/220 elapsed=701s rss=1.00GB
+[seed 16] DeJong2D: comparison 100/220 elapsed=724s rss=1.00GB
+[seed 6] DeJong2D: comparison 100/220 elapsed=727s rss=1.00GB
+[seed 9] DeJong2D: comparison 100/220 elapsed=728s rss=1.00GB
+[seed 11] DeJong2D: comparison 100/220 elapsed=730s rss=1.00GB
+[seed 13] DeJong2D: comparison 100/220 elapsed=739s rss=1.00GB
+[seed 3] DeJong2D: comparison 100/220 elapsed=741s rss=1.00GB
+[seed 15] DeJong2D: comparison 100/220 elapsed=748s rss=1.00GB
+[seed 19] DeJong2D: comparison 100/220 elapsed=752s rss=1.00GB
+[seed 5] DeJong2D: comparison 100/220 elapsed=754s rss=1.00GB
+[seed 12] DeJong2D: comparison 100/220 elapsed=769s rss=1.00GB
+[seed 10] DeJong2D: comparison 100/220 elapsed=773s rss=1.00GB
+[seed 18] DeJong2D: comparison 100/220 elapsed=774s rss=1.00GB
+[seed 1] DeJong2D: comparison 100/220 elapsed=783s rss=1.00GB
+[seed 2] DeJong2D: comparison 110/220 elapsed=915s rss=1.00GB
+[seed 7] DeJong2D: comparison 110/220 elapsed=933s rss=1.00GB
+[seed 8] DeJong2D: comparison 110/220 elapsed=951s rss=1.00GB
+[seed 17] DeJong2D: comparison 110/220 elapsed=952s rss=1.00GB
+[seed 0] DeJong2D: comparison 110/220 elapsed=971s rss=1.00GB
+[seed 14] DeJong2D: comparison 110/220 elapsed=972s rss=1.00GB
+[seed 4] DeJong2D: comparison 110/220 elapsed=976s rss=1.00GB
+[seed 16] DeJong2D: comparison 110/220 elapsed=1012s rss=1.00GB
+[seed 6] DeJong2D: comparison 110/220 elapsed=1017s rss=1.00GB
+[seed 9] DeJong2D: comparison 110/220 elapsed=1018s rss=1.00GB
+[seed 11] DeJong2D: comparison 110/220 elapsed=1020s rss=1.00GB
+[seed 13] DeJong2D: comparison 110/220 elapsed=1029s rss=1.00GB
+[seed 3] DeJong2D: comparison 110/220 elapsed=1034s rss=1.00GB
+[seed 10] DeJong2D: comparison 110/220 elapsed=1034s rss=1.00GB
+[seed 5] DeJong2D: comparison 110/220 elapsed=1037s rss=1.00GB
+[seed 12] DeJong2D: comparison 110/220 elapsed=1037s rss=1.00GB
+[seed 15] DeJong2D: comparison 110/220 elapsed=1042s rss=1.00GB
+[seed 19] DeJong2D: comparison 110/220 elapsed=1046s rss=1.00GB
+[seed 18] DeJong2D: comparison 110/220 elapsed=1051s rss=1.00GB
+[seed 1] DeJong2D: comparison 110/220 elapsed=1062s rss=1.00GB
+[seed 2] DeJong2D: comparison 120/220 elapsed=1288s rss=1.91GB
+[seed 17] DeJong2D: comparison 120/220 elapsed=1311s rss=1.91GB
+[seed 7] DeJong2D: comparison 120/220 elapsed=1323s rss=1.91GB
+[seed 8] DeJong2D: comparison 120/220 elapsed=1327s rss=1.91GB
+[seed 14] DeJong2D: comparison 120/220 elapsed=1344s rss=1.91GB
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:13:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 243, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] DeJong2D: comparison 120/220 elapsed=1378s rss=1.91GB
+[seed 4] DeJong2D: comparison 120/220 elapsed=1388s rss=1.91GB
+[seed 16] DeJong2D: comparison 120/220 elapsed=1399s rss=1.91GB
+[seed 9] DeJong2D: comparison 120/220 elapsed=1415s rss=1.91GB
+[seed 11] DeJong2D: comparison 120/220 elapsed=1425s rss=1.91GB
+[seed 12] DeJong2D: comparison 120/220 elapsed=1426s rss=1.91GB
+[seed 13] DeJong2D: comparison 120/220 elapsed=1429s rss=1.91GB
+[seed 15] DeJong2D: comparison 120/220 elapsed=1429s rss=1.91GB
+[seed 5] DeJong2D: comparison 120/220 elapsed=1431s rss=1.91GB
+[seed 6] DeJong2D: comparison 120/220 elapsed=1441s rss=1.91GB
+[seed 10] DeJong2D: comparison 120/220 elapsed=1442s rss=1.91GB
+[seed 3] DeJong2D: comparison 120/220 elapsed=1444s rss=1.91GB
+[seed 18] DeJong2D: comparison 120/220 elapsed=1446s rss=1.91GB
+[seed 1] DeJong2D: comparison 120/220 elapsed=1456s rss=1.91GB
+[seed 19] DeJong2D: comparison 120/220 elapsed=1459s rss=1.91GB
+CasADi - 2026-10-27 19:18:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:19:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:19:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:19:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:19:30 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 261, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 17] DeJong2D: comparison 130/220 elapsed=1718s rss=1.91GB
+[seed 2] DeJong2D: comparison 130/220 elapsed=1719s rss=1.91GB
+CasADi - 2026-10-27 19:20:27 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 265, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:20:27 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 265, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:20:27 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 265, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 7] DeJong2D: comparison 130/220 elapsed=1760s rss=1.91GB
+[seed 8] DeJong2D: comparison 130/220 elapsed=1767s rss=1.91GB
+[seed 14] DeJong2D: comparison 130/220 elapsed=1802s rss=1.91GB
+[seed 4] DeJong2D: comparison 130/220 elapsed=1840s rss=1.91GB
+[seed 0] DeJong2D: comparison 130/220 elapsed=1844s rss=1.91GB
+[seed 12] DeJong2D: comparison 130/220 elapsed=1847s rss=1.91GB
+[seed 16] DeJong2D: comparison 130/220 elapsed=1847s rss=1.91GB
+[seed 11] DeJong2D: comparison 130/220 elapsed=1871s rss=1.91GB
+[seed 9] DeJong2D: comparison 130/220 elapsed=1877s rss=1.91GB
+[seed 15] DeJong2D: comparison 130/220 elapsed=1877s rss=1.91GB
+[seed 19] DeJong2D: comparison 130/220 elapsed=1883s rss=1.91GB
+[seed 5] DeJong2D: comparison 130/220 elapsed=1883s rss=1.91GB
+[seed 6] DeJong2D: comparison 130/220 elapsed=1888s rss=1.91GB
+[seed 3] DeJong2D: comparison 130/220 elapsed=1898s rss=1.91GB
+[seed 13] DeJong2D: comparison 130/220 elapsed=1899s rss=1.91GB
+[seed 10] DeJong2D: comparison 130/220 elapsed=1899s rss=1.91GB
+[seed 1] DeJong2D: comparison 130/220 elapsed=1902s rss=1.91GB
+[seed 18] DeJong2D: comparison 130/220 elapsed=1907s rss=1.91GB
+CasADi - 2026-10-27 19:23:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:23:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 140/220 elapsed=2330s rss=3.36GB
+[seed 17] DeJong2D: comparison 140/220 elapsed=2344s rss=3.36GB
+[seed 7] DeJong2D: comparison 140/220 elapsed=2357s rss=3.36GB
+[seed 8] DeJong2D: comparison 140/220 elapsed=2368s rss=3.36GB
+[seed 14] DeJong2D: comparison 140/220 elapsed=2430s rss=3.36GB
+[seed 16] DeJong2D: comparison 140/220 elapsed=2458s rss=3.36GB
+[seed 12] DeJong2D: comparison 140/220 elapsed=2459s rss=3.36GB
+[seed 4] DeJong2D: comparison 140/220 elapsed=2467s rss=3.36GB
+[seed 0] DeJong2D: comparison 140/220 elapsed=2469s rss=3.36GB
+[seed 11] DeJong2D: comparison 140/220 elapsed=2476s rss=3.36GB
+[seed 15] DeJong2D: comparison 140/220 elapsed=2483s rss=3.36GB
+[seed 9] DeJong2D: comparison 140/220 elapsed=2490s rss=3.36GB
+[seed 3] DeJong2D: comparison 140/220 elapsed=2493s rss=3.36GB
+[seed 19] DeJong2D: comparison 140/220 elapsed=2497s rss=3.36GB
+[seed 18] DeJong2D: comparison 140/220 elapsed=2499s rss=3.36GB
+[seed 5] DeJong2D: comparison 140/220 elapsed=2506s rss=3.36GB
+[seed 1] DeJong2D: comparison 140/220 elapsed=2519s rss=3.36GB
+[seed 10] DeJong2D: comparison 140/220 elapsed=2530s rss=3.36GB
+[seed 6] DeJong2D: comparison 140/220 elapsed=2534s rss=3.36GB
+[seed 13] DeJong2D: comparison 140/220 elapsed=2537s rss=3.36GB
+[seed 2] DeJong2D: comparison 150/220 elapsed=2968s rss=3.36GB
+[seed 7] DeJong2D: comparison 150/220 elapsed=2999s rss=3.36GB
+[seed 17] DeJong2D: comparison 150/220 elapsed=3007s rss=3.36GB
+[seed 8] DeJong2D: comparison 150/220 elapsed=3039s rss=3.36GB
+[seed 14] DeJong2D: comparison 150/220 elapsed=3090s rss=3.36GB
+[seed 16] DeJong2D: comparison 150/220 elapsed=3107s rss=2.27GB
+[seed 12] DeJong2D: comparison 150/220 elapsed=3108s rss=3.36GB
+[seed 4] DeJong2D: comparison 150/220 elapsed=3112s rss=3.36GB
+[seed 11] DeJong2D: comparison 150/220 elapsed=3124s rss=2.27GB
+[seed 9] DeJong2D: comparison 150/220 elapsed=3135s rss=3.36GB
+[seed 15] DeJong2D: comparison 150/220 elapsed=3138s rss=3.36GB
+[seed 0] DeJong2D: comparison 150/220 elapsed=3150s rss=3.36GB
+[seed 3] DeJong2D: comparison 150/220 elapsed=3161s rss=2.27GB
+[seed 19] DeJong2D: comparison 150/220 elapsed=3169s rss=2.27GB
+[seed 18] DeJong2D: comparison 150/220 elapsed=3174s rss=2.27GB
+[seed 1] DeJong2D: comparison 150/220 elapsed=3178s rss=2.27GB
+[seed 5] DeJong2D: comparison 150/220 elapsed=3180s rss=2.27GB
+[seed 6] DeJong2D: comparison 150/220 elapsed=3191s rss=3.36GB
+[seed 10] DeJong2D: comparison 150/220 elapsed=3198s rss=3.36GB
+[seed 13] DeJong2D: comparison 150/220 elapsed=3213s rss=3.36GB
+CasADi - 2026-10-27 19:52:21 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 323, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 160/220 elapsed=3761s rss=3.36GB
+[seed 17] DeJong2D: comparison 160/220 elapsed=3794s rss=3.36GB
+[seed 7] DeJong2D: comparison 160/220 elapsed=3800s rss=2.27GB
+[seed 8] DeJong2D: comparison 160/220 elapsed=3827s rss=3.36GB
+[seed 14] DeJong2D: comparison 160/220 elapsed=3886s rss=3.36GB
+[seed 12] DeJong2D: comparison 160/220 elapsed=3895s rss=3.36GB
+[seed 9] DeJong2D: comparison 160/220 elapsed=3897s rss=3.36GB
+[seed 4] DeJong2D: comparison 160/220 elapsed=3902s rss=3.36GB
+[seed 16] DeJong2D: comparison 160/220 elapsed=3904s rss=2.27GB
+[seed 11] DeJong2D: comparison 160/220 elapsed=3924s rss=2.27GB
+[seed 15] DeJong2D: comparison 160/220 elapsed=3936s rss=3.36GB
+[seed 0] DeJong2D: comparison 160/220 elapsed=3952s rss=3.36GB
+[seed 3] DeJong2D: comparison 160/220 elapsed=3954s rss=2.27GB
+[seed 19] DeJong2D: comparison 160/220 elapsed=3963s rss=2.27GB
+[seed 18] DeJong2D: comparison 160/220 elapsed=3966s rss=2.27GB
+[seed 5] DeJong2D: comparison 160/220 elapsed=3968s rss=2.27GB
+[seed 1] DeJong2D: comparison 160/220 elapsed=3970s rss=2.27GB
+[seed 10] DeJong2D: comparison 160/220 elapsed=3977s rss=3.36GB
+[seed 6] DeJong2D: comparison 160/220 elapsed=4001s rss=3.36GB
+[seed 13] DeJong2D: comparison 160/220 elapsed=4014s rss=3.36GB
+[seed 2] DeJong2D: comparison 170/220 elapsed=4806s rss=5.49GB
+[seed 17] DeJong2D: comparison 170/220 elapsed=4827s rss=5.49GB
+[seed 7] DeJong2D: comparison 170/220 elapsed=4858s rss=5.49GB
+[seed 8] DeJong2D: comparison 170/220 elapsed=4921s rss=5.49GB
+[seed 12] DeJong2D: comparison 170/220 elapsed=4955s rss=5.49GB
+[seed 10] DeJong2D: comparison 170/220 elapsed=4966s rss=5.49GB
+[seed 14] DeJong2D: comparison 170/220 elapsed=4980s rss=5.49GB
+[seed 9] DeJong2D: comparison 170/220 elapsed=4980s rss=5.49GB
+[seed 15] DeJong2D: comparison 170/220 elapsed=4992s rss=5.49GB
+[seed 4] DeJong2D: comparison 170/220 elapsed=5002s rss=5.49GB
+[seed 16] DeJong2D: comparison 170/220 elapsed=5017s rss=3.27GB
+[seed 5] DeJong2D: comparison 170/220 elapsed=5019s rss=5.49GB
+[seed 0] DeJong2D: comparison 170/220 elapsed=5029s rss=5.49GB
+[seed 1] DeJong2D: comparison 170/220 elapsed=5034s rss=5.49GB
+[seed 11] DeJong2D: comparison 170/220 elapsed=5041s rss=5.49GB
+[seed 18] DeJong2D: comparison 170/220 elapsed=5048s rss=5.49GB
+[seed 19] DeJong2D: comparison 170/220 elapsed=5055s rss=3.27GB
+[seed 3] DeJong2D: comparison 170/220 elapsed=5061s rss=5.49GB
+[seed 13] DeJong2D: comparison 170/220 elapsed=5092s rss=5.49GB
+[seed 6] DeJong2D: comparison 170/220 elapsed=5100s rss=5.49GB
+CasADi - 2026-10-27 20:28:53 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 363, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:28:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 363, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:28:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 363, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:28:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 363, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 180/220 elapsed=5930s rss=5.49GB
+[seed 17] DeJong2D: comparison 180/220 elapsed=5944s rss=5.49GB
+[seed 7] DeJong2D: comparison 180/220 elapsed=6006s rss=5.49GB
+[seed 8] DeJong2D: comparison 180/220 elapsed=6016s rss=3.35GB
+[seed 10] DeJong2D: comparison 180/220 elapsed=6030s rss=5.49GB
+[seed 12] DeJong2D: comparison 180/220 elapsed=6096s rss=5.49GB
+[seed 9] DeJong2D: comparison 180/220 elapsed=6109s rss=5.49GB
+[seed 14] DeJong2D: comparison 180/220 elapsed=6123s rss=3.35GB
+[seed 15] DeJong2D: comparison 180/220 elapsed=6125s rss=5.49GB
+CasADi - 2026-10-27 20:33:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 371, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:33:35 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 371, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 4] DeJong2D: comparison 180/220 elapsed=6146s rss=5.49GB
+[seed 5] DeJong2D: comparison 180/220 elapsed=6152s rss=3.27GB
+[seed 3] DeJong2D: comparison 180/220 elapsed=6157s rss=5.49GB
+[seed 0] DeJong2D: comparison 180/220 elapsed=6163s rss=5.49GB
+[seed 16] DeJong2D: comparison 180/220 elapsed=6167s rss=3.27GB
+[seed 1] DeJong2D: comparison 180/220 elapsed=6171s rss=5.49GB
+[seed 18] DeJong2D: comparison 180/220 elapsed=6186s rss=5.49GB
+[seed 19] DeJong2D: comparison 180/220 elapsed=6188s rss=3.27GB
+[seed 11] DeJong2D: comparison 180/220 elapsed=6206s rss=5.49GB
+[seed 13] DeJong2D: comparison 180/220 elapsed=6229s rss=5.49GB
+[seed 6] DeJong2D: comparison 180/220 elapsed=6251s rss=3.35GB
+CasADi - 2026-10-27 20:36:12 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 371, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:47:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 379, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:47:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 379, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 190/220 elapsed=7241s rss=3.35GB
+[seed 17] DeJong2D: comparison 190/220 elapsed=7295s rss=3.35GB
+[seed 7] DeJong2D: comparison 190/220 elapsed=7301s rss=5.49GB
+[seed 10] DeJong2D: comparison 190/220 elapsed=7310s rss=3.35GB
+[seed 8] DeJong2D: comparison 190/220 elapsed=7399s rss=3.27GB
+[seed 9] DeJong2D: comparison 190/220 elapsed=7425s rss=5.49GB
+[seed 14] DeJong2D: comparison 190/220 elapsed=7433s rss=3.35GB
+[seed 3] DeJong2D: comparison 190/220 elapsed=7446s rss=5.49GB
+[seed 0] DeJong2D: comparison 190/220 elapsed=7454s rss=2.27GB
+[seed 12] DeJong2D: comparison 190/220 elapsed=7454s rss=5.49GB
+[seed 16] DeJong2D: comparison 190/220 elapsed=7455s rss=2.12GB
+[seed 5] DeJong2D: comparison 190/220 elapsed=7471s rss=3.27GB
+[seed 19] DeJong2D: comparison 190/220 elapsed=7493s rss=2.26GB
+[seed 15] DeJong2D: comparison 190/220 elapsed=7499s rss=2.27GB
+[seed 11] DeJong2D: comparison 190/220 elapsed=7503s rss=2.12GB
+[seed 4] DeJong2D: comparison 190/220 elapsed=7511s rss=5.49GB
+[seed 13] DeJong2D: comparison 190/220 elapsed=7519s rss=5.49GB
+[seed 1] DeJong2D: comparison 190/220 elapsed=7532s rss=2.12GB
+[seed 18] DeJong2D: comparison 190/220 elapsed=7540s rss=2.25GB
+[seed 6] DeJong2D: comparison 190/220 elapsed=7615s rss=2.12GB
+CasADi - 2026-10-27 21:00:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:00:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:00:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:00:29 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 395, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] DeJong2D: comparison 200/220 elapsed=8964s rss=8.41GB
+[seed 10] DeJong2D: comparison 200/220 elapsed=8985s rss=8.41GB
+[seed 7] DeJong2D: comparison 200/220 elapsed=8998s rss=5.78GB
+[seed 17] DeJong2D: comparison 200/220 elapsed=9017s rss=8.41GB
+[seed 8] DeJong2D: comparison 200/220 elapsed=9109s rss=8.41GB
+[seed 14] DeJong2D: comparison 200/220 elapsed=9149s rss=8.41GB
+[seed 9] DeJong2D: comparison 200/220 elapsed=9149s rss=5.78GB
+[seed 0] DeJong2D: comparison 200/220 elapsed=9151s rss=5.78GB
+[seed 3] DeJong2D: comparison 200/220 elapsed=9153s rss=8.42GB
+[seed 5] DeJong2D: comparison 200/220 elapsed=9162s rss=8.41GB
+[seed 12] DeJong2D: comparison 200/220 elapsed=9166s rss=5.78GB
+[seed 16] DeJong2D: comparison 200/220 elapsed=9166s rss=5.78GB
+[seed 19] DeJong2D: comparison 200/220 elapsed=9208s rss=5.78GB
+[seed 11] DeJong2D: comparison 200/220 elapsed=9229s rss=5.78GB
+[seed 13] DeJong2D: comparison 200/220 elapsed=9229s rss=8.41GB
+[seed 15] DeJong2D: comparison 200/220 elapsed=9246s rss=5.78GB
+[seed 4] DeJong2D: comparison 200/220 elapsed=9262s rss=8.42GB
+[seed 18] DeJong2D: comparison 200/220 elapsed=9262s rss=8.41GB
+[seed 1] DeJong2D: comparison 200/220 elapsed=9269s rss=8.41GB
+[seed 6] DeJong2D: comparison 200/220 elapsed=9328s rss=8.41GB
+[seed 10] DeJong2D: comparison 210/220 elapsed=10698s rss=8.41GB
+[seed 2] DeJong2D: comparison 210/220 elapsed=10703s rss=8.41GB
+[seed 17] DeJong2D: comparison 210/220 elapsed=10752s rss=8.41GB
+[seed 7] DeJong2D: comparison 210/220 elapsed=10762s rss=5.78GB
+[seed 8] DeJong2D: comparison 210/220 elapsed=10852s rss=8.41GB
+[seed 14] DeJong2D: comparison 210/220 elapsed=10879s rss=5.78GB
+[seed 3] DeJong2D: comparison 210/220 elapsed=10883s rss=8.42GB
+[seed 5] DeJong2D: comparison 210/220 elapsed=10892s rss=8.41GB
+[seed 9] DeJong2D: comparison 210/220 elapsed=10897s rss=5.78GB
+[seed 0] DeJong2D: comparison 210/220 elapsed=10908s rss=5.78GB
+CasADi - 2026-10-27 21:53:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 429, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 16] DeJong2D: comparison 210/220 elapsed=10920s rss=5.78GB
+[seed 12] DeJong2D: comparison 210/220 elapsed=10922s rss=5.78GB
+[seed 11] DeJong2D: comparison 210/220 elapsed=10969s rss=5.78GB
+[seed 13] DeJong2D: comparison 210/220 elapsed=10978s rss=8.41GB
+[seed 19] DeJong2D: comparison 210/220 elapsed=10992s rss=5.78GB
+[seed 15] DeJong2D: comparison 210/220 elapsed=11001s rss=5.78GB
+[seed 4] DeJong2D: comparison 210/220 elapsed=11026s rss=5.78GB
+[seed 18] DeJong2D: comparison 210/220 elapsed=11032s rss=5.78GB
+[seed 1] DeJong2D: comparison 210/220 elapsed=11049s rss=5.78GB
+[seed 6] DeJong2D: comparison 210/220 elapsed=11105s rss=5.78GB
+[seed 2] DeJong2D: comparison 220/220 elapsed=12729s rss=8.41GB
+  [DeJong2D] seed 2 done (1/20)
+[seed 10] DeJong2D: comparison 220/220 elapsed=12740s rss=8.41GB
+  [DeJong2D] seed 10 done (2/20)
+[seed 17] DeJong2D: comparison 220/220 elapsed=12772s rss=5.78GB
+  [DeJong2D] seed 17 done (3/20)
+[seed 7] DeJong2D: comparison 220/220 elapsed=12801s rss=5.78GB
+  [DeJong2D] seed 7 done (4/20)
+[seed 3] DeJong2D: comparison 220/220 elapsed=12868s rss=8.42GB
+  [DeJong2D] seed 3 done (5/20)
+[seed 8] DeJong2D: comparison 220/220 elapsed=12874s rss=8.41GB
+  [DeJong2D] seed 8 done (6/20)
+[seed 14] DeJong2D: comparison 220/220 elapsed=12931s rss=5.78GB
+  [DeJong2D] seed 14 done (7/20)
+[seed 12] DeJong2D: comparison 220/220 elapsed=12944s rss=5.78GB
+  [DeJong2D] seed 12 done (8/20)
+[seed 0] DeJong2D: comparison 220/220 elapsed=12945s rss=5.78GB
+  [DeJong2D] seed 0 done (9/20)
+[seed 5] DeJong2D: comparison 220/220 elapsed=12967s rss=8.41GB
+  [DeJong2D] seed 5 done (10/20)
+[seed 9] DeJong2D: comparison 220/220 elapsed=12980s rss=5.78GB
+  [DeJong2D] seed 9 done (11/20)
+[seed 16] DeJong2D: comparison 220/220 elapsed=13004s rss=5.78GB
+  [DeJong2D] seed 16 done (12/20)
+[seed 15] DeJong2D: comparison 220/220 elapsed=13045s rss=5.78GB
+  [DeJong2D] seed 15 done (13/20)
+[seed 18] DeJong2D: comparison 220/220 elapsed=13054s rss=5.78GB
+  [DeJong2D] seed 18 done (14/20)
+[seed 11] DeJong2D: comparison 220/220 elapsed=13059s rss=5.78GB
+  [DeJong2D] seed 11 done (15/20)
+[seed 13] DeJong2D: comparison 220/220 elapsed=13076s rss=8.41GB
+  [DeJong2D] seed 13 done (16/20)
+[seed 1] DeJong2D: comparison 220/220 elapsed=13093s rss=5.78GB
+  [DeJong2D] seed 1 done (17/20)
+[seed 19] DeJong2D: comparison 220/220 elapsed=13108s rss=5.78GB
+  [DeJong2D] seed 19 done (18/20)
+[seed 4] DeJong2D: comparison 220/220 elapsed=13153s rss=5.78GB
+  [DeJong2D] seed 4 done (19/20)
+[seed 6] DeJong2D: comparison 220/220 elapsed=13243s rss=5.78GB
+  [DeJong2D] seed 6 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_lik=probit_DeJong2D_noise=0.0.csv

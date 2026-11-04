@@ -1,0 +1,640 @@
+
+Started 2026-10-27T17:51:10.964096+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Holder2D --likelihood probit --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Holder2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 6] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 19] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 9] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 8] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 14] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 16] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 11] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 18] Holder2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 2] Holder2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 7] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 10] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 13] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 3] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 2] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Holder2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 12] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 5] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 1] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 4] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 16] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 18] Holder2D: comparison 20/220 elapsed=10s rss=0.28GB
+[seed 11] Holder2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 0] Holder2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 10] Holder2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 13] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 8] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 7] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 12] Holder2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 18] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 3] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 2] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 9] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 6] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 4] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 14] Holder2D: comparison 30/220 elapsed=22s rss=0.32GB
+[seed 5] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 15] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 17] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 16] Holder2D: comparison 30/220 elapsed=23s rss=0.32GB
+[seed 1] Holder2D: comparison 30/220 elapsed=24s rss=0.32GB
+[seed 11] Holder2D: comparison 40/220 elapsed=36s rss=0.32GB
+[seed 0] Holder2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 13] Holder2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 3] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 12] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 10] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 19] Holder2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 2] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 9] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 18] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 7] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 8] Holder2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 4] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 5] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 6] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 16] Holder2D: comparison 40/220 elapsed=43s rss=0.32GB
+[seed 14] Holder2D: comparison 40/220 elapsed=44s rss=0.32GB
+[seed 15] Holder2D: comparison 40/220 elapsed=45s rss=0.32GB
+[seed 17] Holder2D: comparison 40/220 elapsed=45s rss=0.32GB
+CasADi - 2026-10-27 18:51:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 91, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 1] Holder2D: comparison 40/220 elapsed=46s rss=0.32GB
+[seed 11] Holder2D: comparison 50/220 elapsed=66s rss=0.32GB
+[seed 0] Holder2D: comparison 50/220 elapsed=70s rss=0.32GB
+[seed 13] Holder2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 3] Holder2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 19] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 12] Holder2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 7] Holder2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 18] Holder2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 5] Holder2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 9] Holder2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 10] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 2] Holder2D: comparison 50/220 elapsed=78s rss=0.32GB
+[seed 8] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 14] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 16] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 6] Holder2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 4] Holder2D: comparison 50/220 elapsed=80s rss=0.32GB
+[seed 15] Holder2D: comparison 50/220 elapsed=81s rss=0.32GB
+[seed 1] Holder2D: comparison 50/220 elapsed=83s rss=0.32GB
+[seed 17] Holder2D: comparison 50/220 elapsed=84s rss=0.32GB
+[seed 11] Holder2D: comparison 60/220 elapsed=119s rss=0.45GB
+CasADi - 2026-10-27 18:53:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 125, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] Holder2D: comparison 60/220 elapsed=129s rss=0.45GB
+[seed 13] Holder2D: comparison 60/220 elapsed=131s rss=0.53GB
+[seed 3] Holder2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 14] Holder2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 19] Holder2D: comparison 60/220 elapsed=134s rss=0.53GB
+[seed 5] Holder2D: comparison 60/220 elapsed=135s rss=0.45GB
+[seed 18] Holder2D: comparison 60/220 elapsed=136s rss=0.53GB
+[seed 7] Holder2D: comparison 60/220 elapsed=136s rss=0.45GB
+[seed 16] Holder2D: comparison 60/220 elapsed=138s rss=0.53GB
+[seed 9] Holder2D: comparison 60/220 elapsed=138s rss=0.45GB
+[seed 10] Holder2D: comparison 60/220 elapsed=139s rss=0.53GB
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:33 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:53:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 127, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 1] Holder2D: comparison 60/220 elapsed=143s rss=0.53GB
+[seed 4] Holder2D: comparison 60/220 elapsed=143s rss=0.53GB
+[seed 2] Holder2D: comparison 60/220 elapsed=144s rss=0.53GB
+[seed 6] Holder2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 12] Holder2D: comparison 60/220 elapsed=145s rss=0.45GB
+[seed 17] Holder2D: comparison 60/220 elapsed=146s rss=0.53GB
+[seed 8] Holder2D: comparison 60/220 elapsed=151s rss=0.53GB
+[seed 15] Holder2D: comparison 60/220 elapsed=157s rss=0.45GB
+CasADi - 2026-10-27 18:53:56 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 135, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 11] Holder2D: comparison 70/220 elapsed=190s rss=0.45GB
+[seed 0] Holder2D: comparison 70/220 elapsed=208s rss=0.45GB
+[seed 3] Holder2D: comparison 70/220 elapsed=212s rss=0.45GB
+[seed 5] Holder2D: comparison 70/220 elapsed=213s rss=0.45GB
+[seed 13] Holder2D: comparison 70/220 elapsed=214s rss=0.53GB
+[seed 14] Holder2D: comparison 70/220 elapsed=216s rss=0.45GB
+[seed 18] Holder2D: comparison 70/220 elapsed=220s rss=0.53GB
+[seed 16] Holder2D: comparison 70/220 elapsed=221s rss=0.53GB
+[seed 19] Holder2D: comparison 70/220 elapsed=223s rss=0.53GB
+[seed 10] Holder2D: comparison 70/220 elapsed=225s rss=0.53GB
+[seed 7] Holder2D: comparison 70/220 elapsed=228s rss=0.45GB
+[seed 9] Holder2D: comparison 70/220 elapsed=231s rss=0.45GB
+[seed 4] Holder2D: comparison 70/220 elapsed=233s rss=0.53GB
+[seed 1] Holder2D: comparison 70/220 elapsed=234s rss=0.53GB
+[seed 12] Holder2D: comparison 70/220 elapsed=235s rss=0.45GB
+[seed 17] Holder2D: comparison 70/220 elapsed=240s rss=0.53GB
+[seed 2] Holder2D: comparison 70/220 elapsed=243s rss=0.53GB
+[seed 6] Holder2D: comparison 70/220 elapsed=247s rss=0.45GB
+[seed 15] Holder2D: comparison 70/220 elapsed=258s rss=0.45GB
+[seed 8] Holder2D: comparison 70/220 elapsed=260s rss=0.53GB
+CasADi - 2026-10-27 18:56:16 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 159, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:56:16 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 159, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 18:56:16 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 159, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 11] Holder2D: comparison 80/220 elapsed=310s rss=0.45GB
+[seed 3] Holder2D: comparison 80/220 elapsed=327s rss=0.45GB
+[seed 13] Holder2D: comparison 80/220 elapsed=338s rss=0.53GB
+[seed 0] Holder2D: comparison 80/220 elapsed=339s rss=0.45GB
+[seed 18] Holder2D: comparison 80/220 elapsed=343s rss=0.53GB
+[seed 5] Holder2D: comparison 80/220 elapsed=344s rss=0.45GB
+[seed 14] Holder2D: comparison 80/220 elapsed=349s rss=0.45GB
+[seed 10] Holder2D: comparison 80/220 elapsed=357s rss=0.53GB
+[seed 19] Holder2D: comparison 80/220 elapsed=361s rss=0.53GB
+[seed 16] Holder2D: comparison 80/220 elapsed=362s rss=0.53GB
+[seed 12] Holder2D: comparison 80/220 elapsed=362s rss=0.45GB
+[seed 4] Holder2D: comparison 80/220 elapsed=367s rss=0.53GB
+[seed 9] Holder2D: comparison 80/220 elapsed=368s rss=0.45GB
+[seed 1] Holder2D: comparison 80/220 elapsed=370s rss=0.53GB
+[seed 17] Holder2D: comparison 80/220 elapsed=372s rss=0.53GB
+[seed 7] Holder2D: comparison 80/220 elapsed=375s rss=0.45GB
+[seed 6] Holder2D: comparison 80/220 elapsed=388s rss=0.45GB
+[seed 2] Holder2D: comparison 80/220 elapsed=395s rss=0.53GB
+[seed 15] Holder2D: comparison 80/220 elapsed=399s rss=0.45GB
+[seed 8] Holder2D: comparison 80/220 elapsed=411s rss=0.53GB
+[seed 11] Holder2D: comparison 90/220 elapsed=501s rss=1.00GB
+[seed 13] Holder2D: comparison 90/220 elapsed=506s rss=1.00GB
+[seed 3] Holder2D: comparison 90/220 elapsed=513s rss=1.00GB
+[seed 0] Holder2D: comparison 90/220 elapsed=536s rss=1.00GB
+[seed 5] Holder2D: comparison 90/220 elapsed=546s rss=1.00GB
+[seed 14] Holder2D: comparison 90/220 elapsed=546s rss=1.00GB
+[seed 18] Holder2D: comparison 90/220 elapsed=550s rss=1.00GB
+[seed 1] Holder2D: comparison 90/220 elapsed=553s rss=1.00GB
+[seed 12] Holder2D: comparison 90/220 elapsed=554s rss=1.00GB
+[seed 19] Holder2D: comparison 90/220 elapsed=558s rss=1.00GB
+[seed 10] Holder2D: comparison 90/220 elapsed=563s rss=1.00GB
+[seed 17] Holder2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 9] Holder2D: comparison 90/220 elapsed=568s rss=1.00GB
+[seed 16] Holder2D: comparison 90/220 elapsed=569s rss=1.00GB
+CasADi - 2026-10-27 19:00:41 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 189, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:00:41 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 189, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:00:41 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 189, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 4] Holder2D: comparison 90/220 elapsed=569s rss=1.00GB
+[seed 7] Holder2D: comparison 90/220 elapsed=580s rss=1.00GB
+[seed 2] Holder2D: comparison 90/220 elapsed=589s rss=1.00GB
+[seed 6] Holder2D: comparison 90/220 elapsed=604s rss=1.00GB
+[seed 15] Holder2D: comparison 90/220 elapsed=605s rss=1.00GB
+[seed 8] Holder2D: comparison 90/220 elapsed=630s rss=1.00GB
+[seed 13] Holder2D: comparison 100/220 elapsed=724s rss=1.00GB
+CasADi - 2026-10-27 19:03:24 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 203, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:03:24 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 203, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 11] Holder2D: comparison 100/220 elapsed=733s rss=1.00GB
+[seed 3] Holder2D: comparison 100/220 elapsed=735s rss=1.00GB
+[seed 14] Holder2D: comparison 100/220 elapsed=779s rss=1.00GB
+[seed 0] Holder2D: comparison 100/220 elapsed=781s rss=1.00GB
+[seed 18] Holder2D: comparison 100/220 elapsed=782s rss=1.00GB
+[seed 12] Holder2D: comparison 100/220 elapsed=788s rss=1.00GB
+[seed 1] Holder2D: comparison 100/220 elapsed=789s rss=1.00GB
+[seed 5] Holder2D: comparison 100/220 elapsed=793s rss=1.00GB
+[seed 19] Holder2D: comparison 100/220 elapsed=798s rss=1.00GB
+[seed 17] Holder2D: comparison 100/220 elapsed=799s rss=1.01GB
+[seed 16] Holder2D: comparison 100/220 elapsed=805s rss=1.00GB
+[seed 10] Holder2D: comparison 100/220 elapsed=808s rss=1.00GB
+[seed 2] Holder2D: comparison 100/220 elapsed=817s rss=1.00GB
+[seed 4] Holder2D: comparison 100/220 elapsed=821s rss=1.00GB
+[seed 9] Holder2D: comparison 100/220 elapsed=824s rss=1.00GB
+[seed 7] Holder2D: comparison 100/220 elapsed=824s rss=1.00GB
+[seed 6] Holder2D: comparison 100/220 elapsed=845s rss=1.00GB
+[seed 15] Holder2D: comparison 100/220 elapsed=850s rss=1.00GB
+[seed 8] Holder2D: comparison 100/220 elapsed=883s rss=1.00GB
+CasADi - 2026-10-27 19:08:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:08:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:08:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 217, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 110/220 elapsed=1025s rss=1.00GB
+[seed 3] Holder2D: comparison 110/220 elapsed=1026s rss=1.00GB
+[seed 11] Holder2D: comparison 110/220 elapsed=1034s rss=1.00GB
+[seed 18] Holder2D: comparison 110/220 elapsed=1091s rss=1.00GB
+[seed 14] Holder2D: comparison 110/220 elapsed=1092s rss=1.00GB
+[seed 0] Holder2D: comparison 110/220 elapsed=1100s rss=1.00GB
+[seed 5] Holder2D: comparison 110/220 elapsed=1102s rss=1.00GB
+[seed 12] Holder2D: comparison 110/220 elapsed=1102s rss=1.00GB
+[seed 17] Holder2D: comparison 110/220 elapsed=1103s rss=1.01GB
+[seed 1] Holder2D: comparison 110/220 elapsed=1104s rss=1.00GB
+[seed 19] Holder2D: comparison 110/220 elapsed=1112s rss=1.00GB
+[seed 2] Holder2D: comparison 110/220 elapsed=1119s rss=1.00GB
+[seed 16] Holder2D: comparison 110/220 elapsed=1125s rss=1.00GB
+[seed 10] Holder2D: comparison 110/220 elapsed=1134s rss=1.00GB
+[seed 4] Holder2D: comparison 110/220 elapsed=1139s rss=1.00GB
+[seed 9] Holder2D: comparison 110/220 elapsed=1142s rss=1.00GB
+[seed 7] Holder2D: comparison 110/220 elapsed=1144s rss=1.00GB
+[seed 15] Holder2D: comparison 110/220 elapsed=1165s rss=1.00GB
+[seed 6] Holder2D: comparison 110/220 elapsed=1180s rss=1.00GB
+[seed 8] Holder2D: comparison 110/220 elapsed=1204s rss=1.00GB
+CasADi - 2026-10-27 19:11:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:11:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:12:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 229, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:14:24 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 237, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:14:32 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:14:32 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:14:32 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 241, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 120/220 elapsed=1447s rss=1.91GB
+[seed 11] Holder2D: comparison 120/220 elapsed=1448s rss=1.91GB
+[seed 3] Holder2D: comparison 120/220 elapsed=1452s rss=1.91GB
+[seed 14] Holder2D: comparison 120/220 elapsed=1499s rss=1.91GB
+[seed 18] Holder2D: comparison 120/220 elapsed=1518s rss=1.91GB
+[seed 5] Holder2D: comparison 120/220 elapsed=1534s rss=1.91GB
+[seed 2] Holder2D: comparison 120/220 elapsed=1536s rss=1.91GB
+[seed 12] Holder2D: comparison 120/220 elapsed=1541s rss=1.91GB
+[seed 17] Holder2D: comparison 120/220 elapsed=1542s rss=1.91GB
+[seed 1] Holder2D: comparison 120/220 elapsed=1542s rss=1.91GB
+[seed 19] Holder2D: comparison 120/220 elapsed=1546s rss=1.91GB
+[seed 0] Holder2D: comparison 120/220 elapsed=1546s rss=1.91GB
+[seed 16] Holder2D: comparison 120/220 elapsed=1550s rss=1.91GB
+[seed 10] Holder2D: comparison 120/220 elapsed=1575s rss=1.91GB
+[seed 9] Holder2D: comparison 120/220 elapsed=1581s rss=1.91GB
+[seed 15] Holder2D: comparison 120/220 elapsed=1581s rss=1.91GB
+[seed 4] Holder2D: comparison 120/220 elapsed=1588s rss=1.91GB
+[seed 7] Holder2D: comparison 120/220 elapsed=1593s rss=1.91GB
+[seed 6] Holder2D: comparison 120/220 elapsed=1626s rss=1.91GB
+[seed 8] Holder2D: comparison 120/220 elapsed=1642s rss=1.91GB
+CasADi - 2026-10-27 19:19:05 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 253, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:21:07 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 259, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 130/220 elapsed=1908s rss=1.91GB
+[seed 3] Holder2D: comparison 130/220 elapsed=1911s rss=1.91GB
+[seed 11] Holder2D: comparison 130/220 elapsed=1931s rss=1.91GB
+[seed 14] Holder2D: comparison 130/220 elapsed=1964s rss=1.91GB
+[seed 16] Holder2D: comparison 130/220 elapsed=2009s rss=1.91GB
+[seed 18] Holder2D: comparison 130/220 elapsed=2013s rss=1.91GB
+[seed 2] Holder2D: comparison 130/220 elapsed=2021s rss=1.91GB
+[seed 5] Holder2D: comparison 130/220 elapsed=2040s rss=1.91GB
+[seed 12] Holder2D: comparison 130/220 elapsed=2041s rss=1.91GB
+[seed 1] Holder2D: comparison 130/220 elapsed=2041s rss=1.91GB
+[seed 17] Holder2D: comparison 130/220 elapsed=2042s rss=1.91GB
+[seed 0] Holder2D: comparison 130/220 elapsed=2048s rss=1.91GB
+[seed 19] Holder2D: comparison 130/220 elapsed=2051s rss=1.91GB
+[seed 15] Holder2D: comparison 130/220 elapsed=2059s rss=1.91GB
+[seed 10] Holder2D: comparison 130/220 elapsed=2078s rss=1.91GB
+[seed 4] Holder2D: comparison 130/220 elapsed=2092s rss=1.91GB
+[seed 9] Holder2D: comparison 130/220 elapsed=2093s rss=1.91GB
+[seed 7] Holder2D: comparison 130/220 elapsed=2095s rss=1.91GB
+[seed 6] Holder2D: comparison 130/220 elapsed=2130s rss=1.91GB
+CasADi - 2026-10-27 19:26:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:26:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:26:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:26:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:26:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:26:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 271, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 8] Holder2D: comparison 130/220 elapsed=2144s rss=1.91GB
+CasADi - 2026-10-27 19:30:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 279, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 140/220 elapsed=2553s rss=3.36GB
+[seed 3] Holder2D: comparison 140/220 elapsed=2564s rss=3.36GB
+[seed 11] Holder2D: comparison 140/220 elapsed=2575s rss=3.36GB
+[seed 14] Holder2D: comparison 140/220 elapsed=2630s rss=3.36GB
+[seed 16] Holder2D: comparison 140/220 elapsed=2663s rss=3.36GB
+[seed 2] Holder2D: comparison 140/220 elapsed=2680s rss=3.36GB
+[seed 15] Holder2D: comparison 140/220 elapsed=2687s rss=3.36GB
+[seed 18] Holder2D: comparison 140/220 elapsed=2687s rss=3.36GB
+[seed 17] Holder2D: comparison 140/220 elapsed=2702s rss=3.36GB
+[seed 12] Holder2D: comparison 140/220 elapsed=2705s rss=3.36GB
+[seed 5] Holder2D: comparison 140/220 elapsed=2714s rss=3.36GB
+[seed 1] Holder2D: comparison 140/220 elapsed=2728s rss=3.36GB
+[seed 19] Holder2D: comparison 140/220 elapsed=2737s rss=3.36GB
+[seed 10] Holder2D: comparison 140/220 elapsed=2743s rss=3.36GB
+[seed 4] Holder2D: comparison 140/220 elapsed=2749s rss=3.36GB
+[seed 9] Holder2D: comparison 140/220 elapsed=2764s rss=3.36GB
+[seed 7] Holder2D: comparison 140/220 elapsed=2765s rss=3.36GB
+CasADi - 2026-10-27 19:37:37 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 289, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:37:37 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 289, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:37:37 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 289, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 0] Holder2D: comparison 140/220 elapsed=2796s rss=3.36GB
+[seed 6] Holder2D: comparison 140/220 elapsed=2814s rss=3.36GB
+[seed 8] Holder2D: comparison 140/220 elapsed=2823s rss=3.36GB
+CasADi - 2026-10-27 19:38:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 293, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:38:42 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 293, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:40:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 299, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:40:06 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 299, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 150/220 elapsed=3249s rss=3.36GB
+[seed 3] Holder2D: comparison 150/220 elapsed=3269s rss=2.27GB
+[seed 11] Holder2D: comparison 150/220 elapsed=3286s rss=3.36GB
+[seed 15] Holder2D: comparison 150/220 elapsed=3335s rss=3.36GB
+[seed 14] Holder2D: comparison 150/220 elapsed=3353s rss=3.36GB
+CasADi - 2026-10-27 19:47:13 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:47:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 16] Holder2D: comparison 150/220 elapsed=3376s rss=2.27GB
+[seed 18] Holder2D: comparison 150/220 elapsed=3383s rss=3.36GB
+[seed 2] Holder2D: comparison 150/220 elapsed=3398s rss=2.27GB
+[seed 17] Holder2D: comparison 150/220 elapsed=3412s rss=3.36GB
+[seed 12] Holder2D: comparison 150/220 elapsed=3427s rss=3.36GB
+[seed 5] Holder2D: comparison 150/220 elapsed=3441s rss=2.27GB
+[seed 1] Holder2D: comparison 150/220 elapsed=3455s rss=3.36GB
+[seed 19] Holder2D: comparison 150/220 elapsed=3464s rss=2.27GB
+[seed 10] Holder2D: comparison 150/220 elapsed=3465s rss=3.36GB
+CasADi - 2026-10-27 19:48:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 307, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:48:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 307, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 4] Holder2D: comparison 150/220 elapsed=3467s rss=3.36GB
+CasADi - 2026-10-27 19:49:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 307, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 7] Holder2D: comparison 150/220 elapsed=3480s rss=2.27GB
+[seed 9] Holder2D: comparison 150/220 elapsed=3491s rss=3.36GB
+[seed 0] Holder2D: comparison 150/220 elapsed=3522s rss=3.36GB
+[seed 6] Holder2D: comparison 150/220 elapsed=3553s rss=2.27GB
+[seed 8] Holder2D: comparison 150/220 elapsed=3565s rss=3.36GB
+CasADi - 2026-10-27 19:51:13 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 311, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:54:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 317, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:54:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 317, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:54:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 317, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:56:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 317, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 19:56:08 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 317, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 160/220 elapsed=4089s rss=3.36GB
+[seed 3] Holder2D: comparison 160/220 elapsed=4122s rss=2.27GB
+[seed 11] Holder2D: comparison 160/220 elapsed=4142s rss=3.36GB
+[seed 15] Holder2D: comparison 160/220 elapsed=4146s rss=3.36GB
+[seed 18] Holder2D: comparison 160/220 elapsed=4192s rss=3.36GB
+[seed 14] Holder2D: comparison 160/220 elapsed=4201s rss=3.36GB
+[seed 16] Holder2D: comparison 160/220 elapsed=4212s rss=2.27GB
+[seed 2] Holder2D: comparison 160/220 elapsed=4241s rss=2.27GB
+[seed 17] Holder2D: comparison 160/220 elapsed=4266s rss=3.36GB
+[seed 4] Holder2D: comparison 160/220 elapsed=4298s rss=3.36GB
+[seed 12] Holder2D: comparison 160/220 elapsed=4299s rss=3.36GB
+[seed 1] Holder2D: comparison 160/220 elapsed=4307s rss=3.36GB
+[seed 5] Holder2D: comparison 160/220 elapsed=4322s rss=2.27GB
+[seed 10] Holder2D: comparison 160/220 elapsed=4329s rss=3.36GB
+[seed 19] Holder2D: comparison 160/220 elapsed=4329s rss=2.27GB
+[seed 7] Holder2D: comparison 160/220 elapsed=4337s rss=2.27GB
+[seed 9] Holder2D: comparison 160/220 elapsed=4366s rss=3.36GB
+[seed 0] Holder2D: comparison 160/220 elapsed=4373s rss=3.36GB
+[seed 8] Holder2D: comparison 160/220 elapsed=4424s rss=3.36GB
+[seed 6] Holder2D: comparison 160/220 elapsed=4432s rss=2.27GB
+CasADi - 2026-10-27 20:17:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 343, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:17:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 343, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 170/220 elapsed=5209s rss=5.49GB
+[seed 15] Holder2D: comparison 170/220 elapsed=5232s rss=5.49GB
+[seed 3] Holder2D: comparison 170/220 elapsed=5268s rss=3.27GB
+[seed 11] Holder2D: comparison 170/220 elapsed=5292s rss=5.49GB
+[seed 16] Holder2D: comparison 170/220 elapsed=5299s rss=5.49GB
+[seed 18] Holder2D: comparison 170/220 elapsed=5342s rss=5.49GB
+CasADi - 2026-10-27 20:20:14 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 349, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] Holder2D: comparison 170/220 elapsed=5371s rss=3.27GB
+[seed 14] Holder2D: comparison 170/220 elapsed=5379s rss=5.49GB
+[seed 17] Holder2D: comparison 170/220 elapsed=5385s rss=3.35GB
+[seed 4] Holder2D: comparison 170/220 elapsed=5439s rss=3.35GB
+[seed 12] Holder2D: comparison 170/220 elapsed=5452s rss=5.49GB
+[seed 1] Holder2D: comparison 170/220 elapsed=5453s rss=5.49GB
+[seed 10] Holder2D: comparison 170/220 elapsed=5466s rss=3.35GB
+CasADi - 2026-10-27 20:22:34 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 351, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 19] Holder2D: comparison 170/220 elapsed=5505s rss=5.49GB
+[seed 5] Holder2D: comparison 170/220 elapsed=5508s rss=5.49GB
+[seed 7] Holder2D: comparison 170/220 elapsed=5517s rss=5.49GB
+[seed 9] Holder2D: comparison 170/220 elapsed=5540s rss=5.49GB
+[seed 0] Holder2D: comparison 170/220 elapsed=5547s rss=5.49GB
+[seed 8] Holder2D: comparison 170/220 elapsed=5585s rss=5.49GB
+[seed 6] Holder2D: comparison 170/220 elapsed=5632s rss=3.27GB
+CasADi - 2026-10-27 20:26:13 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 357, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:27:03 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 351, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:28:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 353, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:30:17 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 357, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:30:18 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 357, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 15] Holder2D: comparison 180/220 elapsed=6370s rss=5.49GB
+[seed 13] Holder2D: comparison 180/220 elapsed=6411s rss=5.49GB
+[seed 11] Holder2D: comparison 180/220 elapsed=6493s rss=5.49GB
+[seed 3] Holder2D: comparison 180/220 elapsed=6497s rss=3.27GB
+[seed 16] Holder2D: comparison 180/220 elapsed=6524s rss=5.49GB
+[seed 18] Holder2D: comparison 180/220 elapsed=6560s rss=5.49GB
+[seed 2] Holder2D: comparison 180/220 elapsed=6583s rss=3.27GB
+[seed 17] Holder2D: comparison 180/220 elapsed=6595s rss=3.35GB
+[seed 14] Holder2D: comparison 180/220 elapsed=6595s rss=5.49GB
+[seed 4] Holder2D: comparison 180/220 elapsed=6629s rss=3.35GB
+[seed 12] Holder2D: comparison 180/220 elapsed=6666s rss=5.49GB
+[seed 10] Holder2D: comparison 180/220 elapsed=6690s rss=3.35GB
+[seed 1] Holder2D: comparison 180/220 elapsed=6694s rss=5.49GB
+[seed 5] Holder2D: comparison 180/220 elapsed=6730s rss=5.49GB
+[seed 0] Holder2D: comparison 180/220 elapsed=6731s rss=3.35GB
+[seed 19] Holder2D: comparison 180/220 elapsed=6737s rss=3.27GB
+[seed 9] Holder2D: comparison 180/220 elapsed=6758s rss=5.49GB
+[seed 7] Holder2D: comparison 180/220 elapsed=6759s rss=5.49GB
+[seed 8] Holder2D: comparison 180/220 elapsed=6806s rss=3.35GB
+CasADi - 2026-10-27 20:44:56 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 373, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:44:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 373, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:44:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 373, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:44:57 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 373, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 6] Holder2D: comparison 180/220 elapsed=6863s rss=3.27GB
+CasADi - 2026-10-27 20:56:54 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 379, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 20:56:54 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 379, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 15] Holder2D: comparison 190/220 elapsed=7651s rss=2.26GB
+[seed 13] Holder2D: comparison 190/220 elapsed=7756s rss=5.49GB
+CasADi - 2026-10-27 21:01:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 385, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 11] Holder2D: comparison 190/220 elapsed=7893s rss=5.49GB
+[seed 3] Holder2D: comparison 190/220 elapsed=7916s rss=2.26GB
+[seed 16] Holder2D: comparison 190/220 elapsed=7920s rss=2.27GB
+[seed 2] Holder2D: comparison 190/220 elapsed=7922s rss=3.27GB
+[seed 18] Holder2D: comparison 190/220 elapsed=7965s rss=3.27GB
+[seed 17] Holder2D: comparison 190/220 elapsed=7997s rss=2.24GB
+[seed 4] Holder2D: comparison 190/220 elapsed=8009s rss=3.27GB
+[seed 14] Holder2D: comparison 190/220 elapsed=8032s rss=5.49GB
+[seed 12] Holder2D: comparison 190/220 elapsed=8104s rss=2.25GB
+[seed 10] Holder2D: comparison 190/220 elapsed=8111s rss=2.27GB
+[seed 1] Holder2D: comparison 190/220 elapsed=8133s rss=3.35GB
+[seed 0] Holder2D: comparison 190/220 elapsed=8139s rss=3.35GB
+[seed 9] Holder2D: comparison 190/220 elapsed=8174s rss=5.49GB
+[seed 19] Holder2D: comparison 190/220 elapsed=8174s rss=2.27GB
+[seed 5] Holder2D: comparison 190/220 elapsed=8184s rss=5.49GB
+[seed 7] Holder2D: comparison 190/220 elapsed=8214s rss=2.26GB
+[seed 8] Holder2D: comparison 190/220 elapsed=8251s rss=2.24GB
+[seed 6] Holder2D: comparison 190/220 elapsed=8295s rss=2.12GB
+CasADi - 2026-10-27 21:12:51 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 399, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 15] Holder2D: comparison 200/220 elapsed=9319s rss=8.41GB
+CasADi - 2026-10-27 21:27:38 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 405, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 200/220 elapsed=9503s rss=8.41GB
+[seed 2] Holder2D: comparison 200/220 elapsed=9667s rss=8.41GB
+[seed 11] Holder2D: comparison 200/220 elapsed=9685s rss=5.78GB
+[seed 16] Holder2D: comparison 200/220 elapsed=9694s rss=5.78GB
+[seed 3] Holder2D: comparison 200/220 elapsed=9726s rss=8.41GB
+[seed 18] Holder2D: comparison 200/220 elapsed=9768s rss=8.41GB
+[seed 4] Holder2D: comparison 200/220 elapsed=9792s rss=5.78GB
+[seed 17] Holder2D: comparison 200/220 elapsed=9805s rss=5.78GB
+[seed 12] Holder2D: comparison 200/220 elapsed=9838s rss=8.41GB
+[seed 14] Holder2D: comparison 200/220 elapsed=9856s rss=5.78GB
+CasADi - 2026-10-27 21:36:03 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:36:18 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 407, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:36:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 411, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 10] Holder2D: comparison 200/220 elapsed=9913s rss=5.78GB
+[seed 0] Holder2D: comparison 200/220 elapsed=9928s rss=5.78GB
+[seed 9] Holder2D: comparison 200/220 elapsed=9952s rss=8.41GB
+[seed 19] Holder2D: comparison 200/220 elapsed=9964s rss=8.42GB
+[seed 1] Holder2D: comparison 200/220 elapsed=9969s rss=5.78GB
+[seed 5] Holder2D: comparison 200/220 elapsed=9972s rss=8.41GB
+[seed 7] Holder2D: comparison 200/220 elapsed=10002s rss=8.41GB
+CasADi - 2026-10-27 21:37:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 411, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:37:55 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 411, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 8] Holder2D: comparison 200/220 elapsed=10049s rss=8.41GB
+[seed 6] Holder2D: comparison 200/220 elapsed=10074s rss=5.78GB
+CasADi - 2026-10-27 21:45:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 413, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:49:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 421, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:51:25 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 417, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:51:26 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 417, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:51:26 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 417, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:51:26 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 417, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:51:26 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 417, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 15] Holder2D: comparison 210/220 elapsed=10994s rss=8.41GB
+CasADi - 2026-10-27 21:59:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 421, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 21:59:05 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 421, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:00 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:00:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 427, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 210/220 elapsed=11332s rss=8.41GB
+[seed 2] Holder2D: comparison 210/220 elapsed=11488s rss=8.41GB
+[seed 11] Holder2D: comparison 210/220 elapsed=11510s rss=5.78GB
+[seed 16] Holder2D: comparison 210/220 elapsed=11514s rss=5.78GB
+[seed 3] Holder2D: comparison 210/220 elapsed=11556s rss=8.41GB
+[seed 18] Holder2D: comparison 210/220 elapsed=11610s rss=8.41GB
+[seed 4] Holder2D: comparison 210/220 elapsed=11614s rss=5.78GB
+[seed 17] Holder2D: comparison 210/220 elapsed=11656s rss=5.78GB
+[seed 12] Holder2D: comparison 210/220 elapsed=11675s rss=8.41GB
+[seed 14] Holder2D: comparison 210/220 elapsed=11714s rss=5.78GB
+[seed 10] Holder2D: comparison 210/220 elapsed=11755s rss=5.78GB
+[seed 0] Holder2D: comparison 210/220 elapsed=11755s rss=5.78GB
+[seed 9] Holder2D: comparison 210/220 elapsed=11796s rss=8.41GB
+[seed 19] Holder2D: comparison 210/220 elapsed=11813s rss=5.78GB
+[seed 1] Holder2D: comparison 210/220 elapsed=11814s rss=5.78GB
+[seed 5] Holder2D: comparison 210/220 elapsed=11836s rss=5.78GB
+[seed 7] Holder2D: comparison 210/220 elapsed=11878s rss=8.41GB
+[seed 8] Holder2D: comparison 210/220 elapsed=11889s rss=8.41GB
+[seed 6] Holder2D: comparison 210/220 elapsed=11945s rss=5.78GB
+CasADi - 2026-10-27 22:13:04 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 431, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:47 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:48 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:26:48 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 15] Holder2D: comparison 220/220 elapsed=13004s rss=8.41GB
+  [Holder2D] seed 15 done (1/20)
+CasADi - 2026-10-27 22:28:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:28:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:28:59 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 441, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:32:16 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 445, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:32:17 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 445, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:32:20 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 445, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:33:40 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:01 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:02 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 13] Holder2D: comparison 220/220 elapsed=13406s rss=8.41GB
+  [Holder2D] seed 13 done (2/20)
+CasADi - 2026-10-27 22:34:45 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:34:46 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 443, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:36:10 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 445, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 2] Holder2D: comparison 220/220 elapsed=13578s rss=8.41GB
+  [Holder2D] seed 2 done (3/20)
+[seed 11] Holder2D: comparison 220/220 elapsed=13624s rss=5.78GB
+  [Holder2D] seed 11 done (4/20)
+[seed 16] Holder2D: comparison 220/220 elapsed=13638s rss=5.78GB
+  [Holder2D] seed 16 done (5/20)
+[seed 3] Holder2D: comparison 220/220 elapsed=13651s rss=8.41GB
+  [Holder2D] seed 3 done (6/20)
+CasADi - 2026-10-27 22:39:58 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 18] Holder2D: comparison 220/220 elapsed=13742s rss=8.41GB
+  [Holder2D] seed 18 done (7/20)
+[seed 12] Holder2D: comparison 220/220 elapsed=13751s rss=8.41GB
+  [Holder2D] seed 12 done (8/20)
+[seed 17] Holder2D: comparison 220/220 elapsed=13766s rss=5.78GB
+  [Holder2D] seed 17 done (9/20)
+CasADi - 2026-10-27 22:40:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:40:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:40:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:40:43 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 4] Holder2D: comparison 220/220 elapsed=13772s rss=5.78GB
+  [Holder2D] seed 4 done (10/20)
+CasADi - 2026-10-27 22:40:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+CasADi - 2026-10-27 22:40:44 WARNING("solver:nlp_g failed: Inf detected for output g, at (row 447, col 0).") [.../casadi/core/oracle_function.cpp:377]
+[seed 14] Holder2D: comparison 220/220 elapsed=13902s rss=5.78GB
+  [Holder2D] seed 14 done (11/20)
+[seed 10] Holder2D: comparison 220/220 elapsed=13904s rss=5.78GB
+  [Holder2D] seed 10 done (12/20)
+[seed 0] Holder2D: comparison 220/220 elapsed=13917s rss=5.78GB
+  [Holder2D] seed 0 done (13/20)
+[seed 9] Holder2D: comparison 220/220 elapsed=13946s rss=8.41GB
+  [Holder2D] seed 9 done (14/20)
+[seed 1] Holder2D: comparison 220/220 elapsed=13955s rss=5.78GB
+  [Holder2D] seed 1 done (15/20)
+[seed 19] Holder2D: comparison 220/220 elapsed=13978s rss=5.78GB
+  [Holder2D] seed 19 done (16/20)
+[seed 8] Holder2D: comparison 220/220 elapsed=13997s rss=8.41GB
+  [Holder2D] seed 8 done (17/20)
+[seed 7] Holder2D: comparison 220/220 elapsed=14011s rss=8.41GB
+  [Holder2D] seed 7 done (18/20)
+[seed 5] Holder2D: comparison 220/220 elapsed=14013s rss=5.78GB
+  [Holder2D] seed 5 done (19/20)
+[seed 6] Holder2D: comparison 220/220 elapsed=14086s rss=5.78GB
+  [Holder2D] seed 6 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_lik=probit_Holder2D_noise=0.0.csv

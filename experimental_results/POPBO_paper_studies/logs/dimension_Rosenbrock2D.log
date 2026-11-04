@@ -1,0 +1,505 @@
+
+Started 2026-10-31T08:41:17.330483+00:00
+~/miniconda3/envs/popbo_cmp/bin/python experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/run_popbo.py --problems Rosenbrock2D --seeds 20 --iters 200 --n-initial 20 --jobs 20 --out-dir experimental_results/POPBO_paper_studies
+Running POP-BO on Rosenbrock2D (noise=0.0, 20 seeds to run, 0 already checkpointed, 20 workers)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+experimental_results/POPBO_paper_studies/source_snapshot/baselines_comparison/protocol.py:127: UserWarning: The balance properties of Sobol' points require n to be a power of 2.
+  samples = sampler.random(n)
+[seed 11] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 15] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 7] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 13] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 14] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 17] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 8] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 18] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 3] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 16] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 9] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 6] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 1] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.28GB
+[seed 2] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 5] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 4] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 0] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 19] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 12] Rosenbrock2D: comparison 10/220 elapsed=3s rss=0.27GB
+[seed 10] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 11] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 7] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 13] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 3] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 0] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 2] Rosenbrock2D: comparison 20/220 elapsed=8s rss=0.28GB
+[seed 5] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 9] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 15] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 16] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 6] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 18] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 17] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 14] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 4] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 8] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 19] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 1] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 12] Rosenbrock2D: comparison 20/220 elapsed=9s rss=0.28GB
+[seed 11] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 10] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 2] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 7] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 3] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 13] Rosenbrock2D: comparison 30/220 elapsed=19s rss=0.32GB
+[seed 8] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 15] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 4] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 18] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 14] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 17] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 1] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 5] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 9] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 16] Rosenbrock2D: comparison 30/220 elapsed=20s rss=0.32GB
+[seed 12] Rosenbrock2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 0] Rosenbrock2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 6] Rosenbrock2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 19] Rosenbrock2D: comparison 30/220 elapsed=21s rss=0.32GB
+[seed 4] Rosenbrock2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 11] Rosenbrock2D: comparison 40/220 elapsed=37s rss=0.32GB
+[seed 7] Rosenbrock2D: comparison 40/220 elapsed=38s rss=0.32GB
+[seed 18] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 15] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 19] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 12] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 10] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 14] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 2] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 1] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 16] Rosenbrock2D: comparison 40/220 elapsed=39s rss=0.32GB
+[seed 8] Rosenbrock2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 9] Rosenbrock2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 3] Rosenbrock2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 13] Rosenbrock2D: comparison 40/220 elapsed=40s rss=0.32GB
+[seed 17] Rosenbrock2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 5] Rosenbrock2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 0] Rosenbrock2D: comparison 40/220 elapsed=41s rss=0.32GB
+[seed 6] Rosenbrock2D: comparison 40/220 elapsed=42s rss=0.32GB
+[seed 7] Rosenbrock2D: comparison 50/220 elapsed=68s rss=0.32GB
+[seed 19] Rosenbrock2D: comparison 50/220 elapsed=69s rss=0.32GB
+[seed 14] Rosenbrock2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 11] Rosenbrock2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 18] Rosenbrock2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 4] Rosenbrock2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 15] Rosenbrock2D: comparison 50/220 elapsed=71s rss=0.32GB
+[seed 1] Rosenbrock2D: comparison 50/220 elapsed=72s rss=0.32GB
+[seed 12] Rosenbrock2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 10] Rosenbrock2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 17] Rosenbrock2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 9] Rosenbrock2D: comparison 50/220 elapsed=74s rss=0.32GB
+[seed 16] Rosenbrock2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 13] Rosenbrock2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 2] Rosenbrock2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 3] Rosenbrock2D: comparison 50/220 elapsed=75s rss=0.32GB
+[seed 8] Rosenbrock2D: comparison 50/220 elapsed=76s rss=0.32GB
+[seed 0] Rosenbrock2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 5] Rosenbrock2D: comparison 50/220 elapsed=77s rss=0.32GB
+[seed 6] Rosenbrock2D: comparison 50/220 elapsed=79s rss=0.32GB
+[seed 14] Rosenbrock2D: comparison 60/220 elapsed=127s rss=0.45GB
+[seed 15] Rosenbrock2D: comparison 60/220 elapsed=129s rss=0.45GB
+[seed 7] Rosenbrock2D: comparison 60/220 elapsed=129s rss=0.53GB
+[seed 18] Rosenbrock2D: comparison 60/220 elapsed=130s rss=0.53GB
+[seed 19] Rosenbrock2D: comparison 60/220 elapsed=130s rss=0.45GB
+[seed 4] Rosenbrock2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 1] Rosenbrock2D: comparison 60/220 elapsed=131s rss=0.45GB
+[seed 10] Rosenbrock2D: comparison 60/220 elapsed=132s rss=0.53GB
+[seed 13] Rosenbrock2D: comparison 60/220 elapsed=132s rss=0.45GB
+[seed 11] Rosenbrock2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 9] Rosenbrock2D: comparison 60/220 elapsed=133s rss=0.45GB
+[seed 17] Rosenbrock2D: comparison 60/220 elapsed=136s rss=0.45GB
+[seed 12] Rosenbrock2D: comparison 60/220 elapsed=136s rss=0.45GB
+[seed 5] Rosenbrock2D: comparison 60/220 elapsed=136s rss=0.45GB
+[seed 2] Rosenbrock2D: comparison 60/220 elapsed=137s rss=0.45GB
+[seed 3] Rosenbrock2D: comparison 60/220 elapsed=138s rss=0.45GB
+[seed 16] Rosenbrock2D: comparison 60/220 elapsed=138s rss=0.45GB
+[seed 0] Rosenbrock2D: comparison 60/220 elapsed=140s rss=0.45GB
+[seed 8] Rosenbrock2D: comparison 60/220 elapsed=141s rss=0.45GB
+[seed 6] Rosenbrock2D: comparison 60/220 elapsed=141s rss=0.53GB
+[seed 15] Rosenbrock2D: comparison 70/220 elapsed=209s rss=0.45GB
+[seed 19] Rosenbrock2D: comparison 70/220 elapsed=213s rss=0.45GB
+[seed 1] Rosenbrock2D: comparison 70/220 elapsed=213s rss=0.45GB
+[seed 14] Rosenbrock2D: comparison 70/220 elapsed=214s rss=0.45GB
+[seed 9] Rosenbrock2D: comparison 70/220 elapsed=214s rss=0.45GB
+[seed 13] Rosenbrock2D: comparison 70/220 elapsed=214s rss=0.45GB
+[seed 4] Rosenbrock2D: comparison 70/220 elapsed=215s rss=0.45GB
+[seed 10] Rosenbrock2D: comparison 70/220 elapsed=216s rss=0.53GB
+[seed 18] Rosenbrock2D: comparison 70/220 elapsed=217s rss=0.53GB
+[seed 7] Rosenbrock2D: comparison 70/220 elapsed=218s rss=0.53GB
+[seed 5] Rosenbrock2D: comparison 70/220 elapsed=219s rss=0.45GB
+[seed 2] Rosenbrock2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 17] Rosenbrock2D: comparison 70/220 elapsed=220s rss=0.45GB
+[seed 11] Rosenbrock2D: comparison 70/220 elapsed=221s rss=0.45GB
+[seed 12] Rosenbrock2D: comparison 70/220 elapsed=222s rss=0.45GB
+[seed 16] Rosenbrock2D: comparison 70/220 elapsed=224s rss=0.45GB
+[seed 6] Rosenbrock2D: comparison 70/220 elapsed=227s rss=0.53GB
+[seed 3] Rosenbrock2D: comparison 70/220 elapsed=232s rss=0.45GB
+[seed 0] Rosenbrock2D: comparison 70/220 elapsed=235s rss=0.45GB
+[seed 8] Rosenbrock2D: comparison 70/220 elapsed=237s rss=0.45GB
+[seed 15] Rosenbrock2D: comparison 80/220 elapsed=328s rss=0.45GB
+[seed 13] Rosenbrock2D: comparison 80/220 elapsed=331s rss=0.45GB
+[seed 9] Rosenbrock2D: comparison 80/220 elapsed=334s rss=0.45GB
+[seed 4] Rosenbrock2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 1] Rosenbrock2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 10] Rosenbrock2D: comparison 80/220 elapsed=336s rss=0.45GB
+[seed 12] Rosenbrock2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 19] Rosenbrock2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 5] Rosenbrock2D: comparison 80/220 elapsed=337s rss=0.45GB
+[seed 18] Rosenbrock2D: comparison 80/220 elapsed=341s rss=0.45GB
+[seed 2] Rosenbrock2D: comparison 80/220 elapsed=342s rss=0.45GB
+[seed 17] Rosenbrock2D: comparison 80/220 elapsed=344s rss=0.45GB
+[seed 16] Rosenbrock2D: comparison 80/220 elapsed=346s rss=0.45GB
+[seed 6] Rosenbrock2D: comparison 80/220 elapsed=351s rss=0.45GB
+[seed 14] Rosenbrock2D: comparison 80/220 elapsed=352s rss=0.45GB
+[seed 11] Rosenbrock2D: comparison 80/220 elapsed=358s rss=0.45GB
+[seed 7] Rosenbrock2D: comparison 80/220 elapsed=359s rss=0.45GB
+[seed 3] Rosenbrock2D: comparison 80/220 elapsed=366s rss=0.45GB
+[seed 0] Rosenbrock2D: comparison 80/220 elapsed=370s rss=0.45GB
+[seed 8] Rosenbrock2D: comparison 80/220 elapsed=374s rss=0.45GB
+[seed 12] Rosenbrock2D: comparison 90/220 elapsed=508s rss=1.00GB
+[seed 13] Rosenbrock2D: comparison 90/220 elapsed=510s rss=1.00GB
+[seed 19] Rosenbrock2D: comparison 90/220 elapsed=512s rss=1.00GB
+[seed 18] Rosenbrock2D: comparison 90/220 elapsed=517s rss=1.00GB
+[seed 5] Rosenbrock2D: comparison 90/220 elapsed=522s rss=1.00GB
+[seed 4] Rosenbrock2D: comparison 90/220 elapsed=522s rss=1.00GB
+[seed 15] Rosenbrock2D: comparison 90/220 elapsed=523s rss=1.00GB
+[seed 10] Rosenbrock2D: comparison 90/220 elapsed=523s rss=1.00GB
+[seed 9] Rosenbrock2D: comparison 90/220 elapsed=524s rss=1.00GB
+[seed 1] Rosenbrock2D: comparison 90/220 elapsed=525s rss=1.00GB
+[seed 2] Rosenbrock2D: comparison 90/220 elapsed=527s rss=1.00GB
+[seed 17] Rosenbrock2D: comparison 90/220 elapsed=528s rss=1.00GB
+[seed 16] Rosenbrock2D: comparison 90/220 elapsed=529s rss=1.00GB
+[seed 6] Rosenbrock2D: comparison 90/220 elapsed=539s rss=1.00GB
+[seed 14] Rosenbrock2D: comparison 90/220 elapsed=545s rss=1.00GB
+[seed 3] Rosenbrock2D: comparison 90/220 elapsed=563s rss=1.00GB
+[seed 7] Rosenbrock2D: comparison 90/220 elapsed=563s rss=1.00GB
+[seed 0] Rosenbrock2D: comparison 90/220 elapsed=567s rss=1.00GB
+[seed 11] Rosenbrock2D: comparison 90/220 elapsed=568s rss=1.00GB
+[seed 8] Rosenbrock2D: comparison 90/220 elapsed=570s rss=1.00GB
+[seed 13] Rosenbrock2D: comparison 100/220 elapsed=724s rss=1.00GB
+[seed 12] Rosenbrock2D: comparison 100/220 elapsed=727s rss=1.00GB
+[seed 19] Rosenbrock2D: comparison 100/220 elapsed=735s rss=1.00GB
+[seed 15] Rosenbrock2D: comparison 100/220 elapsed=745s rss=1.00GB
+[seed 17] Rosenbrock2D: comparison 100/220 elapsed=745s rss=1.00GB
+[seed 5] Rosenbrock2D: comparison 100/220 elapsed=748s rss=1.00GB
+[seed 18] Rosenbrock2D: comparison 100/220 elapsed=750s rss=1.00GB
+[seed 16] Rosenbrock2D: comparison 100/220 elapsed=755s rss=1.00GB
+[seed 4] Rosenbrock2D: comparison 100/220 elapsed=761s rss=1.00GB
+[seed 2] Rosenbrock2D: comparison 100/220 elapsed=763s rss=1.00GB
+[seed 1] Rosenbrock2D: comparison 100/220 elapsed=763s rss=1.00GB
+[seed 14] Rosenbrock2D: comparison 100/220 elapsed=766s rss=1.00GB
+[seed 9] Rosenbrock2D: comparison 100/220 elapsed=767s rss=1.00GB
+[seed 6] Rosenbrock2D: comparison 100/220 elapsed=768s rss=1.00GB
+[seed 10] Rosenbrock2D: comparison 100/220 elapsed=772s rss=1.00GB
+[seed 7] Rosenbrock2D: comparison 100/220 elapsed=778s rss=1.00GB
+[seed 3] Rosenbrock2D: comparison 100/220 elapsed=782s rss=1.00GB
+[seed 0] Rosenbrock2D: comparison 100/220 elapsed=784s rss=1.00GB
+[seed 8] Rosenbrock2D: comparison 100/220 elapsed=785s rss=1.00GB
+[seed 11] Rosenbrock2D: comparison 100/220 elapsed=790s rss=1.00GB
+[seed 12] Rosenbrock2D: comparison 110/220 elapsed=1009s rss=1.00GB
+[seed 13] Rosenbrock2D: comparison 110/220 elapsed=1011s rss=1.00GB
+[seed 19] Rosenbrock2D: comparison 110/220 elapsed=1014s rss=1.00GB
+[seed 17] Rosenbrock2D: comparison 110/220 elapsed=1025s rss=1.00GB
+[seed 15] Rosenbrock2D: comparison 110/220 elapsed=1028s rss=1.00GB
+[seed 16] Rosenbrock2D: comparison 110/220 elapsed=1031s rss=1.00GB
+[seed 18] Rosenbrock2D: comparison 110/220 elapsed=1040s rss=1.00GB
+[seed 5] Rosenbrock2D: comparison 110/220 elapsed=1045s rss=1.00GB
+[seed 2] Rosenbrock2D: comparison 110/220 elapsed=1045s rss=1.00GB
+[seed 4] Rosenbrock2D: comparison 110/220 elapsed=1047s rss=1.00GB
+[seed 9] Rosenbrock2D: comparison 110/220 elapsed=1052s rss=1.00GB
+[seed 14] Rosenbrock2D: comparison 110/220 elapsed=1052s rss=1.00GB
+[seed 1] Rosenbrock2D: comparison 110/220 elapsed=1055s rss=1.00GB
+[seed 6] Rosenbrock2D: comparison 110/220 elapsed=1058s rss=1.00GB
+[seed 10] Rosenbrock2D: comparison 110/220 elapsed=1060s rss=1.00GB
+[seed 8] Rosenbrock2D: comparison 110/220 elapsed=1065s rss=1.00GB
+[seed 0] Rosenbrock2D: comparison 110/220 elapsed=1068s rss=1.00GB
+[seed 3] Rosenbrock2D: comparison 110/220 elapsed=1069s rss=1.00GB
+[seed 7] Rosenbrock2D: comparison 110/220 elapsed=1069s rss=1.00GB
+[seed 11] Rosenbrock2D: comparison 110/220 elapsed=1078s rss=1.00GB
+[seed 12] Rosenbrock2D: comparison 120/220 elapsed=1391s rss=1.91GB
+[seed 13] Rosenbrock2D: comparison 120/220 elapsed=1404s rss=1.91GB
+[seed 19] Rosenbrock2D: comparison 120/220 elapsed=1407s rss=1.91GB
+[seed 17] Rosenbrock2D: comparison 120/220 elapsed=1412s rss=1.91GB
+[seed 16] Rosenbrock2D: comparison 120/220 elapsed=1414s rss=1.91GB
+[seed 15] Rosenbrock2D: comparison 120/220 elapsed=1428s rss=1.91GB
+[seed 5] Rosenbrock2D: comparison 120/220 elapsed=1435s rss=1.91GB
+[seed 4] Rosenbrock2D: comparison 120/220 elapsed=1435s rss=1.91GB
+[seed 2] Rosenbrock2D: comparison 120/220 elapsed=1436s rss=1.91GB
+[seed 18] Rosenbrock2D: comparison 120/220 elapsed=1436s rss=1.91GB
+[seed 9] Rosenbrock2D: comparison 120/220 elapsed=1442s rss=1.91GB
+[seed 14] Rosenbrock2D: comparison 120/220 elapsed=1449s rss=1.91GB
+[seed 1] Rosenbrock2D: comparison 120/220 elapsed=1452s rss=1.91GB
+[seed 10] Rosenbrock2D: comparison 120/220 elapsed=1454s rss=1.91GB
+[seed 3] Rosenbrock2D: comparison 120/220 elapsed=1457s rss=1.91GB
+[seed 8] Rosenbrock2D: comparison 120/220 elapsed=1457s rss=1.91GB
+[seed 7] Rosenbrock2D: comparison 120/220 elapsed=1458s rss=1.91GB
+[seed 6] Rosenbrock2D: comparison 120/220 elapsed=1458s rss=1.91GB
+[seed 0] Rosenbrock2D: comparison 120/220 elapsed=1461s rss=1.91GB
+[seed 11] Rosenbrock2D: comparison 120/220 elapsed=1470s rss=1.91GB
+[seed 12] Rosenbrock2D: comparison 130/220 elapsed=1831s rss=1.91GB
+[seed 16] Rosenbrock2D: comparison 130/220 elapsed=1840s rss=1.91GB
+[seed 13] Rosenbrock2D: comparison 130/220 elapsed=1846s rss=1.91GB
+[seed 17] Rosenbrock2D: comparison 130/220 elapsed=1856s rss=1.91GB
+[seed 19] Rosenbrock2D: comparison 130/220 elapsed=1861s rss=1.91GB
+[seed 15] Rosenbrock2D: comparison 130/220 elapsed=1873s rss=1.91GB
+[seed 2] Rosenbrock2D: comparison 130/220 elapsed=1878s rss=1.91GB
+[seed 5] Rosenbrock2D: comparison 130/220 elapsed=1879s rss=1.91GB
+[seed 4] Rosenbrock2D: comparison 130/220 elapsed=1882s rss=1.91GB
+[seed 9] Rosenbrock2D: comparison 130/220 elapsed=1882s rss=1.91GB
+[seed 10] Rosenbrock2D: comparison 130/220 elapsed=1891s rss=1.91GB
+[seed 14] Rosenbrock2D: comparison 130/220 elapsed=1896s rss=1.91GB
+[seed 18] Rosenbrock2D: comparison 130/220 elapsed=1896s rss=1.91GB
+[seed 1] Rosenbrock2D: comparison 130/220 elapsed=1897s rss=1.91GB
+[seed 3] Rosenbrock2D: comparison 130/220 elapsed=1906s rss=1.91GB
+[seed 6] Rosenbrock2D: comparison 130/220 elapsed=1907s rss=1.91GB
+[seed 0] Rosenbrock2D: comparison 130/220 elapsed=1909s rss=1.91GB
+[seed 8] Rosenbrock2D: comparison 130/220 elapsed=1910s rss=1.91GB
+[seed 7] Rosenbrock2D: comparison 130/220 elapsed=1911s rss=1.91GB
+[seed 11] Rosenbrock2D: comparison 130/220 elapsed=1911s rss=1.91GB
+[seed 16] Rosenbrock2D: comparison 140/220 elapsed=2442s rss=3.36GB
+[seed 12] Rosenbrock2D: comparison 140/220 elapsed=2451s rss=3.36GB
+[seed 13] Rosenbrock2D: comparison 140/220 elapsed=2461s rss=3.36GB
+[seed 17] Rosenbrock2D: comparison 140/220 elapsed=2468s rss=3.36GB
+[seed 19] Rosenbrock2D: comparison 140/220 elapsed=2471s rss=3.36GB
+[seed 2] Rosenbrock2D: comparison 140/220 elapsed=2478s rss=3.36GB
+[seed 5] Rosenbrock2D: comparison 140/220 elapsed=2492s rss=3.36GB
+[seed 9] Rosenbrock2D: comparison 140/220 elapsed=2505s rss=3.36GB
+[seed 15] Rosenbrock2D: comparison 140/220 elapsed=2508s rss=3.36GB
+[seed 10] Rosenbrock2D: comparison 140/220 elapsed=2509s rss=3.36GB
+[seed 4] Rosenbrock2D: comparison 140/220 elapsed=2513s rss=3.36GB
+[seed 11] Rosenbrock2D: comparison 140/220 elapsed=2522s rss=3.36GB
+[seed 14] Rosenbrock2D: comparison 140/220 elapsed=2523s rss=3.36GB
+[seed 18] Rosenbrock2D: comparison 140/220 elapsed=2524s rss=3.36GB
+[seed 6] Rosenbrock2D: comparison 140/220 elapsed=2530s rss=3.36GB
+[seed 8] Rosenbrock2D: comparison 140/220 elapsed=2530s rss=3.36GB
+[seed 3] Rosenbrock2D: comparison 140/220 elapsed=2535s rss=3.36GB
+[seed 1] Rosenbrock2D: comparison 140/220 elapsed=2535s rss=3.36GB
+[seed 0] Rosenbrock2D: comparison 140/220 elapsed=2535s rss=3.36GB
+[seed 7] Rosenbrock2D: comparison 140/220 elapsed=2538s rss=3.36GB
+[seed 16] Rosenbrock2D: comparison 150/220 elapsed=3103s rss=2.27GB
+[seed 12] Rosenbrock2D: comparison 150/220 elapsed=3120s rss=2.27GB
+[seed 19] Rosenbrock2D: comparison 150/220 elapsed=3122s rss=2.27GB
+[seed 13] Rosenbrock2D: comparison 150/220 elapsed=3135s rss=2.27GB
+[seed 17] Rosenbrock2D: comparison 150/220 elapsed=3136s rss=2.27GB
+[seed 2] Rosenbrock2D: comparison 150/220 elapsed=3147s rss=2.27GB
+[seed 5] Rosenbrock2D: comparison 150/220 elapsed=3166s rss=3.36GB
+[seed 9] Rosenbrock2D: comparison 150/220 elapsed=3170s rss=2.27GB
+[seed 15] Rosenbrock2D: comparison 150/220 elapsed=3173s rss=3.36GB
+[seed 11] Rosenbrock2D: comparison 150/220 elapsed=3177s rss=2.27GB
+[seed 4] Rosenbrock2D: comparison 150/220 elapsed=3181s rss=2.27GB
+[seed 10] Rosenbrock2D: comparison 150/220 elapsed=3182s rss=2.27GB
+[seed 14] Rosenbrock2D: comparison 150/220 elapsed=3183s rss=2.27GB
+[seed 18] Rosenbrock2D: comparison 150/220 elapsed=3194s rss=2.27GB
+[seed 8] Rosenbrock2D: comparison 150/220 elapsed=3198s rss=2.27GB
+[seed 3] Rosenbrock2D: comparison 150/220 elapsed=3202s rss=3.36GB
+[seed 1] Rosenbrock2D: comparison 150/220 elapsed=3202s rss=2.27GB
+[seed 6] Rosenbrock2D: comparison 150/220 elapsed=3204s rss=3.36GB
+[seed 7] Rosenbrock2D: comparison 150/220 elapsed=3207s rss=2.27GB
+[seed 0] Rosenbrock2D: comparison 150/220 elapsed=3215s rss=2.27GB
+[seed 16] Rosenbrock2D: comparison 160/220 elapsed=3901s rss=2.27GB
+[seed 19] Rosenbrock2D: comparison 160/220 elapsed=3902s rss=2.27GB
+[seed 12] Rosenbrock2D: comparison 160/220 elapsed=3920s rss=2.27GB
+[seed 17] Rosenbrock2D: comparison 160/220 elapsed=3922s rss=2.27GB
+[seed 2] Rosenbrock2D: comparison 160/220 elapsed=3932s rss=2.27GB
+[seed 13] Rosenbrock2D: comparison 160/220 elapsed=3940s rss=2.27GB
+[seed 15] Rosenbrock2D: comparison 160/220 elapsed=3956s rss=3.36GB
+[seed 5] Rosenbrock2D: comparison 160/220 elapsed=3957s rss=3.36GB
+[seed 11] Rosenbrock2D: comparison 160/220 elapsed=3964s rss=2.27GB
+[seed 9] Rosenbrock2D: comparison 160/220 elapsed=3967s rss=2.27GB
+[seed 10] Rosenbrock2D: comparison 160/220 elapsed=3977s rss=2.27GB
+[seed 14] Rosenbrock2D: comparison 160/220 elapsed=3977s rss=2.27GB
+[seed 4] Rosenbrock2D: comparison 160/220 elapsed=3992s rss=2.27GB
+[seed 1] Rosenbrock2D: comparison 160/220 elapsed=3993s rss=2.27GB
+[seed 3] Rosenbrock2D: comparison 160/220 elapsed=3998s rss=3.36GB
+[seed 8] Rosenbrock2D: comparison 160/220 elapsed=4000s rss=2.27GB
+[seed 0] Rosenbrock2D: comparison 160/220 elapsed=4000s rss=2.27GB
+[seed 6] Rosenbrock2D: comparison 160/220 elapsed=4006s rss=3.36GB
+[seed 18] Rosenbrock2D: comparison 160/220 elapsed=4010s rss=2.27GB
+[seed 7] Rosenbrock2D: comparison 160/220 elapsed=4014s rss=2.27GB
+[seed 16] Rosenbrock2D: comparison 170/220 elapsed=4948s rss=2.21GB
+[seed 19] Rosenbrock2D: comparison 170/220 elapsed=4962s rss=1.91GB
+[seed 12] Rosenbrock2D: comparison 170/220 elapsed=4982s rss=1.91GB
+[seed 17] Rosenbrock2D: comparison 170/220 elapsed=4982s rss=5.48GB
+[seed 2] Rosenbrock2D: comparison 170/220 elapsed=5011s rss=5.48GB
+[seed 15] Rosenbrock2D: comparison 170/220 elapsed=5011s rss=5.48GB
+[seed 13] Rosenbrock2D: comparison 170/220 elapsed=5015s rss=5.48GB
+[seed 5] Rosenbrock2D: comparison 170/220 elapsed=5023s rss=5.48GB
+[seed 11] Rosenbrock2D: comparison 170/220 elapsed=5029s rss=5.48GB
+[seed 9] Rosenbrock2D: comparison 170/220 elapsed=5029s rss=1.91GB
+[seed 10] Rosenbrock2D: comparison 170/220 elapsed=5044s rss=5.48GB
+[seed 14] Rosenbrock2D: comparison 170/220 elapsed=5049s rss=5.48GB
+[seed 4] Rosenbrock2D: comparison 170/220 elapsed=5054s rss=3.27GB
+[seed 1] Rosenbrock2D: comparison 170/220 elapsed=5060s rss=1.91GB
+[seed 0] Rosenbrock2D: comparison 170/220 elapsed=5069s rss=5.49GB
+[seed 7] Rosenbrock2D: comparison 170/220 elapsed=5070s rss=5.49GB
+[seed 8] Rosenbrock2D: comparison 170/220 elapsed=5074s rss=1.93GB
+[seed 6] Rosenbrock2D: comparison 170/220 elapsed=5075s rss=3.27GB
+[seed 3] Rosenbrock2D: comparison 170/220 elapsed=5077s rss=1.91GB
+[seed 18] Rosenbrock2D: comparison 170/220 elapsed=5087s rss=1.92GB
+[seed 19] Rosenbrock2D: comparison 180/220 elapsed=6040s rss=1.91GB
+[seed 16] Rosenbrock2D: comparison 180/220 elapsed=6041s rss=2.21GB
+[seed 12] Rosenbrock2D: comparison 180/220 elapsed=6065s rss=1.91GB
+[seed 17] Rosenbrock2D: comparison 180/220 elapsed=6086s rss=5.48GB
+[seed 15] Rosenbrock2D: comparison 180/220 elapsed=6100s rss=5.48GB
+[seed 5] Rosenbrock2D: comparison 180/220 elapsed=6117s rss=5.48GB
+[seed 11] Rosenbrock2D: comparison 180/220 elapsed=6118s rss=5.48GB
+[seed 9] Rosenbrock2D: comparison 180/220 elapsed=6119s rss=1.91GB
+[seed 2] Rosenbrock2D: comparison 180/220 elapsed=6119s rss=2.27GB
+[seed 13] Rosenbrock2D: comparison 180/220 elapsed=6125s rss=1.91GB
+[seed 4] Rosenbrock2D: comparison 180/220 elapsed=6131s rss=3.27GB
+[seed 10] Rosenbrock2D: comparison 180/220 elapsed=6138s rss=3.27GB
+[seed 14] Rosenbrock2D: comparison 180/220 elapsed=6141s rss=3.27GB
+[seed 7] Rosenbrock2D: comparison 180/220 elapsed=6151s rss=5.49GB
+[seed 1] Rosenbrock2D: comparison 180/220 elapsed=6158s rss=1.91GB
+[seed 0] Rosenbrock2D: comparison 180/220 elapsed=6164s rss=5.49GB
+[seed 8] Rosenbrock2D: comparison 180/220 elapsed=6172s rss=1.93GB
+[seed 6] Rosenbrock2D: comparison 180/220 elapsed=6177s rss=3.27GB
+[seed 3] Rosenbrock2D: comparison 180/220 elapsed=6183s rss=1.91GB
+[seed 18] Rosenbrock2D: comparison 180/220 elapsed=6190s rss=1.92GB
+[seed 19] Rosenbrock2D: comparison 190/220 elapsed=7298s rss=1.91GB
+[seed 16] Rosenbrock2D: comparison 190/220 elapsed=7310s rss=2.22GB
+[seed 17] Rosenbrock2D: comparison 190/220 elapsed=7350s rss=3.27GB
+[seed 12] Rosenbrock2D: comparison 190/220 elapsed=7357s rss=1.91GB
+[seed 5] Rosenbrock2D: comparison 190/220 elapsed=7383s rss=3.27GB
+[seed 9] Rosenbrock2D: comparison 190/220 elapsed=7395s rss=1.91GB
+[seed 15] Rosenbrock2D: comparison 190/220 elapsed=7408s rss=5.48GB
+[seed 10] Rosenbrock2D: comparison 190/220 elapsed=7410s rss=3.27GB
+[seed 2] Rosenbrock2D: comparison 190/220 elapsed=7410s rss=2.27GB
+[seed 11] Rosenbrock2D: comparison 190/220 elapsed=7418s rss=3.27GB
+[seed 13] Rosenbrock2D: comparison 190/220 elapsed=7420s rss=1.91GB
+[seed 4] Rosenbrock2D: comparison 190/220 elapsed=7424s rss=3.27GB
+[seed 1] Rosenbrock2D: comparison 190/220 elapsed=7444s rss=1.91GB
+[seed 8] Rosenbrock2D: comparison 190/220 elapsed=7447s rss=1.93GB
+[seed 14] Rosenbrock2D: comparison 190/220 elapsed=7449s rss=3.27GB
+[seed 7] Rosenbrock2D: comparison 190/220 elapsed=7456s rss=3.27GB
+[seed 0] Rosenbrock2D: comparison 190/220 elapsed=7457s rss=5.49GB
+[seed 3] Rosenbrock2D: comparison 190/220 elapsed=7477s rss=1.91GB
+[seed 6] Rosenbrock2D: comparison 190/220 elapsed=7483s rss=3.27GB
+[seed 18] Rosenbrock2D: comparison 190/220 elapsed=7490s rss=1.92GB
+[seed 19] Rosenbrock2D: comparison 200/220 elapsed=9093s rss=5.78GB
+[seed 16] Rosenbrock2D: comparison 200/220 elapsed=9101s rss=5.78GB
+[seed 17] Rosenbrock2D: comparison 200/220 elapsed=9158s rss=8.41GB
+[seed 12] Rosenbrock2D: comparison 200/220 elapsed=9189s rss=5.78GB
+[seed 5] Rosenbrock2D: comparison 200/220 elapsed=9211s rss=5.78GB
+[seed 15] Rosenbrock2D: comparison 200/220 elapsed=9218s rss=8.41GB
+[seed 4] Rosenbrock2D: comparison 200/220 elapsed=9221s rss=5.78GB
+[seed 2] Rosenbrock2D: comparison 200/220 elapsed=9224s rss=5.78GB
+[seed 10] Rosenbrock2D: comparison 200/220 elapsed=9230s rss=5.78GB
+[seed 9] Rosenbrock2D: comparison 200/220 elapsed=9248s rss=5.78GB
+[seed 11] Rosenbrock2D: comparison 200/220 elapsed=9249s rss=5.78GB
+[seed 13] Rosenbrock2D: comparison 200/220 elapsed=9252s rss=5.78GB
+[seed 0] Rosenbrock2D: comparison 200/220 elapsed=9258s rss=5.78GB
+[seed 7] Rosenbrock2D: comparison 200/220 elapsed=9263s rss=8.41GB
+[seed 8] Rosenbrock2D: comparison 200/220 elapsed=9285s rss=8.41GB
+[seed 1] Rosenbrock2D: comparison 200/220 elapsed=9293s rss=8.41GB
+[seed 14] Rosenbrock2D: comparison 200/220 elapsed=9293s rss=8.41GB
+[seed 3] Rosenbrock2D: comparison 200/220 elapsed=9327s rss=5.78GB
+[seed 18] Rosenbrock2D: comparison 200/220 elapsed=9338s rss=5.78GB
+[seed 6] Rosenbrock2D: comparison 200/220 elapsed=9349s rss=5.78GB
+[seed 19] Rosenbrock2D: comparison 210/220 elapsed=11021s rss=5.78GB
+[seed 16] Rosenbrock2D: comparison 210/220 elapsed=11026s rss=5.78GB
+[seed 17] Rosenbrock2D: comparison 210/220 elapsed=11076s rss=8.41GB
+[seed 12] Rosenbrock2D: comparison 210/220 elapsed=11101s rss=5.78GB
+[seed 4] Rosenbrock2D: comparison 210/220 elapsed=11118s rss=5.78GB
+[seed 5] Rosenbrock2D: comparison 210/220 elapsed=11135s rss=5.78GB
+[seed 10] Rosenbrock2D: comparison 210/220 elapsed=11135s rss=5.78GB
+[seed 15] Rosenbrock2D: comparison 210/220 elapsed=11136s rss=8.41GB
+[seed 2] Rosenbrock2D: comparison 210/220 elapsed=11136s rss=5.78GB
+[seed 11] Rosenbrock2D: comparison 210/220 elapsed=11142s rss=5.78GB
+[seed 9] Rosenbrock2D: comparison 210/220 elapsed=11152s rss=5.78GB
+[seed 7] Rosenbrock2D: comparison 210/220 elapsed=11155s rss=8.41GB
+[seed 0] Rosenbrock2D: comparison 210/220 elapsed=11174s rss=5.78GB
+[seed 13] Rosenbrock2D: comparison 210/220 elapsed=11176s rss=5.78GB
+[seed 8] Rosenbrock2D: comparison 210/220 elapsed=11186s rss=8.41GB
+[seed 1] Rosenbrock2D: comparison 210/220 elapsed=11202s rss=8.41GB
+[seed 3] Rosenbrock2D: comparison 210/220 elapsed=11231s rss=5.78GB
+[seed 14] Rosenbrock2D: comparison 210/220 elapsed=11246s rss=8.41GB
+[seed 18] Rosenbrock2D: comparison 210/220 elapsed=11248s rss=5.78GB
+[seed 6] Rosenbrock2D: comparison 210/220 elapsed=11255s rss=5.78GB
+[seed 16] Rosenbrock2D: comparison 220/220 elapsed=12980s rss=5.78GB
+  [Rosenbrock2D] seed 16 done (1/20)
+[seed 19] Rosenbrock2D: comparison 220/220 elapsed=12984s rss=5.78GB
+  [Rosenbrock2D] seed 19 done (2/20)
+[seed 17] Rosenbrock2D: comparison 220/220 elapsed=13032s rss=8.41GB
+  [Rosenbrock2D] seed 17 done (3/20)
+[seed 12] Rosenbrock2D: comparison 220/220 elapsed=13065s rss=5.78GB
+  [Rosenbrock2D] seed 12 done (4/20)
+[seed 10] Rosenbrock2D: comparison 220/220 elapsed=13070s rss=5.78GB
+  [Rosenbrock2D] seed 10 done (5/20)
+[seed 11] Rosenbrock2D: comparison 220/220 elapsed=13079s rss=5.78GB
+  [Rosenbrock2D] seed 11 done (6/20)
+[seed 7] Rosenbrock2D: comparison 220/220 elapsed=13081s rss=8.41GB
+  [Rosenbrock2D] seed 7 done (7/20)
+[seed 15] Rosenbrock2D: comparison 220/220 elapsed=13083s rss=8.41GB
+  [Rosenbrock2D] seed 15 done (8/20)
+[seed 4] Rosenbrock2D: comparison 220/220 elapsed=13090s rss=5.78GB
+  [Rosenbrock2D] seed 4 done (9/20)
+[seed 2] Rosenbrock2D: comparison 220/220 elapsed=13092s rss=5.78GB
+  [Rosenbrock2D] seed 2 done (10/20)
+[seed 5] Rosenbrock2D: comparison 220/220 elapsed=13114s rss=5.78GB
+  [Rosenbrock2D] seed 5 done (11/20)
+[seed 9] Rosenbrock2D: comparison 220/220 elapsed=13120s rss=5.78GB
+  [Rosenbrock2D] seed 9 done (12/20)
+[seed 8] Rosenbrock2D: comparison 220/220 elapsed=13136s rss=8.41GB
+  [Rosenbrock2D] seed 8 done (13/20)
+[seed 13] Rosenbrock2D: comparison 220/220 elapsed=13141s rss=5.78GB
+  [Rosenbrock2D] seed 13 done (14/20)
+[seed 0] Rosenbrock2D: comparison 220/220 elapsed=13148s rss=5.78GB
+  [Rosenbrock2D] seed 0 done (15/20)
+[seed 1] Rosenbrock2D: comparison 220/220 elapsed=13161s rss=8.41GB
+  [Rosenbrock2D] seed 1 done (16/20)
+[seed 3] Rosenbrock2D: comparison 220/220 elapsed=13181s rss=5.78GB
+  [Rosenbrock2D] seed 3 done (17/20)
+[seed 18] Rosenbrock2D: comparison 220/220 elapsed=13210s rss=5.78GB
+  [Rosenbrock2D] seed 18 done (18/20)
+[seed 14] Rosenbrock2D: comparison 220/220 elapsed=13215s rss=8.41GB
+  [Rosenbrock2D] seed 14 done (19/20)
+[seed 6] Rosenbrock2D: comparison 220/220 elapsed=13242s rss=5.78GB
+  [Rosenbrock2D] seed 6 done (20/20)
+Saved experimental_results/POPBO_paper_studies/regret/results_POPBO_Rosenbrock2D_noise=0.0.csv

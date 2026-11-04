@@ -1,0 +1,8 @@
+{
+  "problem": "hart6D",
+  "noise_level": 0.0,
+  "n_initial": 20,
+  "num_iterations": 200,
+  "hparams": "default",
+  "kernel": "matern32"
+}

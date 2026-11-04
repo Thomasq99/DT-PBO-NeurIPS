@@ -1,0 +1,12 @@
+botorch==0.16.0
+matplotlib==3.10.7
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn>=1.4   # interp/: CART distillation of the GP posterior
+torch==2.9.1+cpu
+gpytorch==1.14.2
+fsspec>=2023.6
+huggingface_hub>=0.20
+pyarrow>=14
+vllm>=0.6
